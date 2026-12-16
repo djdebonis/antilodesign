@@ -1,11 +1,11 @@
 ---
 title: "Nano Bella"
 linkTitle: "Nano Bella: building the store and the conversations around it"
-description: "David DeBonis’s contribution to the ecommerce launch of Nano Bella, a hemp-derived CBG and CBD wellness brand: building the Shopify store, optimizing product pages, and setting up Klaviyo email flows as Shopify Manager and Email Marketer."
-summary: "Hands-on ecommerce work for a CBG and CBD wellness brand: the Shopify store build, product-page optimization, and Klaviyo email flows, delivered as Shopify Manager and Email Marketer."
-industry: "Wellness products · Hemp-derived CBG and CBD"
+description: "David DeBonis’s contribution to the ecommerce launch of Nano Bella, a hemp-derived wellness brand: building the Shopify store, optimizing product pages, and setting up Klaviyo email flows as Shopify Manager and Email Marketer."
+summary: "Hands-on ecommerce work for a hemp-derived wellness brand: the Shopify store build, product-page optimization, and Klaviyo email flows, delivered as Shopify Manager and Email Marketer."
+industry: "Wellness products · Hemp-derived"
 category: "Shopify & Email Marketing"
-interiorLead: "A product page and an email meet people at different moments. Nano Bella sells hemp-derived CBG and CBD wellness products: a tincture, a muscle balm, and skincare. As Shopify Manager and Email Marketer, David helped launch the brand online, building the Shopify store, optimizing product pages, and setting up email flows in Klaviyo."
+interiorLead: "A product page and an email meet people at different moments. Nano Bella sells hemp-derived wellness products: a tincture, a muscle balm, and skincare. As Shopify Manager and Email Marketer, David helped launch the brand online, building the Shopify store, optimizing product pages, and setting up email flows in Klaviyo."
 headline: "Shopify development · Product-page optimization · Klaviyo"
 interiorOnly: false
 interiorPortfolio: true

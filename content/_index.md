@@ -30,7 +30,7 @@ sections:
     type: "work"
     title: "From the label to the inbox. Careful work behind each one."
     eyebrow: "Selected Case Studies"
-    lead: "A consumer product brand carried from the label to the Shopify store for Colorado Sauce Company. Shopify, product pages, and Klaviyo email for the online launch of Nano Bella, a CBG and CBD wellness brand. Original research turned into useful content for TGB Flooring. Each project asked the question every wellness brand faces: how do we explain what we make, honestly, to the people deciding whether to trust it?"
+    lead: "A consumer product brand carried from the label to the Shopify store for Colorado Sauce Company. Shopify, product pages, and Klaviyo email for the online launch of Nano Bella, a hemp-derived wellness brand. Original research turned into useful content for TGB Flooring. Each project asked the question every wellness brand faces: how do we explain what we make, honestly, to the people deciding whether to trust it?"
     limit: 3
     feature: true
     link:
