@@ -2,7 +2,7 @@
 aliases:
   - "/services/ongoing-marketing-support/"
 title: "Care Plans"
-weight: 7
+weight: 9
 icon: "check-circle"
 description: "Monthly care plans for clinics, wellness brands, and research teams: an agreed scope of content, website, email, and search work, with regular review."
 eyebrow: "Service"

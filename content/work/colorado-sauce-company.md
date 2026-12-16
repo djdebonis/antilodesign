@@ -105,9 +105,9 @@ Our work brought the move from Yampa Valley Sauce Company to Colorado Sauce Comp
 
 The result was a connected body of brand, design, content, and technical work supporting a real business change. Colorado Sauce Company had an updated identity and a rebuilt ecommerce platform to carry its next chapter, with its Yampa Valley roots still part of the story.
 
-## Why this matters for health and science work
+## Why this matters for wellness brands
 
-A name change touches every place people meet you. The same is true when a practice merges, opens a new location, or adds a service, or when a research program rebrands. This project shows how we carry one change consistently through the identity, the website, the email, and the content, so the people you serve never lose track of who you are.
+Colorado Sauce Company is a consumer packaged goods brand, and this project covered the full CPG picture: label design that works on a shelf, a Shopify store for direct sales, a store locator for retail, email flows, and content that gives the product context. A supplement, functional beverage, or personal care brand needs the same pieces working together. The difference is that health products carry an extra responsibility to explain the ingredients and make claims the evidence supports. We bring both.
 
 ## Work delivered
 

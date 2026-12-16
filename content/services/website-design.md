@@ -1,7 +1,7 @@
 ---
 relatedWork: ["/work/colorado-sauce-company/", "/work/nano-bella/"]
 title: "Website Design"
-weight: 4
+weight: 6
 icon: "code"
 description: "Website design for clinics, practitioners, wellness brands, and research teams that want to look credible, explain their services clearly, and turn interest into appointments and inquiries."
 eyebrow: "Service"

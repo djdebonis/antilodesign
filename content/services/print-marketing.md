@@ -1,13 +1,14 @@
 ---
 relatedWork: ["/work/colorado-sauce-company/"]
-title: "Print Marketing & Design"
-weight: 10
+title: "Packaging, Labels & Print"
+weight: 4
 icon: "frame"
-description: "Print design for patient handouts, brochures, direct mail, signage, and event materials with a consistent brand presence."
+description: "Label, packaging, and print design for wellness and health product brands, plus handouts, brochures, and signage for practices."
 eyebrow: "Service"
-lead: "A label has to work on a shelf. A flyer has to make sense to someone walking past it. We think about where a piece will be used, what someone needs to notice, and what they can do next. Then we bring the words and design together for that setting."
+lead: "A label has to work on a shelf, in a few seconds, next to a dozen competitors, while staying honest about what is in the bottle. A flyer has to make sense to someone walking past it. We think about where a piece will be used, what someone needs to notice, and what they can do next. Then we bring the words and design together for that setting."
 summary: "Make the in-person experience feel as considered as the one online."
 highlights:
+  - "Label and packaging copy and design"
   - "Patient handouts, brochures, and sales collateral"
   - "Direct mail and promotional pieces"
   - "Signage and event materials"

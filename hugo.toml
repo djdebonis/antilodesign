@@ -92,6 +92,18 @@ capitalizeListTitles = false
   [menu.footer.params]
     group = 'Services'
 [[menu.footer]]
+  name = 'Ecommerce & Email'
+  pageRef = '/services/digital-marketing'
+  weight = 6
+  [menu.footer.params]
+    group = 'Services'
+[[menu.footer]]
+  name = 'Packaging & Labels'
+  pageRef = '/services/print-marketing'
+  weight = 7
+  [menu.footer.params]
+    group = 'Services'
+[[menu.footer]]
   name = 'Care Plans'
   pageRef = '/services/care-plans'
   weight = 46
@@ -170,7 +182,7 @@ capitalizeListTitles = false
 # header, so a key written below [params.address] becomes params.address.<key>
 # and the theme never sees it.
 [params]
-  description = 'Evidence-based marketing and communication for health and science. We help clinics, practitioners, wellness brands, and research teams explain their work clearly and honestly, from Denver.'
+  description = 'Evidence-based marketing and communication for wellness and health product brands, practitioners, and science organizations. Labels, product pages, email, websites, and plain-language content, from Denver.'
 
   # Company details. Nothing company-specific is hardcoded in the templates.
   companyName = 'Antilo'

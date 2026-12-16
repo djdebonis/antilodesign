@@ -2,7 +2,7 @@
 relatedWork: ["/work/tgb-flooring/"]
 
 title: "Local SEO"
-weight: 6
+weight: 8
 icon: "bulb"
 description: "Local SEO for clinics and practitioners in Denver and beyond: Google Business Profile review, local service pages, and consistent practice information."
 eyebrow: "Service"

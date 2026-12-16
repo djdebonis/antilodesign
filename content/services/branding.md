@@ -1,7 +1,7 @@
 ---
 relatedWork: ["/work/colorado-sauce-company/"]
 title: "Branding & Marketing Strategy"
-weight: 8
+weight: 10
 icon: "spark"
 description: "Brand positioning, messaging, and visual identity for practices, wellness brands, and science organizations."
 eyebrow: "Service"

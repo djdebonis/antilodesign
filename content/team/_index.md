@@ -43,7 +43,7 @@ This is where my love of storytelling and my curiosity about health and science 
 
 With Antilo, I bring these experiences into the same conversation. I like being able to work through the idea and then make it real: the copy, the design, the website, and the details that connect them. I care about making something useful and making sure it still sounds like the person behind it.
 
-I’m based in the Denver area, and the mountains are a meaningful part of my life. Health, movement, and the outdoors are close to my heart. That is a big part of why Antilo now focuses on health and science communication: it is the work I care about most, and the place where clear, honest storytelling can do the most good.
+I’m based in the Denver area, and the mountains are a meaningful part of my life. Health, movement, and the outdoors are close to my heart. That is a big part of why Antilo now focuses on health and science communication, especially for wellness and health product brands. Much of my client work has been with consumer product companies: redesigning labels, building Shopify stores, writing product pages, and setting up email flows. Bringing that experience together with a background in research communication is the work I care about most, and the place where clear, honest storytelling can do the most good.
 
 If you're looking for health and wellness coaching, you can find that at my personal brand, [Seeking Synthesis](https://seekingsynthesis.com/).
 

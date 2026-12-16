@@ -1,16 +1,17 @@
 ---
-relatedWork: ["/work/colorado-sauce-company/"]
-title: "Digital Marketing"
-weight: 9
+relatedWork: ["/work/nano-bella/", "/work/colorado-sauce-company/"]
+title: "Ecommerce & Email for Wellness Brands"
+linkTitle: "Ecommerce & Email"
+weight: 3
 icon: "chart"
-description: "Digital marketing strategy, campaign creative, email, and landing pages for Denver businesses and growing brands."
+description: "Shopify stores, product pages, and Klaviyo email for wellness and health product brands: explain the product, earn trust, and keep the conversation going after the first order."
 eyebrow: "Service"
-lead: "An email, a product page, and a social post can each play a different part in the same conversation. We help you decide what you want people to understand and do, then create the content and connections that support it. The plan needs to fit the time and resources you have to keep it going."
-summary: "Turn an offer, a launch, or an idea into a campaign with a clear purpose."
+lead: "Someone lands on your product page with a question. Is this right for me? What is actually in it? Does it work? The page has to answer honestly, and the emails that follow have to keep earning their trust. An email, a product page, and a social post can each play a different part in the same conversation. We help you decide what you want people to understand and do, then create the content and connections that support it. The plan needs to fit the time and resources you have to keep it going."
+summary: "Product pages, Shopify stores, and email flows that help people understand and trust what you make."
 highlights:
-  - "Campaign strategy and creative"
-  - "Email and social content"
-  - "Landing pages and measurement planning"
+  - "Shopify store builds and product-page optimization"
+  - "Klaviyo email flows and campaigns"
+  - "Launch campaigns, landing pages, and social content"
 engagement: "Help with a launch, an individual campaign, or the marketing you need to keep running."
 timeline: "We plan around your launch dates, the content needed, and time to check the campaign before it goes out."
 benefits:

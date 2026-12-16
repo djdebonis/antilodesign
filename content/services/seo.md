@@ -2,7 +2,7 @@
 relatedWork: ["/work/tgb-flooring/"]
 
 title: "SEO"
-weight: 5
+weight: 7
 icon: "compass"
 description: "SEO for health and science organizations: research the questions people search before they book or buy, and build accurate, helpful pages that answer them."
 eyebrow: "Service"

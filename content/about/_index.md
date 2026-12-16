@@ -7,15 +7,15 @@ cta: false
 
 There’s a lot that goes into a practice, a product, or a research program that never makes it onto the website. The years spent learning a craft. The reason someone started. The study that changed how you work. The little things patients and customers appreciate but might never think to mention. Those details matter. They help people understand who you are and why they might trust you with their health, their questions, or their funding.
 
-We bring writing, research, design, and website development together around that understanding. The work might begin with a clearer message, a patient education series, a plain-language summary of new research, or a plan for reaching people nearby. We look at how those pieces fit into your work, then carry them through to something you can use.
+We bring writing, research, design, and website development together around that understanding. The work might begin with a clearer message, new label or packaging copy, a product page that explains the science, a plain-language summary of new research, or a plan for reaching people nearby. We look at how those pieces fit into your work, then carry them through to something you can use.
 
 {{< personal-photo "david_debonis_entrepreneurship.JPG" >}}
 
 ## Health and science, told honestly
 
-Antilo focuses on health and science communication. We work with clinics and practitioners, wellness brands, research teams, and the organizations that support them. Some projects sit squarely in health care. Others sit closer to the lab. Plenty straddle the line, and we like it there.
+Antilo focuses on health and science communication, and our first love is wellness and health product brands: supplements, functional food and drink, personal care, and the products people choose to feel better. Much of our client work has been with consumer product brands, from label redesigns to Shopify stores to Klaviyo email flows. We also work with practitioners, research teams, and the organizations that support them. Some projects sit squarely in a store. Others sit closer to the clinic or the lab. Plenty straddle the line, and we like it there.
 
-People exploring care or trying to understand a new finding bring questions, uncertainty, and hope. They deserve clear language, thoughtful design, and honesty about what the evidence shows. We read the research, cite our sources, and say so when the answer is more nuanced than a headline. Marketing that overpromises might win a click. Communication that tells the truth earns trust.
+People choosing a wellness product, exploring care, or trying to understand a new finding bring questions, uncertainty, and hope. They deserve clear language, thoughtful design, and honesty about what the evidence shows. We read the research, cite our sources, and say so when the answer is more nuanced than a headline. Marketing that overpromises might win a click. Communication that tells the truth earns trust.
 
 ## Start with the work in front of us
 
