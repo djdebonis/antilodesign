@@ -1,11 +1,11 @@
 ---
 title: "Nano Bella"
 linkTitle: "Nano Bella: building the store and the conversations around it"
-description: "David DeBonis’s work as Nano Bella’s Shopify Manager and Email Marketer: a complete Shopify store, optimized product pages, and Klaviyo email flows."
-summary: "A complete Shopify store, product-page optimization, and Klaviyo email systems, developed through David’s role as Shopify Manager and Email Marketer."
-industry: "Ecommerce"
+description: "David DeBonis’s contribution to the ecommerce launch of Nano Bella, a hemp-derived CBG and CBD wellness brand: building the Shopify store, optimizing product pages, and setting up Klaviyo email flows as Shopify Manager and Email Marketer."
+summary: "Hands-on ecommerce work for a CBG and CBD wellness brand: the Shopify store build, product-page optimization, and Klaviyo email flows, delivered as Shopify Manager and Email Marketer."
+industry: "Wellness products · Hemp-derived CBG and CBD"
 category: "Shopify & Email Marketing"
-interiorLead: "A product page and an email meet people at different moments. At Nano Bella, our work connected those moments through a complete Shopify store, optimized product pages, and email flows built in Klaviyo."
+interiorLead: "A product page and an email meet people at different moments. Nano Bella sells hemp-derived CBG and CBD wellness products: a tincture, a muscle balm, and skincare. As Shopify Manager and Email Marketer, David helped launch the brand online, building the Shopify store, optimizing product pages, and setting up email flows in Klaviyo."
 headline: "Shopify development · Product-page optimization · Klaviyo"
 interiorOnly: false
 interiorPortfolio: true
@@ -27,11 +27,13 @@ One of my first clients I received in my marketing career was Nano Bella. It was
 
 At the onset, the ecommerce side of things was managed in a proprietary website and ecommerce platform that was integrated with Wordpress. I learned this software, and this initial job was where I learned a lot of the foundations about ecommerce, including DTC selling and marketing, third party logistics integrations, and more. But, after some time, the business model adjusted and we realized that this platform was limiting our needs. 
 
-I had spent some time learning Shopify that year, and I proposed transitioning to Shopify. I 
+I had spent some time learning Shopify that year, and I proposed transitioning to Shopify. The company agreed, and I took on the build.
+
+My role was hands-on and execution-focused. The company's leadership set the strategy, the budget, and how the products were promoted. I built and managed the store, improved the product pages, and set up the email systems within that direction.
 
 ## Building the Shopify store
 
-We built the entire Shopify store for Nano Bella, then continued working on the shopping experience through the Shopify management role. Product-page optimization and email marketing became two connected parts of that work: helping people decide what to buy, and giving the business a way to stay in touch.
+I built the Shopify store for Nano Bella, then continued working on the shopping experience through the Shopify management role. Product-page optimization and email marketing became two connected parts of that work: helping people decide what to buy, and giving the business a way to stay in touch.
 
 ## Improving the product pages
 
@@ -49,7 +51,9 @@ The role combined the initial store build with ongoing Shopify management, produ
 
 ## Why this matters for wellness brands
 
-Wellness brands live and die by the product page and the follow-up email. Those are the moments when someone decides whether to trust a product with their health. At Nano Bella, product-page work was followed by a threefold increase in conversion rate. For a health product, the same approach adds one more step: answer the real question, show the evidence behind the ingredients, and keep the conversation going after the first order, without overpromising.
+Hemp-derived wellness products are a demanding category. Shoppers arrive with real questions about ingredients, dosing, and what a product can and can't do, and the claims a brand makes need care. Working on Nano Bella's launch gave David direct experience with the product pages and email follow-up that wellness brands depend on, in a category where every claim deserves care. Those are the moments when someone decides whether to trust a product with their health.
+
+This project also shaped how we work now. At Antilo, the strategy and the story are part of the engagement from the start, so the product pages and emails can be grounded in the evidence and built around a plan you agree with.
 
 ## Work delivered
 
