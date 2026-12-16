@@ -1,14 +1,14 @@
 ---
 relatedWork: ["/work/colorado-sauce-company/"]
 title: "Print Marketing & Design"
-weight: 30
+weight: 10
 icon: "frame"
-description: "Print design for brochures, direct mail, business cards, signage, and sales materials with a consistent brand presence."
+description: "Print design for patient handouts, brochures, direct mail, signage, and event materials with a consistent brand presence."
 eyebrow: "Service"
 lead: "A label has to work on a shelf. A flyer has to make sense to someone walking past it. We think about where a piece will be used, what someone needs to notice, and what they can do next. Then we bring the words and design together for that setting."
 summary: "Make the in-person experience feel as considered as the one online."
 highlights:
-  - "Brochures and sales collateral"
+  - "Patient handouts, brochures, and sales collateral"
   - "Direct mail and promotional pieces"
   - "Signage and event materials"
 engagement: "Design for a single printed piece or a connected set of packaging, signage, and marketing materials."

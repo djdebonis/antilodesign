@@ -40,7 +40,7 @@ Clay at Yampa Valley Sauce Company reached out to us when they wanted to rebrand
 The challenge here was clear: Yampa Valley Sauce Company was an established brand that had been operating in Colorado for over a decade. 
 - The brand was already on shelves in a variety of large retailers such as Safeway and Natural Grocers. 
 - Clay had been hosting a booth at farmers markets across the city. 
-- Although their marketing assets were not well established, people *knew* Yampa Valley Sacue Company.
+- Although their marketing assets were not well established, people *knew* Yampa Valley Sauce Company.
 
 **How could we support their rebrand and build up their marketing assets without detracting from the 12+ years of work that had gone into building the brand?**
 
@@ -75,7 +75,7 @@ In addition to emphasizing the story, we also ensured that clear branding ties d
 
 ![view of the Colorado Sauce Company Website from search engine Google, emphasizing the title change from 'Yampa Valley Sauce Company' to 'Colorado Sauce Company'](images/colorado_sauce_company_google_search.png)
 
-We also spent extensive time and energy thinking though desinging new logos, labels, and other assets in a way that would ensure product- and brand-recognition by existing customers and prospects while integrating the updated brand identity.
+We also spent extensive time and energy thinking through designing new logos, labels, and other assets in a way that would ensure product- and brand-recognition by existing customers and prospects while integrating the updated brand identity.
 
 ## Connecting the online experience to local shelves
 
@@ -104,6 +104,10 @@ The recipes also brought the project back to the story at its heart. Food, memor
 Our work brought the move from Yampa Valley Sauce Company to Colorado Sauce Company into the places customers would encounter it: the labels, the brand story, the Shopify storefront, the product pages, the store locator, and the emails and recipes that invited them back.
 
 The result was a connected body of brand, design, content, and technical work supporting a real business change. Colorado Sauce Company had an updated identity and a rebuilt ecommerce platform to carry its next chapter, with its Yampa Valley roots still part of the story.
+
+## Why this matters for health and science work
+
+A name change touches every place people meet you. The same is true when a practice merges, opens a new location, or adds a service, or when a research program rebrands. This project shows how we carry one change consistently through the identity, the website, the email, and the content, so the people you serve never lose track of who you are.
 
 ## Work delivered
 

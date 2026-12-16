@@ -1,9 +1,9 @@
 ---
 relatedWork: ["/work/colorado-sauce-company/"]
 title: "Branding & Marketing Strategy"
-weight: 50
+weight: 8
 icon: "spark"
-description: "Brand positioning, visual identity, and practical marketing consulting for Denver businesses and beyond."
+description: "Brand positioning, messaging, and visual identity for practices, wellness brands, and science organizations."
 eyebrow: "Service"
 lead: "Sometimes the business has changed and the way it presents itself hasn’t caught up. Sometimes the idea is still taking shape. We help you work through what you offer, who it matters to, and how to express it in words and design. That gives the website, the packaging, and the rest of your marketing a shared place to begin."
 summary: "Find the words, identity, and direction that make your business recognizable."

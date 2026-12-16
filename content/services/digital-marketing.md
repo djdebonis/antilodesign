@@ -1,7 +1,7 @@
 ---
 relatedWork: ["/work/colorado-sauce-company/"]
 title: "Digital Marketing"
-weight: 20
+weight: 9
 icon: "chart"
 description: "Digital marketing strategy, campaign creative, email, and landing pages for Denver businesses and growing brands."
 eyebrow: "Service"

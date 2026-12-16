@@ -80,20 +80,20 @@ capitalizeListTitles = false
 
 # Footer links are grouped by the `group` menu parameter.
 [[menu.footer]]
-  name = 'Marketing Consulting'
+  name = 'Health & Science Communication'
+  pageRef = '/services/health-science-communication'
+  weight = 1
+  [menu.footer.params]
+    group = 'Services'
+[[menu.footer]]
+  name = 'Strategy Review'
   pageRef = '/services/marketing-consulting'
   weight = 5
   [menu.footer.params]
     group = 'Services'
 [[menu.footer]]
-  name = 'Business Coaching'
-  pageRef = '/services/business-coaching'
-  weight = 45
-  [menu.footer.params]
-    group = 'Services'
-[[menu.footer]]
-  name = 'Ongoing Marketing Support'
-  pageRef = '/services/ongoing-marketing-support'
+  name = 'Care Plans'
+  pageRef = '/services/care-plans'
   weight = 46
   [menu.footer.params]
     group = 'Services'
@@ -104,15 +104,9 @@ capitalizeListTitles = false
   [menu.footer.params]
     group = 'Services'
 [[menu.footer]]
-  name = 'Digital Marketing'
-  pageRef = '/services/digital-marketing'
-  weight = 20
-  [menu.footer.params]
-    group = 'Services'
-[[menu.footer]]
-  name = 'Print Marketing'
-  pageRef = '/services/print-marketing'
-  weight = 30
+  name = 'Content Creation'
+  pageRef = '/services/content-creation'
+  weight = 8
   [menu.footer.params]
     group = 'Services'
 [[menu.footer]]
@@ -125,12 +119,6 @@ capitalizeListTitles = false
   name = 'Local SEO'
   pageRef = '/services/local-seo'
   weight = 42
-  [menu.footer.params]
-    group = 'Services'
-[[menu.footer]]
-  name = 'Branding & Strategy'
-  pageRef = '/services/branding'
-  weight = 44
   [menu.footer.params]
     group = 'Services'
 [[menu.footer]]
@@ -182,13 +170,13 @@ capitalizeListTitles = false
 # header, so a key written below [params.address] becomes params.address.<key>
 # and the theme never sees it.
 [params]
-  description = 'We help owner-led businesses choose marketing priorities and carry them into websites, content, and customer follow-up. Marketing consulting and design from Denver.'
+  description = 'Evidence-based marketing and communication for health and science. We help clinics, practitioners, wellness brands, and research teams explain their work clearly and honestly, from Denver.'
 
   # Company details. Nothing company-specific is hardcoded in the templates.
   companyName = 'Antilo'
   alternateNames = ['Antilo Consulting', 'Antilo Design', 'Antilo Consulting and Design']
   legalName = '' # Add the confirmed legal business name before launch.
-  tagline = 'Marketing consulting & design · Denver'
+  tagline = 'Health & science communication · Denver'
   # Add founded when the actual year is confirmed.
   email = '' # Add a confirmed public contact email.
   phone = ''

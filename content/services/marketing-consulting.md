@@ -2,12 +2,13 @@
 aliases:
   - "/services/consulting/"
   - "/services/digital-strategy/"
-title: "Marketing Consulting"
-weight: 5
+title: "Marketing & Communications Strategy"
+linkTitle: "Strategy Review"
+weight: 2
 icon: "compass"
-description: "A focused marketing review for owner-led businesses: we examine the problem, review the evidence, and deliver written priorities with a review conversation."
+description: "An evidence-based strategy review for health and science organizations: we examine one question, review the evidence, and deliver written priorities with a review conversation."
 eyebrow: "Service"
-lead: "A website can look dated and still have a deeper problem: people cannot tell what the business offers or why they should choose it. We help owners work out what needs to change before committing time and money to making more marketing."
+lead: "A website can look dated and still have a deeper problem: people cannot tell what you offer, who it is for, or why they should trust you. We help clinics, wellness brands, and research teams work out what needs to change before committing time and money to more marketing. We base the answer on evidence: what your audience actually asks, what your data shows, and which claims hold up."
 summary: "We investigate a specific marketing question and recommend what to change first."
 highlights:
   - "A focused review of your offer and marketing"
@@ -25,7 +26,7 @@ deliverables:
 
 ## One question gives the review a purpose
 
-We begin by agreeing on the decision the work should help you make. We might examine whether a website needs a rewrite or a rebuild, how to explain an expanded service, or where a small marketing budget would be most useful.
+We begin by agreeing on the decision the work should help you make. We might examine whether a website needs a rewrite or a rebuild, how to explain a new service or treatment, how to share a research program with a wider audience, or where a small marketing budget would be most useful.
 
 We define the materials we will review before we start. Depending on the question, these might include your main website pages, customer inquiries, email activity, search information, or sales materials. We use the evidence available and identify what it cannot tell us.
 
@@ -45,6 +46,6 @@ We need a person who can explain the business and make decisions about the next 
 
 We quote the review as a defined piece of work before it begins. The fee reflects the question, the number of materials or channels involved, and the research required. The proposal names the deliverables, dates, and responsibilities. It does not commit you to a redesign or ongoing support.
 
-We can carry the recommendations into a [website project](/services/website-design/), [brand and messaging work](/services/branding/), or [ongoing marketing support](/services/ongoing-marketing-support/). You can also use the findings with your own team.
+We can carry the recommendations into a [website project](/services/website-design/), [brand and messaging work](/services/branding/), or a [care plan](/services/care-plans/). You can also use the findings with your own team.
 
 [Tell us which marketing decision you are facing](/contact/).

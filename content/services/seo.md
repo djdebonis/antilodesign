@@ -2,11 +2,11 @@
 relatedWork: ["/work/tgb-flooring/"]
 
 title: "SEO"
-weight: 40
+weight: 5
 icon: "compass"
-description: "SEO strategy, on-page optimization, content planning, and technical review for businesses in Denver and beyond."
+description: "SEO for health and science organizations: research the questions people search before they book or buy, and build accurate, helpful pages that answer them."
 eyebrow: "Service"
-lead: "Useful search content starts with a real question. We look at what people are trying to understand and create pages that help them, with clear structure and a relevant next step. Research, writing, and the technical details work together here."
+lead: "Before someone books an appointment or tries a product, they search. Is this treatment right for me? What does recovery look like? Useful search content starts with a real question. We look at what people are trying to understand and create pages that help them, with clear structure and a relevant next step. Research, writing, and the technical details work together here."
 summary: "Connect the questions people search for with the value your business offers."
 highlights:
   - "Search intent and keyword research"

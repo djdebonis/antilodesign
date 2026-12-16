@@ -73,6 +73,10 @@ Together, the owner messaging, service-area copy, project storytelling, and rese
 
 Our work connected that story to a practical website resource: original local research, presented with care, and linked to the services behind it. The project gave TGB a foundation for marketing grounded in its own history, craftsmanship, and market.
 
+## Why this matters for health and science work
+
+This is evidence-based marketing at a small scale. We asked a real question, gathered data, explained the method and its limits, and refused to claim more than the numbers showed. That's the same discipline health and science communication calls for, whether the subject is hardwood floors, a new treatment, or a research finding. A clinic answering "what does recovery look like?" or a lab sharing early results needs the same honesty about what the evidence can and can't say.
+
 ## Work delivered
 
 - Owner messaging and local service content

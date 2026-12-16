@@ -1,6 +1,6 @@
 ---
 title: "Our philosophy"
-description: "Antilo’s approach to storytelling, authenticity, and alignment: marketing grounded in who you are, what you do, and the people you serve."
+description: "Antilo’s approach to storytelling, authenticity, accuracy, and alignment: health and science communication grounded in who you are, what the evidence shows, and the people you serve."
 eyebrow: "What guides our work"
 lead: "I care about helping people share their story and build something that feels like their own."
 menu:
@@ -34,6 +34,14 @@ There’s plenty we can learn from other people. But I want you to feel comforta
 To me, authenticity means being honest about what you care about and what you can offer. It means letting your experience and personality show up in the work. You don’t need to have everything figured out to tell people where you are and what you’re working toward.
 
 And if something I write doesn’t sound like you, I want you to tell me. You should have a say in how your business is represented. Working through that together is part of the job.
+
+## It should also be true
+
+In health and science, a good story carries extra weight. Someone might read your page while deciding whether to book an appointment, try a product, or trust a finding. That's a lot of responsibility for a few paragraphs.
+
+So I read the research before I write about it. I cite sources where they help, and I say plainly when the evidence is early, mixed, or more nuanced than a simple yes or no. I won't promise outcomes, invent results, or borrow credibility that isn't yours. If a claim needs a clinician's or a compliance reviewer's eye, I'll flag it.
+
+This doesn't make the writing dull. Some of the most compelling stories live right where research and experience don't neatly agree. Being honest about that is part of what makes people trust you.
 
 ## Making it fit your life and your business
 

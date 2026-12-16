@@ -235,4 +235,4 @@ It may reduce outside writing costs, but it still takes time. Ask what “supply
 
 Commission the decision before commissioning every possible deliverable. A focused planning conversation can identify the audience, the constraint, and the next useful scope. [This project brief](/blog/planning-your-marketing-project/) can help you prepare, even if several answers are still uncertain.
 
-Antilo connects coaching, consulting, design, and implementation around the stage you are in. [Tell us what you are trying to build or change](/contact/), and we can work out a scope with clear responsibilities and room to learn.
+Antilo connects strategy, writing, design, and implementation around the stage you are in. [Tell us what you are trying to build or change](/contact/), and we can work out a scope with clear responsibilities and room to learn.

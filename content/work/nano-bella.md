@@ -47,6 +47,10 @@ We developed full email flows and supporting systems in Klaviyo alongside the Sh
 
 The role combined the initial store build with ongoing Shopify management, product-page improvements, and email marketing. It reflects the hands-on work of developing an ecommerce website and continuing to improve how it serves the business.
 
+## Why this matters for health and science work
+
+Wellness brands live and die by the product page and the follow-up email. Those are the moments when someone decides whether to trust a product with their health. The same skills apply: answer the real question, show the evidence, and keep the conversation going after the first visit, without overpromising.
+
 ## Work delivered
 
 - Complete Shopify store build

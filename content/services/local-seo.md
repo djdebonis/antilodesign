@@ -2,11 +2,11 @@
 relatedWork: ["/work/tgb-flooring/"]
 
 title: "Local SEO"
-weight: 60
+weight: 6
 icon: "bulb"
-description: "Local SEO for Denver and Colorado businesses, including business profile review, local content, and consistent business information."
+description: "Local SEO for clinics and practitioners in Denver and beyond: Google Business Profile review, local service pages, and consistent practice information."
 eyebrow: "Service"
-lead: "People looking for help nearby need to know what you do, where you work, and why they might choose you. We help make that information easier to find and more specific to your business, from local service pages to your Google Business Profile."
+lead: "Someone searching for a physical therapist, dentist, or therapist nearby needs to know what you do, where you work, and why they might choose you. We help make that information easier to find and more specific to your business, from local service pages to your Google Business Profile."
 summary: "Help nearby customers find you, understand your services, and plan a visit or inquiry."
 highlights:
   - "Google Business Profile review"
