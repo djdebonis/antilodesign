@@ -1,7 +1,7 @@
 ---
 relatedWork: ["/work/colorado-sauce-company/", "/work/wild-spirit-mountain-lodge/"]
 title: "Brand Story & Strategy"
-weight: 2
+weight: 4
 icon: "spark"
 description: "Brand story, positioning, voice, and visual identity for wellness brands, from products to studios, retreats, and practices: give people something to connect with and a reason to come back."
 eyebrow: "Service"

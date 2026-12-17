@@ -1,7 +1,7 @@
 ---
 relatedWork: ["/work/colorado-sauce-company/"]
 title: "Packaging, Labels & Print"
-weight: 3
+weight: 5
 icon: "frame"
 description: "Label, packaging, and print design for wellness and health product brands, plus handouts, brochures, and signage for practices."
 eyebrow: "Service"

@@ -98,11 +98,11 @@ sections:
     limit: 3
   -
     type: "pricing"
-    title: "Start with a decision, a project, or a care plan."
+    title: "Grow the numbers that matter."
     eyebrow: "Ways to work together"
-    lead: "We offer a focused strategy review, a fixed-price project, or a monthly care plan. Each begins with an agreed question or scope, so we both know what the work needs to accomplish."
+    lead: "Repeat customers, product pages that convert, and being found when people search or ask AI. Each starts with a $750 audit, so you know what to fix first and how we'll measure it."
     tone: "muted"
-    note: "Scope, schedule, and pricing are confirmed in a proposal. Advertising, printing, and other outside costs are quoted separately."
+    note: "Audit fees are credited toward a project booked within 30 days. Scope, schedule, and fee are confirmed in a written proposal. Klaviyo, Shopify apps, advertising, and other outside costs are billed separately."
   -
     type: "faq"
     title: "Before we get started"

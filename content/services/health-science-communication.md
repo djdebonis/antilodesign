@@ -1,7 +1,7 @@
 ---
 relatedWork: ["/work/tgb-flooring/"]
 title: "Health & Science Communication"
-weight: 6
+weight: 8
 icon: "bulb"
 description: "Plain-language health and science communication: patient education, research summaries, explainers, and articles that are accurate, sourced, and easy to understand."
 eyebrow: "Service"

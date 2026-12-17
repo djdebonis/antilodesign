@@ -18,7 +18,8 @@ technologies:
   - "Wordpress"
 services:
   - "/services/website-design"
-  - "/services/digital-marketing"
+  - "/services/email-sms-retention"
+  - "/services/shopify-product-pages"
 ---
 
 ## The role behind the work

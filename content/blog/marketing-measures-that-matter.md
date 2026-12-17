@@ -79,4 +79,4 @@ Keep the limits visible: a person may see the handout and later search for your 
 
 Set aside time to ask three questions: what happened, what might explain it, and what should we do next? If inquiries are relevant but responses are slow, the next improvement may be a follow-up process. If visitors reach the right page but seem confused, review the offer and next step.
 
-Choose measures that help you improve the work. Through our [digital marketing work](/services/digital-marketing/), we can help you decide what to measure and how to use what you learn. For a smaller first step, [tell us what you’re trying to learn](/contact/).
+Choose measures that help you improve the work. Through our [email, product page, and search work](/services/), we can help you decide what to measure and how to use what you learn. For a smaller first step, [tell us what you’re trying to learn](/contact/).

@@ -4,7 +4,7 @@ aliases:
   - "/services/digital-strategy/"
 title: "Marketing & Communications Strategy"
 linkTitle: "Strategy Review"
-weight: 5
+weight: 7
 icon: "compass"
 description: "An evidence-based strategy review for health and science organizations: we examine one question, review the evidence, and deliver written priorities with a review conversation."
 eyebrow: "Service"
