@@ -3,7 +3,7 @@ relatedWork: ["/work/colorado-sauce-company/", "/work/wild-spirit-mountain-lodge
 title: "Brand Story & Strategy"
 weight: 2
 icon: "spark"
-description: "Brand story, positioning, voice, and visual identity for wellness brands: give customers something to connect with and a reason to come back."
+description: "Brand story, positioning, voice, and visual identity for wellness brands, from products to studios, retreats, and practices: give people something to connect with and a reason to come back."
 eyebrow: "Service"
 lead: "People don’t fall in love with an ingredient list. They fall in love with a brand that feels like it gets them. Sometimes the business has changed and the way it presents itself hasn’t caught up. Sometimes the idea is still taking shape. We help you work through what you offer, who it matters to, and how to express it in words and design. That gives the website, the packaging, and the rest of your marketing a shared place to begin."
 summary: "Find the story, voice, and identity that make customers recognize you, and remember you."

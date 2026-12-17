@@ -188,7 +188,7 @@ capitalizeListTitles = false
 # header, so a key written below [params.address] becomes params.address.<key>
 # and the theme never sees it.
 [params]
-  description = 'Brand storytelling and marketing for wellness brands, grounded in evidence. Labels, product pages, email, content, and websites that help customers connect, grow, and trust. From Denver.'
+  description = 'Brand storytelling and marketing for wellness brands, grounded in evidence: products, studios, retreats, practices, and health organizations. Websites, content, email, and packaging that help people connect, grow, and trust. From Denver.'
 
   # Company details. Nothing company-specific is hardcoded in the templates.
   companyName = 'Antilo'

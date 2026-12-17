@@ -37,9 +37,9 @@ Events depend on people hearing about them at the right time. We set up email ma
 
 This was not a one-time handoff. We have continued to support the lodge's goals as the business developed, which is the same rhythm we now offer through our [care plans](/services/care-plans/).
 
-## Why this matters for health and science work
+## Why this matters for wellness brands
 
-Retreats, wellness programs, and community health events all share the same challenge: helping people understand an experience before they arrive and making it easy to say yes. This project shows how we pair a practical website with steady email follow-up, and stay involved as the work evolves.
+Retreats, studios, wellness programs, and community events all share the same challenge: helping people understand an experience before they arrive and making it easy to say yes. This project shows how we pair a practical website with steady email follow-up, and stay involved as the work evolves.
 
 ## Work delivered
 

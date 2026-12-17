@@ -1,7 +1,7 @@
 -
   group: "general"
   question: "What does Antilo do?"
-  answer: "Antilo offers brand storytelling and marketing for wellness brands, grounded in evidence. We help wellness and health product brands, along with practitioners and research teams, find their story, connect with customers, and grow through labels, product pages, email, content, and websites. We offer a strategy review, fixed-price projects, and monthly care plans."
+  answer: "Antilo offers brand storytelling and marketing for wellness brands, grounded in evidence. We help wellness brands, from products to studios, retreats, practices, and health organizations, find their story, connect with customers, and grow through labels, product pages, email, content, and websites. We offer a strategy review, fixed-price projects, and monthly care plans."
 -
   group: "general"
   question: "Are you based in Denver?"
@@ -44,7 +44,7 @@
   answer: "Start with the problem. Whether inquiries have slowed, the website feels dated, or the marketing looks inconsistent, that gives us a useful place to begin."
 - group: "general"
   question: "Do you only work with health and science organizations?"
-  answer: "That is our focus. Most of our work is with wellness and health product brands, practitioners, research teams, and the organizations around them. We still support past clients and take on projects outside that scope when they are a good fit. Some of the most interesting work straddles the line between health, science, and everyday business."
+  answer: "That is our focus. Most of our work is with wellness brands: product companies, studios, retreats, practices, health tech, and the research teams and organizations around them. We still support past clients and take on projects outside that scope when they are a good fit. Some of the most interesting work straddles the line between health, science, and everyday business."
 - group: "general"
   question: "How do you handle health claims?"
   answer: "Carefully, whether the claim is on a label, a product page, or a clinic website. We work from published evidence and your own experts, cite sources, and avoid guarantees and miracle language. When the evidence is early or mixed, we say so. We are not clinicians, lawyers, or regulators, so we flag anything that needs your clinical, regulatory, or legal review before it goes out."

@@ -1,12 +1,12 @@
 ---
 title: "Antilo"
-description: "Brand storytelling and marketing for wellness brands, grounded in evidence. We help wellness and health product brands connect with customers, grow, and earn their trust, from the label to the inbox."
+description: "Brand storytelling and marketing for wellness brands, grounded in evidence. We help wellness products, studios, practices, retreats, and health organizations connect with the people they serve, grow, and earn their trust."
 sections:
   -
     type: "hero"
     title: "Build a wellness brand people love, and trust."
     eyebrow: "Brand storytelling & marketing for wellness brands · Denver"
-    lead: "We help wellness and health product brands grow by connecting with the people they serve. Why did you make this product? Who is it for? What should someone feel the first time they hold it? We find the story behind your brand and carry it onto your labels, product pages, emails, and social, so customers feel something when they meet you. Every claim stays grounded in evidence, which is part of why they keep coming back."
+    lead: "We help wellness brands grow by connecting with the people they serve: the products people reach for, the studios, practices, and retreats they visit, and the programs and organizations that support their health. Why did you start this? Who is it for? What should someone feel the first time they meet you? We find the story behind your brand and carry it onto your website, product pages, labels, emails, and social, so people feel something when they meet you. Every claim stays grounded in evidence, which is part of why they keep coming back."
     image: "images/antilo_consulting_landscape_sunset.jpg"
     imageAlt: "Sunlight filtering through pine trees onto a grassy forest floor"
     primary:
@@ -30,7 +30,7 @@ sections:
     type: "work"
     title: "From the label to the inbox. Brands people come back to."
     eyebrow: "Selected Case Studies"
-    lead: "A consumer product brand carried from the label to the Shopify store for Colorado Sauce Company. Shopify, product pages, and Klaviyo email for the online launch of Nano Bella, a hemp-derived wellness brand. Original research turned into useful content for TGB Flooring. Each project asked the question every wellness brand faces: how do we help people connect with what we make, and give them every reason to trust it?"
+    lead: "A consumer product brand carried from the label to the Shopify store for Colorado Sauce Company. Shopify, product pages, and Klaviyo email for the online launch of Nano Bella, a hemp-derived wellness brand. A website and email program that helps Wild Spirit Mountain Lodge bring people together for events. Original research turned into useful content for TGB Flooring. Each project asked the question every wellness brand faces: how do we help people connect with what we make, and give them every reason to trust it?"
     limit: 3
     feature: true
     link:
@@ -84,7 +84,7 @@ sections:
     type: "values"
     title: "Wellness brands, with a human voice"
     eyebrow: "Who we work with"
-    lead: "We work with people whose knowledge and care are central to what they offer. Most of all, that means wellness and health product brands: supplements, functional food and drink, personal care, and the products people choose for their health. It also means practitioners, researchers, and the organizations around them. Some of our work straddles the line between health and science. That's often where the most interesting stories are."
+    lead: "We work with people whose knowledge and care are central to what they offer. That means wellness product brands, from supplements to personal care. It means studios, gyms, retreats, and the experiences people seek out to feel well. It means clinics, practitioners, health tech, and the researchers and organizations around them. Some of our work straddles the line between health and science. That's often where the most interesting stories are."
     data: "audiences"
   -
     type: "process"
