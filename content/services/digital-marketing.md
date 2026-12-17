@@ -2,7 +2,7 @@
 relatedWork: ["/work/nano-bella/", "/work/colorado-sauce-company/"]
 title: "Ecommerce & Email for Wellness Brands"
 linkTitle: "Ecommerce & Email"
-weight: 3
+weight: 1
 icon: "chart"
 description: "Shopify stores, product pages, and Klaviyo email for wellness and health product brands: explain the product, earn trust, and keep the conversation going after the first order."
 eyebrow: "Service"

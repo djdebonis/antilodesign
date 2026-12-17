@@ -11,11 +11,11 @@ We bring writing, research, design, and website development together around that
 
 {{< personal-photo "david_debonis_entrepreneurship.JPG" >}}
 
-## Health and science, told honestly
+## Stories people connect with, claims you can stand behind
 
-Antilo focuses on health and science communication, and our first love is wellness and health product brands: supplements, functional food and drink, personal care, and the products people choose to feel better. Much of our client work has been with consumer product brands, from label redesigns to Shopify stores to Klaviyo email flows. We also work with practitioners, research teams, and the organizations that support them. Some projects sit squarely in a store. Others sit closer to the clinic or the lab. Plenty straddle the line, and we like it there.
+Antilo helps wellness brands grow by connecting with the people they serve. Our first love is wellness and health product brands: supplements, functional food and drink, personal care, and the products people choose to feel better. Much of our client work has been with consumer product brands, from label redesigns to Shopify stores to Klaviyo email flows. We also work with practitioners, research teams, and the organizations that support them. Some projects sit squarely in a store. Others sit closer to the clinic or the lab. Plenty straddle the line, and we like it there.
 
-People choosing a wellness product, exploring care, or trying to understand a new finding bring questions, uncertainty, and hope. They deserve clear language, thoughtful design, and honesty about what the evidence shows. We read the research, cite our sources, and say so when the answer is more nuanced than a headline. Marketing that overpromises might win a click. Communication that tells the truth earns trust.
+People choosing a wellness product want to feel something: that the brand gets them, that the people behind it care, that this might actually help. A good brand story gives them that. They also bring questions, uncertainty, and hope, and they deserve honesty about what the evidence shows. That's where our background in health and science communication comes in. We read the research, cite our sources, and say so when the answer is more nuanced than a headline. Marketing that overpromises might win a click. A story that connects and tells the truth earns a customer for years.
 
 ## Start with the work in front of us
 

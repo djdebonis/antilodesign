@@ -1,10 +1,10 @@
 ---
 aliases:
   - "/services/business-coaching/"
-title: "Health and science communication, with help carrying it through"
+title: "Brand storytelling and marketing for wellness brands"
 linkTitle: "Services"
-description: "Evidence-based marketing and communication for health and science: strategy, plain-language content, websites, search, and monthly care plans."
-lead: "We work with wellness and health product brands first, along with practitioners and research teams, who need experienced help with marketing and communication but do not have a full-time team. We can review what is getting in the way, recommend where to focus, and build the content, website, or materials the plan calls for."
+description: "Brand storytelling and marketing for wellness brands, grounded in evidence: ecommerce and email, brand story, packaging, content, websites, and monthly care plans."
+lead: "We work with wellness and health product brands first, along with practitioners and research teams, who need experienced help with marketing but do not have a full-time team. We help you connect with customers, grow, and earn their trust: we review what is getting in the way, recommend where to focus, and build the story, pages, emails, and materials the plan calls for."
 sections:
   - type: "pricing"
     title: "Ways to work together"

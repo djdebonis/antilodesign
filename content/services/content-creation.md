@@ -1,12 +1,12 @@
 ---
 relatedWork: ["/work/tgb-flooring/", "/work/nano-bella/"]
 title: "Content Creation"
-weight: 5
+weight: 4
 icon: "spark"
 description: "Content for wellness brands and health and science organizations: product pages, ingredient explainers, website copy, articles, newsletters, patient FAQs, and social posts that sound like you, answer real questions, and stay true to the evidence."
 eyebrow: "Service"
 lead: "Somewhere in your inbox is an email from a patient or customer asking the same question you have answered fifty times. That question is content. So is the story of why you started, the detail you notice that a competitor misses, and the thing you wish people understood before they call. We help you turn what you already know into writing people can find, read, and act on."
-summary: "Turn what you know into articles, emails, and pages that sound like you and answer real questions."
+summary: "Social posts, emails, articles, and pages that sound like you, build community, and answer real questions."
 highlights:
   - "Website and product-page copy"
   - "Articles, patient FAQs, guides, and original research"

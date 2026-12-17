@@ -80,9 +80,15 @@ capitalizeListTitles = false
 
 # Footer links are grouped by the `group` menu parameter.
 [[menu.footer]]
+  name = 'Brand Story & Strategy'
+  pageRef = '/services/branding'
+  weight = 3
+  [menu.footer.params]
+    group = 'Services'
+[[menu.footer]]
   name = 'Health & Science Communication'
   pageRef = '/services/health-science-communication'
-  weight = 1
+  weight = 9
   [menu.footer.params]
     group = 'Services'
 [[menu.footer]]
@@ -94,13 +100,13 @@ capitalizeListTitles = false
 [[menu.footer]]
   name = 'Ecommerce & Email'
   pageRef = '/services/digital-marketing'
-  weight = 6
+  weight = 1
   [menu.footer.params]
     group = 'Services'
 [[menu.footer]]
   name = 'Packaging & Labels'
   pageRef = '/services/print-marketing'
-  weight = 7
+  weight = 4
   [menu.footer.params]
     group = 'Services'
 [[menu.footer]]
@@ -182,13 +188,13 @@ capitalizeListTitles = false
 # header, so a key written below [params.address] becomes params.address.<key>
 # and the theme never sees it.
 [params]
-  description = 'Evidence-based marketing and communication for wellness and health product brands, practitioners, and science organizations. Labels, product pages, email, websites, and plain-language content, from Denver.'
+  description = 'Brand storytelling and marketing for wellness brands, grounded in evidence. Labels, product pages, email, content, and websites that help customers connect, grow, and trust. From Denver.'
 
   # Company details. Nothing company-specific is hardcoded in the templates.
   companyName = 'Antilo'
   alternateNames = ['Antilo Consulting', 'Antilo Design', 'Antilo Consulting and Design']
   legalName = '' # Add the confirmed legal business name before launch.
-  tagline = 'Health & science communication · Denver'
+  tagline = 'Brand storytelling for wellness brands · Denver'
   # Add founded when the actual year is confirmed.
   email = '' # Add a confirmed public contact email.
   phone = ''

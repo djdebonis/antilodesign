@@ -1,14 +1,14 @@
 ---
-relatedWork: ["/work/colorado-sauce-company/"]
-title: "Branding & Marketing Strategy"
-weight: 10
+relatedWork: ["/work/colorado-sauce-company/", "/work/wild-spirit-mountain-lodge/"]
+title: "Brand Story & Strategy"
+weight: 2
 icon: "spark"
-description: "Brand positioning, messaging, and visual identity for practices, wellness brands, and science organizations."
+description: "Brand story, positioning, voice, and visual identity for wellness brands: give customers something to connect with and a reason to come back."
 eyebrow: "Service"
-lead: "Sometimes the business has changed and the way it presents itself hasn’t caught up. Sometimes the idea is still taking shape. We help you work through what you offer, who it matters to, and how to express it in words and design. That gives the website, the packaging, and the rest of your marketing a shared place to begin."
-summary: "Find the words, identity, and direction that make your business recognizable."
+lead: "People don’t fall in love with an ingredient list. They fall in love with a brand that feels like it gets them. Sometimes the business has changed and the way it presents itself hasn’t caught up. Sometimes the idea is still taking shape. We help you work through what you offer, who it matters to, and how to express it in words and design. That gives the website, the packaging, and the rest of your marketing a shared place to begin."
+summary: "Find the story, voice, and identity that make customers recognize you, and remember you."
 highlights:
-  - "Positioning and messaging"
+  - "Brand story, positioning, and voice"
   - "Visual identity and brand guidance"
   - "Marketing priorities and planning"
 engagement: "Support for a new brand, a change in direction, or marketing that no longer reflects the business."

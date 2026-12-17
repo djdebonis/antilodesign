@@ -107,7 +107,7 @@ The result was a connected body of brand, design, content, and technical work su
 
 ## Why this matters for wellness brands
 
-Colorado Sauce Company is a consumer packaged goods brand, and this project covered the full CPG picture: label design that works on a shelf, a Shopify store for direct sales, a store locator for retail, email flows, and content that gives the product context. A supplement, functional beverage, or personal care brand needs the same pieces working together. The difference is that health products carry an extra responsibility to explain the ingredients and make claims the evidence supports. We bring both.
+Colorado Sauce Company is a consumer packaged goods brand built on a story people connect with: food, memories, and gathering around the table. This project carried that story across the full CPG picture: label design that works on a shelf, a Shopify store for direct sales, a store locator for retail, email flows, and content that gives the product context. A supplement, functional beverage, or personal care brand needs the same pieces working together. The difference is that health products carry an extra responsibility to explain the ingredients and make claims the evidence supports. We bring both.
 
 ## Work delivered
 
