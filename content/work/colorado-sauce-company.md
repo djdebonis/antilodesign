@@ -23,6 +23,8 @@ stats:
     label: "Monthly online sales: none before the Shopify store, $1,000+ after"
   - value: "Hundreds"
     label: "Email signups in the first few months"
+  - value: "1,348"
+    label: "Google search impressions for \"colorado hot sauce\", a search that doesn't include the brand's name"
 technologies:
   - "Adobe Illustrator"
   - "Shopify"
@@ -102,6 +104,10 @@ Alongside the store and email work, we created SEO-optimized recipe pages featur
 These pages gave the products context beyond the catalog. Someone exploring a recipe could encounter a sauce through the meal it helped create, with the content designed to support product discovery and encourage a purchase. Search optimization was part of that work, helping shape the recipes as an additional route into the website.
 
 The recipes also brought the project back to the story at its heart. Food, memories, and gathering together became subjects the brand could explore through practical content, extending the identity into the experience of using the products.
+
+## Showing up when people search
+
+The search work paid off beyond the brand's own name. In Google Search Console, the site earned 1,348 impressions and 62 clicks for "colorado hot sauce," plus 264 impressions for "colorado hot sauce companies" and 226 for "colorado hot sauces." Those are people looking for a Colorado sauce who hadn't heard of the company yet. Searches for the new name, "colorado sauce company," brought 222 clicks, and the old Yampa Valley name still sent visitors to the new store.
 
 ## One transition, carried through the whole experience
 
