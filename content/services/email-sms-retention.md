@@ -4,7 +4,7 @@ aliases:
 relatedWork: ["/work/nano-bella/", "/work/wild-spirit-mountain-lodge/"]
 title: "Email Marketing"
 linkTitle: "Email Marketing"
-weight: 5
+weight: 2
 icon: "mail"
 description: "Email and SMS marketing for wellness brands: welcome, abandoned cart, and reorder flows plus monthly campaigns, built in Klaviyo or the platform you already use."
 eyebrow: "Service"

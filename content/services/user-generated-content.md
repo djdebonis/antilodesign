@@ -1,7 +1,7 @@
 ---
 title: "User-Generated Content (UGC)"
 linkTitle: "UGC Videos"
-weight: 6
+weight: 4
 icon: "users"
 description: "UGC videos for health and wellness brands: honest, real-person product videos for ads, product pages, email, and social, made only for products we genuinely believe in."
 eyebrow: "Service"

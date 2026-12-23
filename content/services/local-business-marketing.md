@@ -1,7 +1,7 @@
 ---
 relatedWork: ["/work/wild-spirit-mountain-lodge/", "/work/tgb-flooring/"]
 title: "Local Business Marketing"
-weight: 4
+weight: 6
 icon: "pin"
 description: "Marketing for local wellness businesses: studios, gyms, clinics, practitioners, retreats, and shops. Fill classes, appointments, and events with people from your own community."
 eyebrow: "Service"
