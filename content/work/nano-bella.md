@@ -2,7 +2,7 @@
 title: "Nano Bella"
 linkTitle: "Nano Bella: building the store and the conversations around it"
 description: "David DeBonis’s contribution to the ecommerce launch of Nano Bella, a hemp-derived wellness brand: building the Shopify store, optimizing product pages, and setting up Klaviyo email flows as Shopify Manager and Email Marketer."
-summary: "Hands-on ecommerce work for a hemp-derived wellness brand: the Shopify store build, product-page optimization, and Klaviyo email flows, delivered as Shopify Manager and Email Marketer."
+summary: "Conversion from 1.2% to 3.1% and 52% of revenue from email: hands-on ecommerce work for a hemp-derived wellness brand: the Shopify store build, product-page optimization, and Klaviyo email flows, delivered as Shopify Manager and Email Marketer."
 industry: "Wellness products · Hemp-derived"
 category: "Shopify & Email Marketing"
 interiorLead: "A product page and an email meet people at different moments. Nano Bella sells hemp-derived wellness products: a tincture, a muscle balm, and skincare. As Shopify Manager and Email Marketer, David helped launch the brand online, building the Shopify store, optimizing product pages, and setting up email flows in Klaviyo."
@@ -11,6 +11,13 @@ interiorOnly: false
 interiorPortfolio: true
 interiorOrder: 3
 weight: 3
+stats:
+  - value: "1.2% → 3.1%"
+    label: "Average conversion rate, old WordPress-based store to the new Shopify store"
+  - value: "0 → 850"
+    label: "Email subscribers, built from scratch"
+  - value: "52%"
+    label: "Share of revenue from email marketing"
 technologies:
   - "Shopify"
   - "Klaviyo"
@@ -39,13 +46,15 @@ I built the Shopify store for Nano Bella, then continued working on the shopping
 
 A product page needs to help someone move from interest to a decision. We optimized Nano Bella’s product pages around that purpose, working on the part of the shopping experience where people consider what they want to purchase.
 
-**Conversion rate increased to three times its previous level following the product-page optimization.** This result comes from David’s account of the work. It describes the conversion improvement associated with that project, rather than a claim about revenue or the performance of the business as a whole.
+**The average conversion rate rose from about 1.2% on the old WordPress-based site to about 3.1% on the new Shopify store,** after I pitched the switch, built the store, and built out the product pages. That's more than two and a half times as many visitors becoming customers.
 
 The store and its product pages were one part of the experience. Email provided another way to communicate with people beyond their visit to the website.
 
 ## Developing the Klaviyo email systems
 
 We developed full email flows and supporting systems in Klaviyo alongside the Shopify store. This extended the work beyond the storefront into the email communication around the products.
+
+**The email list grew from zero to about 850 subscribers, and email marketing came to account for 52% of revenue.** Leadership set the promotions and overall strategy; I built and ran the flows and sends within that direction.
 
 The role combined the initial store build with ongoing Shopify management, product-page improvements, and email marketing. It reflects the hands-on work of developing an ecommerce website and continuing to improve how it serves the business.
 
