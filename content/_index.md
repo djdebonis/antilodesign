@@ -52,6 +52,7 @@ sections:
     data: "offer"
   -
     type: "services"
+    limit: 8
     title: "Bring your brand to the people who need it."
     eyebrow: "Our services"
     lead: "Maybe your product is great but your brand doesn't feel like anyone yet. Maybe your product pages list ingredients but never tell people why they'll love it. Maybe your email list is quiet and your customers buy once and disappear. Maybe you're starting from a blank page. In any case, we connect story, design, and evidence around the problem that matters most."
@@ -98,11 +99,11 @@ sections:
     limit: 3
   -
     type: "pricing"
-    title: "Grow the numbers that matter."
+    title: "Start small, build, or keep it moving."
     eyebrow: "Ways to work together"
-    lead: "Repeat customers, product pages that convert, and being found when people search or ask AI. Each starts with a $750 audit, so you know what to fix first and how we'll measure it."
+    lead: "Begin with a $750 review of one part of your marketing, take on a fixed-price project, or get steady monthly help. You'll know the price before we start."
     tone: "muted"
-    note: "Audit fees are credited toward a project booked within 30 days. Scope, schedule, and fee are confirmed in a written proposal. Klaviyo, Shopify apps, advertising, and other outside costs are billed separately."
+    note: "Review fees are credited toward a project booked within 30 days. Scope, schedule, and fee are confirmed in a written proposal. Klaviyo, Shopify apps, advertising, and other outside costs are billed separately."
   -
     type: "faq"
     title: "Before we get started"

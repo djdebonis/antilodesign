@@ -2,14 +2,14 @@
 aliases:
   - "/services/digital-marketing/"
 relatedWork: ["/work/nano-bella/", "/work/wild-spirit-mountain-lodge/"]
-title: "Email & SMS Retention"
-linkTitle: "Email & SMS Retention"
-weight: 1
+title: "Email Marketing"
+linkTitle: "Email Marketing"
+weight: 5
 icon: "mail"
-description: "Klaviyo email and SMS for wellness brands: welcome, abandoned cart, and reorder flows that turn first orders into repeat customers, measured in revenue you can see."
+description: "Email and SMS marketing for wellness brands: welcome, abandoned cart, and reorder flows plus monthly campaigns, built in Klaviyo or the platform you already use."
 eyebrow: "Service"
-lead: "Most wellness brands work hard for a first order, then go quiet. The customer liked the product, but nobody reminded them when they were about to run out, asked how it was going, or gave them a reason to come back. We build the Klaviyo flows and campaigns that keep the conversation going, in your brand's voice, with every claim backed by evidence. The results show up in your dashboard: revenue from each flow, repeat orders, and email's share of your sales."
-summary: "Klaviyo flows and campaigns that turn first orders into repeat customers."
+lead: "Most wellness brands work hard for a first order, then go quiet. The customer liked the product, but nobody reminded them when they were about to run out, asked how it was going, or gave them a reason to come back. We build the email flows and campaigns that keep the conversation going, in Klaviyo or the platform you already use, in your brand's voice, with every claim backed by evidence. The results show up in your dashboard: revenue from each flow, repeat orders, and email's share of your sales."
+summary: "Email flows and campaigns that turn first orders into repeat customers, in Klaviyo or the platform you use."
 highlights:
   - "Retention audit: $750, credited toward a build"
   - "Flow builds from $2,500"

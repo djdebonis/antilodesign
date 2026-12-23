@@ -1,18 +1,19 @@
 ---
 relatedWork: ["/work/colorado-sauce-company/", "/work/nano-bella/"]
-title: "Website Design"
-weight: 9
+title: "Website Development"
+weight: 1
 icon: "code"
-description: "Website design for clinics, practitioners, wellness brands, and research teams that want to look credible, explain their services clearly, and turn interest into appointments and inquiries."
+description: "Website development for wellness brands, studios, clinics, and health startups: websites and Shopify stores that explain what you do, earn trust, and turn visits into bookings and sales."
 eyebrow: "Service"
 lead: "Your website is a place where people try to understand your work. What do you treat or study? Is it for them? Do you take their insurance? How do they book? We work through those questions with you, then bring the pages, copy, and design together around the answers. The result should feel like your business and make sense to the people using it."
-summary: "Give people a clear picture of your business and a reason to take the next step."
+summary: "Websites and Shopify stores that explain what you do and turn visits into bookings and sales."
 highlights:
-  - "Website planning and copy direction"
-  - "Responsive page design"
-  - "Launch planning and editor guidance"
-engagement: "A new website, a redesign, or improvements to the pages you already have."
-timeline: "We plan the schedule around your pages, content, and the features that need to be built and tested."
+  - "Product page or homepage teardown: $750"
+  - "Websites from $3,000"
+  - "Shopify stores from $4,500"
+  - "Product page rewrites from $3,000"
+engagement: "Start with a $750 teardown of your most important page, or go straight to a new website, a Shopify store, a redesign, or rewrites of the product pages that earn most of your revenue. Launching a new business or product? We can build the site around the launch."
+timeline: "A teardown takes three business days. A product page rewrite takes about two weeks; most websites and stores take four to eight weeks, depending on pages and content."
 benefits:
   -
     title: "Make your offer clear"
@@ -51,6 +52,7 @@ deliverables:
 aliases:
   - "/services/web-development/"
   - "/services/ui-ux-design/"
+  - "/services/shopify-product-pages/"
 ---
 
 ## What should your website help people do?
@@ -60,3 +62,9 @@ A website is often the place where every other marketing effort lands. An ad, a 
 We start with your customers and your offer, then plan the pages and content that connect them. Design choices serve the message: clear hierarchy, useful imagery, and enough room for people to find what they need.
 
 Platform choice is specific to the project: the business needs, the content, and the way the site will be maintained guide that decision.
+
+## Shopify stores and product pages
+
+Someone lands on your product page with a question. Is this right for me? What is actually in it? Does it work? The page has to answer honestly, quickly, and on a phone. For Shopify brands, we build or rebuild the store, rewrite the product pages that earn most of your revenue, and fix what slows people down between the product page and checkout. Then we measure what changed: conversion rate, add-to-cart rate, and revenue per visitor, before and after.
+
+Shopify apps, themes, hosting, and other outside costs are billed separately.

@@ -27,7 +27,6 @@ services:
   - "/services/branding"
   - "/services/print-marketing"
   - "/services/website-design"
-  - "/services/shopify-product-pages"
   - "/services/seo"
 ---
 

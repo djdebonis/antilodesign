@@ -1,18 +1,18 @@
 ---
 relatedWork: ["/work/tgb-flooring/"]
 
-title: "Local SEO"
-weight: 10
+title: "Local SEO & Google Business Profile"
+weight: 3
 icon: "bulb"
-description: "Local SEO for clinics and practitioners in Denver and beyond: Google Business Profile review, local service pages, and consistent practice information."
+description: "Local SEO and Google Business Profile optimization for studios, clinics, practitioners, and local wellness businesses in Denver and beyond."
 eyebrow: "Service"
 lead: "Someone searching for a physical therapist, dentist, or therapist nearby needs to know what you do, where you work, and why they might choose you. We help make that information easier to find and more specific to your business, from local service pages to your Google Business Profile."
 summary: "Help nearby customers find you, understand your services, and plan a visit or inquiry."
 highlights:
-  - "Google Business Profile review"
-  - "Local service and location content"
-  - "Business listing consistency"
-engagement: "Help with your business profile, local service pages, and the information customers rely on to find you."
+  - "Google Business Profile tune-up: $750"
+  - "Local service and location pages"
+  - "Reviews, listings, and ongoing local SEO from $750/month"
+engagement: "Start with a $750 Google Business Profile tune-up: we review and improve your profile, categories, services, photos, and posts, and check your listings. Then local pages, a review plan, or monthly local SEO from $750/month."
 timeline: "We plan around access to your website and profiles, the corrections needed, and the content we will develop."
 benefits:
   -

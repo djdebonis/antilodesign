@@ -1,7 +1,7 @@
 ---
 relatedWork: ["/work/colorado-sauce-company/"]
 title: "Packaging, Labels & Print"
-weight: 5
+weight: 8
 icon: "frame"
 description: "Label, packaging, and print design for wellness and health product brands, plus handouts, brochures, and signage for practices."
 eyebrow: "Service"
@@ -12,7 +12,7 @@ highlights:
   - "Patient handouts, brochures, and sales collateral"
   - "Direct mail and promotional pieces"
   - "Signage and event materials"
-engagement: "Design for a single printed piece or a connected set of packaging, signage, and marketing materials."
+engagement: "Design for a single printed piece or a connected set of packaging, signage, and marketing materials. Print projects are quoted individually."
 timeline: "We work back from when you need the finished pieces, allowing for review, proofs, and the printer’s production schedule."
 benefits:
   -

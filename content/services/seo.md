@@ -1,9 +1,9 @@
 ---
 relatedWork: ["/work/tgb-flooring/"]
 
-title: "SEO & AI Search"
-linkTitle: "SEO & AI Search"
-weight: 3
+title: "SEO & AI Search (GEO)"
+linkTitle: "SEO & GEO"
+weight: 2
 icon: "compass"
 description: "SEO and AI search (GEO) for wellness brands: be the answer when people search Google or ask ChatGPT what to buy, with evidence-backed pages and clean product data."
 eyebrow: "Service"

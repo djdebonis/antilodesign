@@ -19,7 +19,6 @@ technologies:
 services:
   - "/services/website-design"
   - "/services/email-sms-retention"
-  - "/services/shopify-product-pages"
 ---
 
 ## The role behind the work

@@ -1,7 +1,7 @@
 ---
 relatedWork: ["/work/tgb-flooring/", "/work/nano-bella/"]
 title: "Content Creation"
-weight: 6
+weight: 10
 icon: "spark"
 description: "Content for wellness brands and health and science organizations: product pages, ingredient explainers, website copy, articles, newsletters, patient FAQs, and social posts that sound like you, answer real questions, and stay true to the evidence."
 eyebrow: "Service"
