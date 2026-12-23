@@ -14,7 +14,7 @@ highlights:
   - "A focused review of your offer and marketing"
   - "Written findings and recommended priorities"
   - "A review conversation and implementation choices"
-engagement: "A standalone marketing review. We agree on one business question and the materials we will examine. Implementation is a separate choice."
+engagement: "A standalone $750 marketing review. We agree on one business question and the materials we will examine. Implementation is a separate choice."
 timeline: "We work in three stages: a working conversation, our review and written findings, then a review conversation. We agree on dates after confirming access to the materials."
 relatedWork: ["/work/tgb-flooring/", "/work/colorado-sauce-company/"]
 deliverables:

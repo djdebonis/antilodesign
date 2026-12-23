@@ -1,6 +1,6 @@
 ---
 title: "Meet David"
-description: "Meet David DeBonis, founder of Antilo: a writer and marketer who helps health and science organizations tell their story clearly and honestly."
+description: "Meet David DeBonis, founder of Antilo: a marketer and writer who helps health and wellness brands win more customers with honest, evidence-backed marketing."
 linkTitle: "Meet David"
 lead: ""
 ---

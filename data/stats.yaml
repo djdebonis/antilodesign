@@ -1,12 +1,8 @@
--
-  value: "Denver"
-  label: "Based in Colorado"
--
-  value: "Story + Science"
-  label: "Brands people connect with and trust"
--
-  value: "Plain language"
-  label: "Research people can understand"
--
-  value: "Label to inbox"
-  label: "Packaging, Shopify, and email"
+- value: "1.2% → 3.1%"
+  label: "Store conversion rate after a Shopify rebuild and new product pages (Nano Bella)"
+- value: "52%"
+  label: "Share of revenue from email at Nano Bella, where David ran Shopify and email"
+- value: "$0 → $1,000+"
+  label: "Monthly online sales from a sauce brand's first online store (Colorado Sauce Company)"
+- value: "Page 1"
+  label: "Google rankings for two local searches, plus a spot in Google's AI Overview (TGB Flooring)"
