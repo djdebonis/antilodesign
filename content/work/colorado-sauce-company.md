@@ -24,7 +24,7 @@ stats:
   - value: "Hundreds"
     label: "Email signups in the first few months"
   - value: "1,348"
-    label: "Google search impressions for \"colorado hot sauce\", a search that doesn't include the brand's name"
+    label: "Google search impressions in 16 months for \"colorado hot sauce\", a search that doesn't include the brand's name"
 technologies:
   - "Adobe Illustrator"
   - "Shopify"
@@ -107,7 +107,7 @@ The recipes also brought the project back to the story at its heart. Food, memor
 
 ## Showing up when people search
 
-The search work paid off beyond the brand's own name. In Google Search Console, the site earned 1,348 impressions and 62 clicks for "colorado hot sauce," plus 264 impressions for "colorado hot sauce companies" and 226 for "colorado hot sauces." Those are people looking for a Colorado sauce who hadn't heard of the company yet. Searches for the new name, "colorado sauce company," brought 222 clicks, and the old Yampa Valley name still sent visitors to the new store.
+The search work paid off beyond the brand's own name. Over the last 16 months, a period that covers our roughly 14 months of work together, Google Search Console shows the site earned 1,348 impressions and 62 clicks for "colorado hot sauce," plus 264 impressions for "colorado hot sauce companies" and 226 for "colorado hot sauces." Those are people looking for a Colorado sauce who hadn't heard of the company yet. Searches for the new name, "colorado sauce company," brought 222 clicks, and the old Yampa Valley name still sent visitors to the new store.
 
 ## One transition, carried through the whole experience
 
