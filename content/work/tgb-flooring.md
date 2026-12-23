@@ -11,10 +11,17 @@ featured: true
 weight: 2
 description: "How we connected TGB Flooring’s family history and craftsmanship with local website content, project storytelling, and research into 117 Highlands Ranch home listings."
 lead: "We helped a local flooring contractor turn decades of experience into a richer website story, practical homeowner content, and original research grounded in its market."
-summary: "Owner messaging, service-area content, and project stories supported by an original comparison of hardwood and laminate in 117 Highlands Ranch home listings."
+summary: "About 30% more website clicks, page-one rankings, and a spot in Google's AI Overview: owner messaging, service-area content, and project stories supported by an original comparison of hardwood and laminate in 117 Highlands Ranch home listings."
 headline: "Local SEO · Original research · Project storytelling"
 challenge: "TGB Flooring had years of experience behind its work. The website needed to make that knowledge tangible for homeowners: who was doing the work, how the company approached specific flooring challenges, and what people should consider before starting a project."
 solution: "We developed owner messaging, service-area copy, and project stories, then built an HTML research resource comparing hardwood and laminate in local home listings. The work connected homeowner education with TGB’s installation, refinishing, and repair services."
+stats:
+  - value: "~30%"
+    label: "More website clicks"
+  - value: "Page 1"
+    label: "Google results for \"hardwood floors littleton\" and \"hardwood floors in highlands ranch\""
+  - value: "AI Overview"
+    label: "Listed in Google's AI answer for Highlands Ranch flooring"
 technologies:
   - "HTML"
   - "Structured data"
@@ -72,6 +79,12 @@ Keeping those boundaries visible allowed the resource to be useful on its own te
 Together, the owner messaging, service-area copy, project storytelling, and research gave TGB a more specific story to tell. Its experience became material homeowners could read, recognize, and use as they explored their options.
 
 Our work connected that story to a practical website resource: original local research, presented with care, and linked to the services behind it. The project gave TGB a foundation for marketing grounded in its own history, craftsmanship, and market.
+
+## The results
+
+Website clicks rose by about 30%. TGB now ranks on page one of Google for "hardwood floors littleton" and "hardwood floors in highlands ranch." It also appears in Google's AI Overview when people ask about flooring help in Highlands Ranch, listed with its 5.0 rating and a link to its Highlands Ranch services page. The founder told us he noticed the difference in inquiries, though we didn't measure calls directly.
+
+![TGB Flooring listed in a Google AI Overview answer: 5.0 out of 5 from 24 reviews, covering Highlands Ranch repair, refinishing, and stairs, with a link to TGB Flooring Highlands Ranch services](images/tgb_google_ai_overview.png)
 
 ## Why this matters for health and science work
 

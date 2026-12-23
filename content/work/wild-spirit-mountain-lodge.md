@@ -2,7 +2,7 @@
 title: "Wild Spirit Mountain Lodge"
 linkTitle: "Wild Spirit Mountain Lodge: helping people find their way to the experience"
 description: "Website and email marketing for Wild Spirit Mountain Lodge, a mountain lodge that brings people together for events: platform selection, website pages, copy, and ongoing support."
-summary: "Platform selection, website pages, copy, and email marketing for a mountain lodge that brings people together for events, with continued support as the business grew."
+summary: "150 new email subscribers and a website that brings people to events: platform selection, website pages, copy, and email marketing for a mountain lodge that brings people together for events, with continued support as the business grew."
 client: "Wild Spirit Mountain Lodge"
 industry: "Lodging & events"
 category: "Website & Email Marketing"
@@ -12,6 +12,9 @@ interiorOnly: true
 interiorPortfolio: true
 interiorOrder: 4
 weight: 4
+stats:
+  - value: "+150"
+    label: "Email subscribers, an audience large enough to support regular weekend events"
 services:
   - "/services/website-design"
   - "/services/care-plans"
