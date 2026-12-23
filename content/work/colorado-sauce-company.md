@@ -14,10 +14,15 @@ featured: true
 weight: 1
 description: "How we helped Yampa Valley Sauce Company become Colorado Sauce Company through a rebrand, a full label redesign, a Wix-to-Shopify rebuild, email marketing, and optimized website content."
 lead: "From Yampa Valley roots to a broader Colorado identity, we brought the brand’s next chapter to life across its labels, online store, and customer communications."
-summary: "A brand transition carried through redesigned labels, a complete move from Wix to Shopify, and content that connects the sauces to the meals and moments they belong in."
+summary: "From zero online sales to $1,000+ a month: a brand transition carried through redesigned labels, a complete move from Wix to Shopify, and content that connects the sauces to the meals and moments they belong in."
 headline: "Brand transition · Label redesign · Shopify rebuild"
 challenge: "Yampa Valley Sauce Company came to us when they were starting their transition to Colorado Sauce Company. They needed new everything: new logos, new labels, new emails, new websites. As Yampa Valley Sauce Company became Colorado Sauce Company, the business needed a broader identity that preserved its connection to home. That change needed to carry through the packaging, website, shopping experience, and ongoing customer communications."
 solution: "We connected the brand story with updated logos, redesigned and improved labels, a Shopify ecommerce rebuild, carefully designed product pages, a store locator, email marketing flows, newsletter opt-ins, and search-focused recipe content."
+stats:
+  - value: "$0 → $1,000+"
+    label: "Monthly online sales, from no online store to a working Shopify shop"
+  - value: "Hundreds"
+    label: "Email signups in the first few months"
 technologies:
   - "Adobe Illustrator"
   - "Shopify"
