@@ -20,7 +20,7 @@ challenge: "Yampa Valley Sauce Company came to us when they were starting their 
 solution: "We connected the brand story with updated logos, redesigned and improved labels, a Shopify ecommerce rebuild, carefully designed product pages, a store locator, email marketing flows, newsletter opt-ins, and search-focused recipe content."
 stats:
   - value: "$0 → $1,000+"
-    label: "Monthly online sales, from no online store to a working Shopify shop"
+    label: "Monthly online sales: none before the Shopify store, $1,000+ after"
   - value: "Hundreds"
     label: "Email signups in the first few months"
 technologies:
