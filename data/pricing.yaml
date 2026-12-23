@@ -13,11 +13,11 @@
     label: "Start a conversation"
     url: "/contact/"
 - name: "Build something"
-  price: "From $1,050"
+  price: "From $100"
   unit: "fixed-price project"
   text: "A defined piece of work with an agreed scope, price, and timeline."
   features:
-    - "UGC video packs from $1,050"
+    - "UGC videos from $100 (introductory price)"
     - "Email flow builds from $2,500"
     - "Websites from $3,000; Shopify stores from $4,500"
     - "SEO and AI search foundations from $3,500"

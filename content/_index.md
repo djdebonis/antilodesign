@@ -4,33 +4,33 @@ description: "Brand storytelling and marketing for wellness brands, grounded in 
 sections:
   -
     type: "hero"
-    title: "Build a wellness brand people love, and trust."
-    eyebrow: "Brand storytelling & marketing for wellness brands · Denver"
-    lead: "We help wellness brands grow by connecting with the people they serve: the products people reach for, the studios, practices, and retreats they visit, and the programs and organizations that support their health. Why did you start this? Who is it for? What should someone feel the first time they meet you? We find the story behind your brand and carry it onto your website, product pages, labels, emails, and social, so people feel something when they meet you. Every claim stays grounded in evidence, which is part of why they keep coming back."
+    title: "Win more customers for your wellness brand, and keep them coming back."
+    eyebrow: "Marketing for health and wellness brands · Denver"
+    lead: "We build the websites, emails, search content, and videos that bring new customers to wellness product brands, studios, clinics, and practices, then turn first-time buyers into regulars. Every claim is checked against the evidence, so the trust you earn lasts."
     image: "images/antilo_consulting_landscape_sunset.jpg"
     imageAlt: "Sunlight filtering through pine trees onto a grassy forest floor"
     primary:
       label: "Start a conversation"
       url: "/contact/"
     secondary:
-      label: "Explore our services"
+      label: "See services and prices"
       url: "/services/"
     note: "Denver roots. Real stories. Claims you can stand behind."
     facts:
       -
-        value: "Connect"
-        label: "A brand story your customers feel"
+        value: "Get found"
+        label: "SEO, AI search, local search, and social"
       -
-        value: "Grow"
-        label: "Product pages, email, and content that sell"
+        value: "Convert"
+        label: "Websites and product pages that sell"
       -
-        value: "Trust"
-        label: "Claims you can stand behind"
+        value: "Bring them back"
+        label: "Email flows that drive repeat sales"
   -
     type: "work"
-    title: "From the label to the inbox. Brands people come back to."
-    eyebrow: "Selected Case Studies"
-    lead: "A consumer product brand carried from the label to the Shopify store for Colorado Sauce Company. Shopify, product pages, and Klaviyo email for the online launch of Nano Bella, a hemp-derived wellness brand. A website and email program that helps Wild Spirit Mountain Lodge bring people together for events. Original research turned into useful content for TGB Flooring. Each project asked the question every wellness brand faces: how do we help people connect with what we make, and give them every reason to trust it?"
+    title: "Stories of brands we've worked with"
+    eyebrow: "Case studies"
+    lead: "Real businesses, what they needed, and what we built for them: a rebrand and move to Shopify, an online store and email launch for a wellness brand, local search and original research for a contractor, and a website and event emails for a mountain lodge."
     limit: 3
     feature: true
     link:
@@ -42,18 +42,18 @@ sections:
     eyebrow: "Who we serve"
   -
     type: "content"
-    title: "Your story is your brand's greatest asset."
-    eyebrow: "A different starting point"
+    title: "Marketing that fits the time and budget you actually have."
+    eyebrow: "How we start"
   -
     type: "values"
-    title: "How we help move your work forward."
-    eyebrow: "Our offer"
+    title: "From plan to launch to results."
+    eyebrow: "How we work"
     lead: "We meet you where you're at. We look at the time, resources, and goals. We open a dialogue about what is both ambitious and realistic, who your customers are, and what will make them care. Then we help you choose a direction, build what it calls for, and keep it useful as your brand grows."
     data: "offer"
   -
     type: "services"
     limit: 8
-    title: "Bring your brand to the people who need it."
+    title: "Eight ways we help you grow."
     eyebrow: "Our services"
     lead: "Maybe your product is great but your brand doesn't feel like anyone yet. Maybe your product pages list ingredients but never tell people why they'll love it. Maybe your email list is quiet and your customers buy once and disappear. Maybe you're starting from a blank page. In any case, we connect story, design, and evidence around the problem that matters most."
     tone: "muted"
@@ -61,8 +61,14 @@ sections:
       label: "Explore all services"
       url: "/services/"
   -
+    type: "stats"
+    data: "industry_stats"
+    title: "Why these services pay off"
+    eyebrow: "By the numbers"
+    lead: "Industry benchmarks for wellness and ecommerce brands, from Klaviyo, Shopify, and Eevy.ai."
+  -
     type: "about"
-    title: "Your brand deserves to be felt, not just seen."
+    title: "Marketing that sells without overpromising."
     eyebrow: "Meet Antilo"
     lead: "Running a wellness brand asks you to care about a hundred things at once. Telling your story well is usually the one that gets pushed to the end of the list. We help you find the words, build the pages, and reach the people who will love what you make, while keeping every message honest."
     tone: "muted"
@@ -89,7 +95,7 @@ sections:
     data: "audiences"
   -
     type: "process"
-    title: "Good questions before good design."
+    title: "How a project works, step by step."
     eyebrow: "The process"
     tone: "muted"
   -

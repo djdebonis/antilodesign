@@ -8,10 +8,10 @@ eyebrow: "Service"
 lead: "People trust people. A short, honest video of someone actually using your product, explaining why they reach for it, and showing what it's like, often does more than a polished ad. We make UGC-style videos for wellness brands: unboxings, routines, first impressions, how-to-use demos, and talking-head testimonials. We only make videos for products we believe in, we use the product before we film, and we never say anything the evidence or our own experience doesn't support."
 summary: "Honest, real-person product videos for ads, product pages, email, and social."
 highlights:
-  - "Single UGC video: $350"
-  - "Three-video pack: $1,050"
+  - "Introductory price: $100 for one video"
+  - "Three videos for $250"
   - "Paid ad usage rights and raw footage available"
-engagement: "Order a single video to try it, or a three-video pack with different hooks for testing. Organic use on your own channels is included; paid ad usage rights, raw footage, and monthly content are quoted as add-ons."
+engagement: "Introductory pricing: $100 for one video, or $250 for three. Order a single video to try it, or three with different hooks for testing. Organic use on your own channels is included; paid ad usage rights, raw footage, and monthly content are quoted as add-ons."
 timeline: "About two weeks after the product arrives, including time to actually use it before filming."
 benefits:
   -
