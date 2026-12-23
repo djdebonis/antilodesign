@@ -1,9 +1,11 @@
 ---
-title: "Good work deserves to be understood"
-description: "Health and science communication with Antilo: writing, research, design, and website development, led by David DeBonis in Denver."
+title: "A marketing studio for health and wellness brands"
+description: "Antilo is a Denver marketing studio led by David DeBonis. We help health and wellness brands win more customers with websites, email, search, and content backed by evidence."
 lead: ""
 cta: false
 ---
+
+Antilo helps health and wellness brands get more customers and keep them. We build websites and Shopify stores, email flows, search content, UGC videos, and local and social marketing, and we measure what they bring in. In past work, that has meant a store conversion rate that rose from 1.2% to 3.1%, email that grew to 52% of a wellness brand's revenue, and a sauce company's first $1,000+ months selling online. [Read the case studies](/work/).
 
 There’s a lot that goes into a practice, a product, or a research program that never makes it onto the website. The years spent learning a craft. The reason someone started. The study that changed how you work. The little things patients and customers appreciate but might never think to mention. Those details matter. They help people understand who you are and why they might trust you with their health, their questions, or their funding.
 

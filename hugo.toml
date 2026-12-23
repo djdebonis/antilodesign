@@ -80,9 +80,51 @@ capitalizeListTitles = false
 
 # Footer links are grouped by the `group` menu parameter.
 [[menu.footer]]
-  name = 'Brand Story & Strategy'
-  pageRef = '/services/branding'
+  name = 'Website Development'
+  pageRef = '/services/website-design'
+  weight = 1
+  [menu.footer.params]
+    group = 'Services'
+[[menu.footer]]
+  name = 'Email Marketing'
+  pageRef = '/services/email-sms-retention'
+  weight = 2
+  [menu.footer.params]
+    group = 'Services'
+[[menu.footer]]
+  name = 'SEO & AI Search'
+  pageRef = '/services/seo'
   weight = 3
+  [menu.footer.params]
+    group = 'Services'
+[[menu.footer]]
+  name = 'UGC Videos'
+  pageRef = '/services/user-generated-content'
+  weight = 4
+  [menu.footer.params]
+    group = 'Services'
+[[menu.footer]]
+  name = 'Local SEO & Google Business Profile'
+  pageRef = '/services/local-seo'
+  weight = 5
+  [menu.footer.params]
+    group = 'Services'
+[[menu.footer]]
+  name = 'Local Business Marketing'
+  pageRef = '/services/local-business-marketing'
+  weight = 6
+  [menu.footer.params]
+    group = 'Services'
+[[menu.footer]]
+  name = 'Social Media'
+  pageRef = '/services/social-media'
+  weight = 7
+  [menu.footer.params]
+    group = 'Services'
+[[menu.footer]]
+  name = 'Packaging & Print'
+  pageRef = '/services/print-marketing'
+  weight = 8
   [menu.footer.params]
     group = 'Services'
 [[menu.footer]]
@@ -92,51 +134,9 @@ capitalizeListTitles = false
   [menu.footer.params]
     group = 'Services'
 [[menu.footer]]
-  name = 'Strategy Review'
-  pageRef = '/services/marketing-consulting'
-  weight = 5
-  [menu.footer.params]
-    group = 'Services'
-[[menu.footer]]
-  name = 'Ecommerce & Email'
-  pageRef = '/services/digital-marketing'
-  weight = 1
-  [menu.footer.params]
-    group = 'Services'
-[[menu.footer]]
-  name = 'Packaging & Labels'
-  pageRef = '/services/print-marketing'
-  weight = 4
-  [menu.footer.params]
-    group = 'Services'
-[[menu.footer]]
   name = 'Care Plans'
   pageRef = '/services/care-plans'
-  weight = 46
-  [menu.footer.params]
-    group = 'Services'
-[[menu.footer]]
-  name = 'Website Design'
-  pageRef = '/services/website-design'
   weight = 10
-  [menu.footer.params]
-    group = 'Services'
-[[menu.footer]]
-  name = 'Content Creation'
-  pageRef = '/services/content-creation'
-  weight = 8
-  [menu.footer.params]
-    group = 'Services'
-[[menu.footer]]
-  name = 'SEO'
-  pageRef = '/services/seo'
-  weight = 40
-  [menu.footer.params]
-    group = 'Services'
-[[menu.footer]]
-  name = 'Local SEO'
-  pageRef = '/services/local-seo'
-  weight = 42
   [menu.footer.params]
     group = 'Services'
 [[menu.footer]]
@@ -188,13 +188,13 @@ capitalizeListTitles = false
 # header, so a key written below [params.address] becomes params.address.<key>
 # and the theme never sees it.
 [params]
-  description = 'Brand storytelling and marketing for wellness brands, grounded in evidence: products, studios, retreats, practices, and health organizations. Websites, content, email, and packaging that help people connect, grow, and trust. From Denver.'
+  description = 'Marketing for health and wellness brands: websites, email, SEO and AI search, UGC videos, local marketing, and social media that bring in new customers and keep them coming back, with every claim backed by evidence. From Denver.'
 
   # Company details. Nothing company-specific is hardcoded in the templates.
   companyName = 'Antilo'
   alternateNames = ['Antilo Consulting', 'Antilo Design', 'Antilo Consulting and Design']
   legalName = '' # Add the confirmed legal business name before launch.
-  tagline = 'Brand storytelling for wellness brands · Denver'
+  tagline = 'Marketing for health and wellness brands · Denver'
   # Add founded when the actual year is confirmed.
   email = '' # Add a confirmed public contact email.
   phone = ''
@@ -236,22 +236,22 @@ capitalizeListTitles = false
 
   [params.announcement]
     enabled = true
-    text = 'For the business you’re building. And the one you’re becoming.'
-    linkLabel = 'Start a project'
-    linkURL = '/contact/'
+    text = 'Marketing reviews from $750. UGC videos from $100.'
+    linkLabel = 'See services and prices'
+    linkURL = '/services/'
 
   # Site-wide fallback for the closing call to action.
   [params.cta]
     eyebrow = 'Next step'
-    title = 'What needs attention in your business?'
-    text = 'We can start with the decision you are facing, the project you need to finish, or the marketing you cannot keep up with. We’ll discuss the work involved and whether we can help.'
+    title = 'Ready for more customers?'
+    text = 'Tell us what you sell, who buys it, and where things feel stuck. We’ll suggest a first step and tell you what it costs.'
     primaryLabel = 'Start a conversation'
     primaryURL = '/contact/'
-    secondaryLabel = 'Explore our services'
+    secondaryLabel = 'See services and prices'
     secondaryURL = '/services/'
 
   [params.footer]
-    text = 'We help owner-led businesses decide where to focus their marketing, find the words, and build the work. Consulting, writing, and design from Denver.'
+    text = 'Antilo helps health and wellness brands win more customers and keep them, with websites, email, search, UGC, and social built on honest, evidence-backed copy. From Denver.'
     note = ''
 
   [params.seo]

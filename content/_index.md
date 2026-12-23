@@ -34,8 +34,13 @@ sections:
     limit: 3
     feature: true
     link:
-      label: "Explore our work"
+      label: "Read the case studies"
       url: "/work/"
+  -
+    type: "stats"
+    title: "Results from our client work"
+    eyebrow: "Real numbers"
+    lead: "Figures from the case studies, reported by the businesses we worked with."
   -
     type: "logos"
     title: "For brands and practices built on knowledge and care"

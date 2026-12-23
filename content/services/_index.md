@@ -1,10 +1,10 @@
 ---
 aliases:
   - "/services/business-coaching/"
-title: "Brand storytelling and marketing for wellness brands"
+title: "Marketing services for health and wellness brands"
 linkTitle: "Services"
-description: "Brand storytelling and marketing for wellness brands, grounded in evidence: ecommerce and email, brand story, packaging, content, websites, and monthly care plans."
-lead: "We work with wellness brands of every kind, from products to studios, retreats, practices, and health organizations, who need experienced help with marketing but do not have a full-time team. We help you connect with customers, grow, and earn their trust: we review what is getting in the way, recommend where to focus, and build the story, pages, emails, and materials the plan calls for."
+description: "Website development, email marketing, SEO and AI search, UGC videos, local SEO, local marketing, social media, and print for health and wellness brands, with starting prices."
+lead: "We help wellness product brands, studios, clinics, and practices get more customers and keep them, without hiring a full-time marketing team. Pick the service you need, see what it costs to start, and we'll confirm the exact scope and price in writing before any work begins."
 sections:
   - type: "pricing"
     title: "Ways to work together"
