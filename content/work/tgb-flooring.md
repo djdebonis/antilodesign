@@ -82,7 +82,7 @@ Our work connected that story to a practical website resource: original local re
 
 ## The results
 
-Website clicks rose by about 30%. TGB now ranks on page one of Google for "hardwood floors littleton" and "hardwood floors in highlands ranch." It also appears in Google's AI Overview when people ask about flooring help in Highlands Ranch, listed with its 5.0 rating and a link to its Highlands Ranch services page. The founder told us he noticed the difference in inquiries, though we didn't measure calls directly.
+Website clicks rose by about 30%. TGB now ranks on page one of Google for "hardwood floors littleton" and "hardwood floors in highlands ranch." It also appears in Google's AI Overview when people ask about flooring help in Highlands Ranch, listed with its 5.0 rating and a link to its Highlands Ranch services page. The founder noticed a difference in inquiries, though we didn't measure calls directly.
 
 ![TGB Flooring listed in a Google AI Overview answer: 5.0 out of 5 from 24 reviews, covering Highlands Ranch repair, refinishing, and stairs, with a link to TGB Flooring Highlands Ranch services](images/tgb_google_ai_overview.png)
 
