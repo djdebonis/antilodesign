@@ -2,7 +2,7 @@
 title: "Redesigning a website without losing useful content or URLs"
 aliases:
   - "/blog/migrating-off-wordpress-without-drama/"
-date: "2026-09-22"
+date: "2026-09-17"
 author: "Antilo"
 description: "Plan a website redesign around useful content, URL mapping, platform decisions, and a tested launch path that respects existing customers."
 summary: "Plan a website redesign around useful content, URL mapping, platform decisions, and a tested launch path that respects existing customers."

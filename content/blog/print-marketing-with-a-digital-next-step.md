@@ -2,7 +2,7 @@
 title: "Where a printed piece should take the reader next"
 aliases:
   - "/blog/accessibility-is-cheaper-early/"
-date: "2026-09-22"
+date: "2026-11-10"
 author: "Antilo"
 description: "Connect flyers, labels, and event materials to a useful next step with readable links, thoughtful QR destinations, and a consistent experience."
 summary: "Connect flyers, labels, and event materials to a useful next step with readable links, thoughtful QR destinations, and a consistent experience."
@@ -11,7 +11,7 @@ categories:
 tags:
   - "print marketing"
   - "digital marketing"
-lastmod: "2026-10-10"
+lastmod: "2026-11-10"
 ---
 
 A flyer catches someone’s attention at an event. A product label gives them a reason to learn more. A business card follows a good conversation. What happens when they pick up their phone?

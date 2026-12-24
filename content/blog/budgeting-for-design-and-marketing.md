@@ -2,7 +2,7 @@
 title: "How to build a marketing budget around the work you need"
 aliases:
   - "/blog/why-we-publish-price-ranges/"
-date: "2026-09-22"
+date: "2026-07-07"
 author: "Antilo"
 description: "Scope a marketing project, uncover recurring costs, compare proposals, and work through an illustrative budget with a downloadable planning worksheet."
 summary: "Scope a marketing project, uncover recurring costs, compare proposals, and work through an illustrative budget with a downloadable planning worksheet."

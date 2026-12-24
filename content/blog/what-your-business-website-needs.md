@@ -2,7 +2,7 @@
 title: "How to plan a small-business website that earns its place"
 aliases:
   - "/blog/shipping-fast-sites-without-a-framework/"
-date: "2026-09-22"
+date: "2026-07-28"
 author: "Antilo"
 description: "Plan your website around real customer decisions, with a page-planning framework, platform questions, launch checks, and a downloadable worksheet."
 summary: "Plan your website around real customer decisions, with a page-planning framework, platform questions, launch checks, and a downloadable worksheet."

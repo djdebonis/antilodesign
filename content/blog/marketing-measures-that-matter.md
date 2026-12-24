@@ -2,7 +2,7 @@
 title: "Marketing metrics that lead to a decision"
 aliases:
   - "/blog/measuring-what-clients-actually-care-about/"
-date: "2026-09-22"
+date: "2026-12-08"
 author: "Antilo"
 description: "Choose useful marketing measures: qualified inquiries, conversion rates, customer follow-up, and the limits that make a result meaningful."
 summary: "Choose useful marketing measures: qualified inquiries, conversion rates, customer follow-up, and the limits that make a result meaningful."
@@ -11,7 +11,7 @@ categories:
 tags:
   - "measurement"
   - "digital marketing"
-lastmod: "2026-10-10"
+lastmod: "2026-12-08"
 ---
 
 A report can be full of numbers and still leave you unsure what to do next. More visits, more impressions, more followers—what changed for the business?

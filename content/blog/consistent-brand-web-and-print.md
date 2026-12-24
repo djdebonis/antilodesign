@@ -2,7 +2,7 @@
 title: "Build a recognizable brand across web, print, and packaging"
 aliases:
   - "/blog/design-systems-that-survive-handover/"
-date: "2026-09-22"
+date: "2026-08-20"
 author: "Antilo"
 description: "Connect your website, packaging, and print materials with a shared story, practical brand guidance, and reusable assets."
 summary: "Connect your website, packaging, and print materials with a shared story, practical brand guidance, and reusable assets."

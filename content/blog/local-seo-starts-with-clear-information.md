@@ -2,7 +2,7 @@
 title: "Local SEO beyond city names: useful pages and original research"
 aliases:
   - "/blog/the-case-for-boring-infrastructure/"
-date: "2026-09-22"
+date: "2026-10-06"
 author: "Antilo"
 description: "Build useful local search content with accurate business information, distinct service pages, original research, and a practical planning worksheet."
 summary: "Build useful local search content with accurate business information, distinct service pages, original research, and a practical planning worksheet."
