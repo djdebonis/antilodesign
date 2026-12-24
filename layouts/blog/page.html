@@ -32,7 +32,7 @@
       {{ end }}
 
       {{ if and .Params.toc (gt (len .TableOfContents) 60) }}
-        <details class="journal-toc" open>
+        <details class="journal-toc">
           <summary>In this guide</summary>
           {{ .TableOfContents }}
         </details>
