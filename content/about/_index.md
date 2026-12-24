@@ -5,7 +5,7 @@ lead: ""
 cta: false
 ---
 
-Antilo helps health and wellness brands get more customers and keep them. We build websites and Shopify stores, email flows, search content, UGC videos, and local and social marketing, and we measure what they bring in. In past work, that has meant a store conversion rate that rose from 1.2% to 3.1%, a sauce company's first online sales, and page-one Google rankings for a local flooring company. [Read the case studies](/work/).
+Antilo helps health and wellness brands get more customers and keep them. We build websites and Shopify stores, email flows, search content, UGC videos, and local and social marketing, and we measure what they bring in. In past work, that has meant a store conversion rate that rose from 1.2% to 3.2%, a sauce company's first online sales, and page-one Google rankings for a local flooring company. [Read the case studies](/work/).
 
 There’s a lot that goes into a practice, a product, or a research program that never makes it onto the website. The years spent learning a craft. The reason someone started. The study that changed how you work. The little things patients and customers appreciate but might never think to mention. Those details matter. They help people understand who you are and why they might trust you with their health, their questions, or their funding.
 

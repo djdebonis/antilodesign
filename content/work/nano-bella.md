@@ -2,17 +2,17 @@
 title: "Nano Bella"
 linkTitle: "Nano Bella: building the store and the conversations around it"
 description: "David DeBonis’s contribution to the ecommerce launch of Nano Bella, a hemp-derived wellness brand: building the Shopify store, optimizing product pages, and setting up Klaviyo email flows as Shopify Manager and Email Marketer."
-summary: "Conversion from 1.2% to 3.1% and 52% of revenue from email: hands-on ecommerce work for a hemp-derived wellness brand: the Shopify store build, product-page optimization, and Klaviyo email flows, delivered as Shopify Manager and Email Marketer."
+summary: "Conversion from 1.2% to 3.2% and 52% of revenue from email: hands-on ecommerce work for a hemp-derived wellness brand: the Shopify store build, product-page optimization, and Klaviyo email flows, delivered as Shopify Manager and Email Marketer."
 industry: "Wellness products · Hemp-derived"
 category: "Shopify & Email Marketing"
-interiorLead: "Nano Bella's old online store turned about 1.2% of its visitors into customers. David proposed a move to Shopify, built the new store, and built out the product pages, and the rate rose to about 3.1%. He also set up the brand's email in Klaviyo and built its list from zero to about 850 subscribers. Nano Bella sells hemp-derived wellness products: a tincture, a muscle balm, and skincare."
+interiorLead: "Nano Bella's old online store turned about 1.2% of its visitors into customers. David proposed a move to Shopify, built the new store, and built out the product pages, and the rate rose to about 3.2%. He also set up the brand's email in Klaviyo and built its list from zero to about 850 subscribers. Nano Bella sells hemp-derived wellness products: a tincture, a muscle balm, and skincare."
 headline: "Shopify development · Product-page optimization · Klaviyo"
 interiorOnly: false
 interiorPortfolio: true
 interiorOrder: 3
 weight: 3
 stats:
-  - value: "1.2% → 3.1%"
+  - value: "1.2% → 3.2%"
     label: "Average conversion rate, old WordPress-based store to the new Shopify store"
   - value: "0 → 850"
     label: "Email subscribers, built from scratch"
@@ -46,7 +46,7 @@ I built the Shopify store for Nano Bella, then continued working on the shopping
 
 A product page needs to help someone move from interest to a decision. We optimized Nano Bella’s product pages around that purpose, working on the part of the shopping experience where people consider what they want to purchase.
 
-**The average conversion rate rose from about 1.2% on the old WordPress-based site to about 3.1% on the new Shopify store,** after I pitched the switch, built the store, and built out the product pages. That's more than two and a half times as many visitors becoming customers.
+**The average conversion rate rose from about 1.2% on the old WordPress-based site to about 3.2% on the new Shopify store,** after I pitched the switch, built the store, and built out the product pages. That's more than two and a half times as many visitors becoming customers.
 
 The store and its product pages were one part of the experience. Email provided another way to communicate with people beyond their visit to the website.
 

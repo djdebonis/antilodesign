@@ -42,7 +42,7 @@ A conversion rate needs a defined numerator and denominator. If you measure inqu
 
 Small samples can move sharply. Two inquiries from twenty visits and four from forty have the same rate, but neither alone tells you what will happen next month. Look at the counts alongside the percentages, and note changes to promotions, traffic sources, or the offer.
 
-David’s [Nano Bella work](/work/nano-bella/) includes a reported threefold conversion-rate increase associated with product-page optimization. That is a specific project result from his account, not a forecast for another store. It also does not establish what happened to revenue or the wider business.
+David’s [Nano Bella work](/work/nano-bella/) includes a reported rise in average conversion rate, from about 1.2% to about 3.2%, after a move to Shopify and new product pages. That is a specific project result from his account, not a forecast for another store. It also does not establish what happened to revenue or the wider business.
 
 ## A worked example: more inquiries, less useful demand
 
