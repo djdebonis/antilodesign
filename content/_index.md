@@ -76,9 +76,10 @@ sections:
     title: "Marketing that sells without overpromising."
     eyebrow: "Meet Antilo"
     lead: "Running a wellness brand asks you to care about a hundred things at once. Telling your story well is usually the one that gets pushed to the end of the list. We help you find the words, build the pages, and reach the people who will love what you make, while keeping every message honest."
+    body: "**You work directly with David DeBonis, Antilo's founder.** He asks the questions, reads the research, shapes the message, and builds the work."
     tone: "muted"
-    image: "images/landscape_wilderness_early_autumn.jpg"
-    imageAlt: "Two hikers following a trail through golden grass beside red rock formations"
+    image: "images/david_debonis_studious1.JPG"
+    imageAlt: "David DeBonis holding a tablet beside a whiteboard covered with sticky notes in a shared workspace."
     points:
       -
         title: "Find the real story"

@@ -238,3 +238,19 @@
   display: block;
   flex: 0 0 18px;
 }
+
+/* Closing call to action: the theme gives the primary button the same color as
+   the dark panel behind it, so flip it to the inverse text color. */
+.section--inverse .button--primary,
+.cta--inverse .button--primary {
+  --pc-button-bg: var(--pc-text-inverse);
+  --pc-button-fg: var(--pc-bg-inverse);
+  --pc-button-border: var(--pc-text-inverse);
+}
+
+.section--inverse .button--primary:hover,
+.cta--inverse .button--primary:hover {
+  background-color: var(--pc-text-inverse-muted);
+  border-color: var(--pc-text-inverse-muted);
+  color: var(--pc-bg-inverse);
+}
