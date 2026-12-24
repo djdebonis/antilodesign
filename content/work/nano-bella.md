@@ -5,7 +5,7 @@ description: "David DeBonis’s contribution to the ecommerce launch of Nano Bel
 summary: "Conversion from 1.2% to 3.1% and 52% of revenue from email: hands-on ecommerce work for a hemp-derived wellness brand: the Shopify store build, product-page optimization, and Klaviyo email flows, delivered as Shopify Manager and Email Marketer."
 industry: "Wellness products · Hemp-derived"
 category: "Shopify & Email Marketing"
-interiorLead: "A product page and an email meet people at different moments. Nano Bella sells hemp-derived wellness products: a tincture, a muscle balm, and skincare. As Shopify Manager and Email Marketer, David helped launch the brand online, building the Shopify store, optimizing product pages, and setting up email flows in Klaviyo."
+interiorLead: "Nano Bella's old online store turned about 1.2% of its visitors into customers. David proposed a move to Shopify, built the new store, and built out the product pages, and the rate rose to about 3.1%. He also set up the brand's email in Klaviyo and built its list from zero to about 850 subscribers. Nano Bella sells hemp-derived wellness products: a tincture, a muscle balm, and skincare."
 headline: "Shopify development · Product-page optimization · Klaviyo"
 interiorOnly: false
 interiorPortfolio: true
