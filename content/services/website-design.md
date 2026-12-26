@@ -65,6 +65,14 @@ Platform choice is specific to the project: the business needs, the content, and
 
 ## Shopify stores and product pages
 
-Someone lands on your product page with a question. Is this right for me? What is actually in it? Does it work? The page has to answer honestly, quickly, and on a phone. For Shopify brands, we build or rebuild the store, rewrite the product pages that earn most of your revenue, and fix what slows people down between the product page and checkout. Then we measure what changed: conversion rate, add-to-cart rate, and revenue per visitor, before and after.
+Someone lands on your product page with a question.
+
+{{< callout title="They want to know" >}}
+- Is this right for me?
+- What is actually in it?
+- Does it work?
+{{< /callout >}}
+
+The page has to answer honestly, quickly, and on a phone. For Shopify brands, we build or rebuild the store, rewrite the product pages that earn most of your revenue, and fix what slows people down between the product page and checkout. Then we measure what changed: conversion rate, add-to-cart rate, and revenue per visitor, before and after.
 
 Shopify apps, themes, hosting, and other outside costs are billed separately.

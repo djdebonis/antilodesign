@@ -32,15 +32,19 @@ We define the materials we will review before we start. Depending on the questio
 
 ## What happens during the review
 
-We first talk through the business: what you sell, who buys, what people ask before they commit, and where you see the problem. We ask for the relevant materials and any performance information you already have. We do not need you to prepare a polished presentation.
-
-We then examine the agreed materials and develop written findings. We distinguish between problems we can observe, explanations worth testing, and questions that need more information. Our recommendations take account of who will do the work and what the business can maintain.
-
-We finish with a review conversation. We walk through the priorities, discuss the tradeoffs, and agree on the next useful steps. We explain what can be handled internally and where additional writing, design, research, or technical help may be needed.
+1. **Talk it through.** We first talk through the business: what you sell, who buys, what people ask before they commit, and where you see the problem. We ask for the relevant materials and any performance information you already have. We do not need you to prepare a polished presentation.
+2. **Examine the materials.** We then examine the agreed materials and develop written findings. We distinguish between problems we can observe, explanations worth testing, and questions that need more information. Our recommendations take account of who will do the work and what the business can maintain.
+3. **Review it together.** We finish with a review conversation. We walk through the priorities, discuss the tradeoffs, and agree on the next useful steps. We explain what can be handled internally and where additional writing, design, research, or technical help may be needed.
 
 ## What we need from you
 
-We need a person who can explain the business and make decisions about the next steps, access to the agreed materials, and time for the opening and review conversations. If the necessary information is missing, we agree on whether gathering it belongs in this review or a separate piece of work.
+{{< callout title="To get started" >}}
+- A person who can explain the business and make decisions about the next steps
+- Access to the agreed materials
+- Time for the opening and review conversations
+{{< /callout >}}
+
+If the necessary information is missing, we agree on whether gathering it belongs in this review or a separate piece of work.
 
 ## Scope and investment
 

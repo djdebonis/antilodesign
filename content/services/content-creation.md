@@ -57,12 +57,21 @@ At TGB Flooring, the question homeowners kept asking (hardwood or laminate?) led
 
 ## Writing that still sounds like you
 
-You should be able to send a customer to anything we write and feel comfortable with it. We interview you, listen for the way you explain your work, and keep your phrases where they help. If a sentence does not sound like you, tell us. Revising toward your voice is part of the work, not an extra.
+You should be able to send a customer to anything we write and feel comfortable with it. We interview you, listen for the way you explain your work, and keep your phrases where they help. {{< pullquote >}}If a sentence does not sound like you, tell us.{{< /pullquote >}}
+
+Revising toward your voice is part of the work, not an extra.
 
 We also say what the evidence can and cannot support. We will not invent results, reviews, or credentials, and we flag claims that need checking before they go out. For health and wellness content, that means citing sources, avoiding guarantees, and leaving room for your clinical or compliance review.
 
 ## Where the content goes
 
-A piece of writing needs somewhere to live and a reason to be read. We plan for that from the start: an article built around a search question, a newsletter that follows up after an inquiry, a product page that answers the last doubt before checkout, a social post that points back to something useful. If you want help keeping a schedule going, we can fold the writing into a [care plan](/services/care-plans/). If the bigger question is what to say at all, a [marketing review](/services/marketing-consulting/) may be the better first step.
+A piece of writing needs somewhere to live and a reason to be read. We plan for that from the start:
+
+- an article built around a search question
+- a newsletter that follows up after an inquiry
+- a product page that answers the last doubt before checkout
+- a social post that points back to something useful
+
+If you want help keeping a schedule going, we can fold the writing into a [care plan](/services/care-plans/). If the bigger question is what to say at all, a [marketing review](/services/marketing-consulting/) may be the better first step.
 
 [Tell us what you want people to understand](/contact/).

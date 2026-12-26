@@ -37,11 +37,21 @@ By an unlikely chance, I was looking for jobs in 2023 when I stumbled across a t
 
 Towards the end of my Master's, I transitioned into marketing at the CU Anschutz Department of Biomedical Informatics. I still work there today. My job is to help people understand research: what a new study found, what a piece of research software does, and why it matters to the clinicians, scientists, and patients it might reach one day. I write about health research at CU Anschutz, including for the Center for Health AI, and I translate technical work into stories that people outside the field can follow.
 
-This is where my love of storytelling and my curiosity about health and science finally met. The questions are bigger now. How does a model trained on medical records actually help a doctor? What does "uncertainty" mean to a patient? How do you explain a finding honestly when the evidence is still coming in? I find these questions endlessly interesting, and they shape how I approach every project at Antilo.
+This is where my love of storytelling and my curiosity about health and science finally met. The questions are bigger now.
+
+{{< callout title="Questions I think about" >}}
+- How does a model trained on medical records actually help a doctor?
+- What does "uncertainty" mean to a patient?
+- How do you explain a finding honestly when the evidence is still coming in?
+{{< /callout >}}
+
+I find these questions endlessly interesting, and they shape how I approach every project at Antilo.
 
 *My work at CU Anschutz is part of my professional portfolio. Antilo is my own independent business. It is not sponsored or endorsed by the University of Colorado, and it is not affiliated with it.*
 
-With Antilo, I bring these experiences into the same conversation. I like being able to work through the idea and then make it real: the copy, the design, the website, and the details that connect them. I care about making something useful and making sure it still sounds like the person behind it.
+With Antilo, I bring these experiences into the same conversation. I like being able to work through the idea and then make it real: the copy, the design, the website, and the details that connect them.
+
+{{< pullquote >}}I care about making something useful and making sure it still sounds like the person behind it.{{< /pullquote >}}
 
 I’m based in the Denver area, and the mountains are a meaningful part of my life. Health, movement, and the outdoors are close to my heart. That is a big part of why Antilo now focuses on health and science communication, especially for wellness and health product brands. Much of my client work has been with consumer product companies: redesigning labels, building Shopify stores, writing product pages, and setting up email flows. Bringing that experience together with a background in research communication is the work I care about most, and the place where clear, honest storytelling can do the most good.
 

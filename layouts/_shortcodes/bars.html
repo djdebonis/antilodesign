@@ -1,0 +1,27 @@
+{{- /* {{< bars "Chart title" "Hardwood|72" "Laminate|45" >}}
+
+  A small bar chart. The first value is the title; the rest are "label|number".
+  Numbers may carry $, % or commas. Bars are drawn from zero. */ -}}
+{{- $title := index .Params 0 -}}
+{{- $rows := slice -}}
+{{- $max := 0.0 -}}
+{{- range after 1 .Params -}}
+  {{- $parts := split . "|" -}}
+  {{- $number := float (replaceRE `[^0-9.]` "" (index $parts 1)) -}}
+  {{- $max = math.Max $max $number -}}
+  {{- $rows = $rows | append (dict "label" (index $parts 0) "value" (index $parts 1) "number" $number) -}}
+{{- end -}}
+<figure class="bars">
+  <figcaption class="bars__title">{{ $title }}</figcaption>
+  <dl class="bars__list">
+    {{- range $rows }}
+      <div class="bars__row">
+        <dt>{{ .label }}</dt>
+        <dd>
+          <span class="bars__bar" style="{{ printf "width: %.1f%%" (mul 100 (div .number $max)) | safeCSS }}"></span>
+          <span class="bars__value">{{ .value }}</span>
+        </dd>
+      </div>
+    {{- end }}
+  </dl>
+</figure>

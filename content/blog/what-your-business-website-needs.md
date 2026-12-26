@@ -18,7 +18,16 @@ cornerstone: true
 
 A useful small-business website helps a person make a decision. It explains the offer, supplies enough evidence to evaluate it, and makes the next step work. The difficult part is deciding which information and functions belong in that first version—and which can wait.
 
-This guide takes you from an uncertain brief to a website you can evaluate before launch. It is for founders planning a first site and owners replacing one that no longer fits. You’ll leave with a page plan, a completed example to adapt, a way to evaluate platforms, and concrete launch criteria. If your main concern is preserving existing search traffic, use the companion [website migration guide](/blog/redesign-with-search-in-mind/) alongside it.
+This guide takes you from an uncertain brief to a website you can evaluate before launch. It is for founders planning a first site and owners replacing one that no longer fits.
+
+{{< callout title="You’ll leave with" >}}
+- A page plan
+- A completed example to adapt
+- A way to evaluate platforms
+- Concrete launch criteria
+{{< /callout >}}
+
+If your main concern is preserving existing search traffic, use the companion [website migration guide](/blog/redesign-with-search-in-mind/) alongside it.
 
 ## First, identify the decision your website needs to support
 
@@ -32,7 +41,9 @@ Consider these hypothetical briefs:
 | A consultant launches a new service | Does this person understand our situation? | Describe the work, show relevant experience, and invite a conversation |
 | A product company begins selling directly | Is this the right product, and can I buy it? | Explain the product and provide a dependable purchase path |
 
-Complete this sentence before choosing a layout: **“When someone arrives because of ___, they should be able to decide ___ and then ___.”**
+Complete this sentence before choosing a layout:
+
+{{< pullquote >}}“When someone arrives because of ___, they should be able to decide ___ and then ___.”{{< /pullquote >}}
 
 For a service business, the next step may be an inquiry rather than an immediate sale. That changes how much explanation the page needs. A visitor deciding whether to request a conversation needs confidence about the fit, the process, and what will happen after submitting a form. They don’t necessarily need every detail of a future proposal.
 
@@ -98,7 +109,11 @@ A useful service-page draft follows the customer’s reasoning:
 5. **Process:** explain what happens when the reader takes the next step.
 6. **Action:** invite a specific, manageable response.
 
-Here is an invented example, not a client result. “Premium flooring solutions” tells a homeowner little. “We repair damaged hardwood and help you work out whether the surrounding floor needs refinishing” identifies a problem, an offer, and a decision. The second version creates something the rest of the page can explain.
+Here is an invented example, not a client result.
+
+{{< compare "Tells a homeowner little|“Premium flooring solutions”" "Gives them something to decide|“We repair damaged hardwood and help you work out whether the surrounding floor needs refinishing”" >}}
+
+The second version identifies a problem, an offer, and a decision. It creates something the rest of the page can explain.
 
 You don’t have to use those headings literally. The structure is a check on whether the page answers the questions, not a formula for making every business sound the same.
 
@@ -132,13 +147,24 @@ These are questions to investigate, not fixed claims about every product in a ca
 | Content management system | Several people need to maintain substantial or structured content | Who owns updates, backups, permissions, and troubleshooting? |
 | Static site with an editing workflow | The site is mostly published information, with deliberately chosen outside services | Can the actual editor publish confidently, and who repairs a failed build or integration? |
 
-Ask the person proposing a platform to demonstrate the work you will do after handoff. Give them a realistic change: “Add a service, update its navigation link, replace a photograph, and correct the change if we make a mistake.” Then have the intended editor try it. Note every step that requires another person, another subscription, or a support request.
+{{< callout title="Try this before you choose" >}}
+Ask the person proposing a platform to demonstrate the work you will do after handoff. Give them a realistic change: “Add a service, update its navigation link, replace a photograph, and correct the change if we make a mistake.”
+
+Then have the intended editor try it. Note every step that requires another person, another subscription, or a support request.
+{{< /callout >}}
 
 Before approving the build, record who controls the domain registration, website account or repository, form service, and recovery email. Have the builder explain what happens if you change providers. Account ownership and a usable handoff belong in the scope from the beginning.
 
 ## Treat search basics as part of the page plan
 
-A page should have a descriptive title, a clear main heading, a stable URL, and links from relevant parts of the site. Use the language people need to understand the subject; avoid forcing the same phrase into every heading.
+A page should have:
+
+- a descriptive title
+- a clear main heading
+- a stable URL
+- links from relevant parts of the site
+
+Use the language people need to understand the subject; avoid forcing the same phrase into every heading.
 
 Write a distinct description that accurately summarizes the page. Keep navigation labels understandable. Link to related work at the point where it helps a reader evaluate a claim, rather than collecting every link at the bottom.
 
@@ -148,7 +174,13 @@ If you are replacing an existing site, preserve useful URLs or plan appropriate 
 
 ## Design the reading experience before adding effects
 
-Review a long paragraph, a service comparison, a form, and a navigation menu on a narrow phone screen. Can you read the text without zooming? Can you distinguish a heading from body copy? Does the page still make sense when a photo is absent?
+Review a long paragraph, a service comparison, a form, and a navigation menu on a narrow phone screen.
+
+{{< callout title="On your phone, ask" >}}
+- Can you read the text without zooming?
+- Can you distinguish a heading from body copy?
+- Does the page still make sense when a photo is absent?
+{{< /callout >}}
 
 Choose images that answer a question: what the product looks like, what the work involved, or who someone will meet. Write alt text according to the image’s purpose. W3C distinguishes informative images, which need a meaningful text alternative, from purely decorative images, which generally use an empty alternative. A complex chart needs its information explained in text as well. See the [W3C images tutorial](https://www.w3.org/WAI/tutorials/images/).
 
@@ -156,7 +188,14 @@ Avoid putting essential instructions only inside an image. A screenshot of a pro
 
 ### Make the inquiry form a complete experience
 
-A submit button is only one state. Test a missing required field, an invalid email, a successful submission, and a server failure. On failure, the person should understand what happened and retain what they typed. On success, the page should confirm the submission rather than merely clearing the fields.
+A submit button is only one state. Test all four:
+
+1. A missing required field
+2. An invalid email
+3. A successful submission
+4. A server failure
+
+On failure, the person should understand what happened and retain what they typed. On success, the page should confirm the submission rather than merely clearing the fields.
 
 Use visible labels and distinguish optional fields. Don’t ask for information you do not need to begin the conversation. W3C’s [forms tutorial](https://www.w3.org/WAI/tutorials/forms/) explains labels, instructions, validation, and feedback in more detail.
 
@@ -168,7 +207,11 @@ For the fictional consultancy above, the form should ask about the work getting 
 
 Large images, unnecessary scripts, and unstable layouts can get between a visitor and the task. Test representative pages rather than only the homepage, including the page with the most images and the form or checkout path.
 
-Google’s [Core Web Vitals documentation](https://web.dev/articles/vitals) describes loading performance, responsiveness, and visual stability through LCP, INP, and CLS. Use those measurements to diagnose a visitor problem. A lab test of one page is not a substitute for real-user experience, and a perfect score does not make an unclear offer persuasive.
+Google’s [Core Web Vitals documentation](https://web.dev/articles/vitals) describes three measurements:
+
+{{< stats "LCP|Loading performance" "INP|Responsiveness" "CLS|Visual stability" >}}
+
+Use those measurements to diagnose a visitor problem. A lab test of one page is not a substitute for real-user experience, and a perfect score does not make an unclear offer persuasive.
 
 Ask what a proposed optimization changes for the visitor. “The product image now loads sooner without shifting the purchase button” is an understandable improvement. Keep the work connected to a task someone is trying to complete.
 
@@ -229,6 +272,11 @@ Only if there is something useful to publish and someone who can maintain it. Se
 
 ### How do I know the first version is enough?
 
-Ask whether the intended visitor can understand the offer, evaluate the fit, and complete the next step. Then ask whether the business can maintain the site and respond to what it receives. Missing either side gives you a more useful priority than simply adding pages.
+Ask two questions:
+
+- Can the intended visitor understand the offer, evaluate the fit, and complete the next step?
+- Can the business maintain the site and respond to what it receives?
+
+Missing either side gives you a more useful priority than simply adding pages.
 
 If you want help turning those decisions into a working site, [Antilo’s website design work](/services/website-design/) connects planning, writing, design, and implementation. You can also use the [marketing budget guide](/blog/budgeting-for-design-and-marketing/) to decide what belongs in the first scope.

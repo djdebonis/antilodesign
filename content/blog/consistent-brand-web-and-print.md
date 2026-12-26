@@ -54,11 +54,23 @@ A useful brand guide gives the next person enough freedom to solve the format’
 | Recognizable voice | Amount of explanation and tone appropriate to the moment |
 | Accurate contact and destination details | Call to action suited to the reader’s next decision |
 
-Consider a fictional workshop business. An event sign might say, “Learn to repair your first piece of furniture,” while its registration page explains the tools, experience level, and what participants take home. The sign and page do different work, but the promise remains the same. A beautiful sign promising restoration expertise would create a mismatch if the workshop only teaches an introductory repair.
+Consider a fictional workshop business.
+
+{{< compare "The event sign says|“Learn to repair your first piece of furniture.”" "The registration page explains|The tools, experience level, and what participants take home." >}}
+
+The sign and page do different work, but the promise remains the same. A beautiful sign promising restoration expertise would create a mismatch if the workshop only teaches an introductory repair.
 
 ### Run a three-piece audit
 
-Place a website page, a printed item, and an email beside one another. Check the name, offer, evidence, voice, and next step. For each mismatch, record whether it is intentional, outdated, or unresolved. Assign an owner before redesigning anything.
+Place a website page, a printed item, and an email beside one another. Check:
+
+- Name
+- Offer
+- Evidence
+- Voice
+- Next step
+
+For each mismatch, record whether it is intentional, outdated, or unresolved. Assign an owner before redesigning anything.
 
 Start with mismatches that can confuse a customer: an old product name, a service no longer offered, a contradictory claim, or a broken destination. Then address presentation. This keeps the review connected to recognition and understanding instead of turning it into a debate about personal taste.
 

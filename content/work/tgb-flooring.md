@@ -38,7 +38,9 @@ TGB Flooring had decades of experience to draw on, along with a family history t
 
 We developed owner messaging around Brendan Daly’s experience, the company’s family history, and the craftsmanship behind its installation, refinishing, and repair work. Those details gave the content something specific to say about the people and knowledge behind the service.
 
-The aim was to help a prospective customer get a sense of TGB before the first conversation. That meant connecting the company’s background with the work a homeowner might actually need, then carrying that connection into the service and local content.
+{{< pullquote >}}The aim was to help a prospective customer get a sense of TGB before the first conversation.{{< /pullquote >}}
+
+That meant connecting the company’s background with the work a homeowner might actually need, then carrying that connection into the service and local content.
 
 ## Making local content useful to homeowners
 
@@ -52,15 +54,35 @@ That local focus also shaped the project storytelling. Beyond describing the ser
 
 We worked on project content explaining what it takes to extend hardwood into an adjoining room and create a cohesive finish across old and new flooring. The story centered on the relationship between the existing floor and the new work, making the challenge understandable to someone considering a similar project.
 
-That specificity gave the craftsmanship a practical context. A homeowner could recognize the situation: a space changing, a floor being extended, and a desire for the finished rooms to feel connected. The content helped explain the work behind that goal.
+That specificity gave the craftsmanship a practical context. A homeowner could recognize the situation:
+
+- a space changing
+- a floor being extended
+- a desire for the finished rooms to feel connected
+
+The content helped explain the work behind that goal.
 
 ## Looking closely at 117 Highlands Ranch listings
 
-We compared 117 Highlands Ranch home listings: 72 identifying hardwood flooring and 45 identifying laminate. We turned the analysis into a resource homeowners could read, with the sample, method, and limits explained alongside the findings.
+We compared 117 Highlands Ranch home listings.
+
+{{< bars "Flooring named in 117 Highlands Ranch listings" "Hardwood|72" "Laminate|45" >}}
+
+We turned the analysis into a resource homeowners could read, with the sample, method, and limits explained alongside the findings.
 
 ## Turning the analysis into a resource people could use
 
-We developed the report as an HTML resource with summary statistics, a comparison table, methodology, limitations, and homeowner FAQs. Those elements gave readers several ways into the material: a quick overview, a closer comparison, and an explanation of how to interpret what they were seeing.
+We developed the report as an HTML resource.
+
+{{< callout title="What the report includes" >}}
+- Summary statistics
+- A comparison table
+- Methodology
+- Limitations
+- Homeowner FAQs
+{{< /callout >}}
+
+Those elements gave readers several ways into the material: a quick overview, a closer comparison, and an explanation of how to interpret what they were seeing.
 
 We included links to relevant TGB services so readers could move from learning about flooring to exploring help with their own project. That connection gave the research a practical place within the website and the company’s wider marketing.
 
@@ -68,7 +90,9 @@ We also included structured data describing the article and dataset. Alongside t
 
 ## Keeping the interpretation honest
 
-The way we explained the findings mattered as much as the presentation. We made clear that differences in listing prices were **associations within the sample**. They did not establish that installing hardwood would cause a particular increase in a home’s value.
+The way we explained the findings mattered as much as the presentation.
+
+{{< compare "What the listings showed|Differences in listing prices were **associations within the sample**." "What they did not establish|That installing hardwood would cause a particular increase in a home’s value." >}}
 
 That distinction shaped the report’s methodology, limitations, and supporting explanation. A comparison of listings could offer local context, but it could not isolate flooring as the cause of a price difference or predict the return on an individual homeowner’s project.
 
@@ -82,7 +106,10 @@ Our work connected that story to a practical website resource: original local re
 
 ## The results
 
-Website clicks from TGB's Google Business Profile, which appears in Google Search and Maps, rose by about 30%. TGB now ranks on page one of Google for "hardwood floors littleton" and "hardwood floors in highlands ranch." It also appears in Google's AI Overview when people ask about flooring help in Highlands Ranch, listed with its 5.0 rating and a link to its Highlands Ranch services page. The founder noticed a difference in inquiries, though we didn't measure calls directly.
+- Website clicks from TGB's Google Business Profile, which appears in Google Search and Maps, rose by about 30%.
+- TGB now ranks on page one of Google for "hardwood floors littleton" and "hardwood floors in highlands ranch."
+
+It also appears in Google's AI Overview when people ask about flooring help in Highlands Ranch, listed with its 5.0 rating and a link to its Highlands Ranch services page. The founder noticed a difference in inquiries, though we didn't measure calls directly.
 
 ![TGB Flooring listed in a Google AI Overview answer: 5.0 out of 5 from 24 reviews, covering Highlands Ranch repair, refinishing, and stairs, with a link to TGB Flooring Highlands Ranch services](images/tgb_google_ai_overview.png)
 

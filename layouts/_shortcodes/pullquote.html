@@ -1,0 +1,4 @@
+{{- /* {{< pullquote >}} One sentence lifted out of the paragraph. {{< /pullquote >}}
+
+  Move the sentence here instead of repeating it, so nobody reads it twice. */ -}}
+<p class="pullquote">{{ .Inner | .Page.RenderString (dict "display" "inline") }}</p>

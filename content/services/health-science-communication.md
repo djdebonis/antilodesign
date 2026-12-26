@@ -54,13 +54,23 @@ deliverables:
 
 Wellness products, research, and clinical care are full of good stories. An ingredient with real research behind it. A new method that saves clinicians an hour a day. A finding that changes how we think about recovery. A question patients ask every week that nobody has answered well. These stories often stay buried in journals, slide decks, and hallway conversations.
 
-We help bring them out. We read the work, interview the people behind it, and ask the questions an outsider would ask. What did you find? Why does it matter? What should someone do with it? Then we write it for the person who needs to understand it, whether that's a patient, a partner, a donor, or the public.
+We help bring them out. We read the work, interview the people behind it, and ask the questions an outsider would ask.
+
+{{< callout title="We ask" >}}
+- What did you find?
+- Why does it matter?
+- What should someone do with it?
+{{< /callout >}}
+
+Then we write it for the person who needs to understand it, whether that's a patient, a partner, a donor, or the public.
 
 ## Accuracy is part of the craft
 
 Health and science writing carries extra responsibility. We work from published evidence and your experts' knowledge, cite our sources, and avoid guarantees and miracle language. When the evidence is early or mixed, we say so. We are not clinicians, lawyers, or regulators, so we build your own review into the process and flag anything that needs it.
 
-We don't need access to patient records or protected health information. We work from public, published, and de-identified material.
+{{< pullquote >}}We don't need access to patient records or protected health information.{{< /pullquote >}}
+
+We work from public, published, and de-identified material.
 
 ## Experience behind the work
 

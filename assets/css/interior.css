@@ -47,3 +47,41 @@
     top: calc(var(--pc-header-height) + var(--pc-space-md));
   }
 }
+
+/* Visual breaks for long pages. Shortcodes: pullquote, compare, bars.
+   Callout, stats and figure come from the theme. */
+.prose .callout { margin-block: var(--pc-space-lg); padding-block: var(--pc-space-md); font-size: 1em; }
+.prose .callout__title { font-size: 1em; }
+.prose .callout li { display: list-item; padding: 0; list-style: disc; }
+.prose > .stats { margin-block: var(--pc-space-lg); padding: 0; }
+
+.prose .pullquote {
+  margin-block: var(--pc-space-xl);
+  font-family: var(--pc-font-display);
+  font-size: var(--pc-text-xl);
+  line-height: var(--pc-leading-snug);
+  letter-spacing: var(--pc-tracking-snug);
+  color: var(--pc-accent);
+  text-wrap: balance;
+}
+
+.compare { display: grid; gap: var(--pc-space-sm); margin-block: var(--pc-space-lg); }
+.compare__item { padding: var(--pc-space-md); border-radius: var(--pc-radius); background-color: var(--pc-bg-sunken); }
+.compare__item:last-child { background-color: var(--pc-bg-muted); }
+.compare p { margin: 0; line-height: var(--pc-leading-normal); }
+.compare .compare__label { margin-block-end: var(--pc-space-2xs); font-weight: var(--pc-weight-semibold); }
+@media (min-width: 40rem) {
+  .compare { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.prose .bars__title { margin: 0 0 var(--pc-space-sm); color: var(--pc-text); font-weight: var(--pc-weight-semibold); }
+.prose .bars .bars__title::before { display: none; }
+.bars__list { display: grid; gap: var(--pc-space-sm); margin: 0; }
+.bars__list :is(dt, dd) { margin: 0; line-height: var(--pc-leading-normal); }
+.bars__list dt { font-weight: var(--pc-weight-normal); }
+.bars__list dd { display: flex; align-items: center; gap: var(--pc-space-2xs); padding-inline-end: 5rem; }
+.bars__bar { display: block; flex: 0 0 auto; height: 1.25rem; border-radius: 0 4px 4px 0; background-color: var(--pc-accent); }
+.bars__value { font-variant-numeric: tabular-nums; }
+
+/* Local preview reminder for a missing image. Never rendered on the live site. */
+.image-slot { display: grid; place-content: center; aspect-ratio: 3 / 2; margin-block: var(--pc-space-lg); padding: var(--pc-space-md); border: 2px dashed var(--pc-border-strong); border-radius: var(--pc-radius); color: var(--pc-text-muted); text-align: center; }

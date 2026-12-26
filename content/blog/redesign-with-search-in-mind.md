@@ -20,7 +20,13 @@ For a small business, a redesign should address the business’s current needs w
 
 ## Start with what the website needs to do now
 
-Has the offer changed? Are you selling products, taking inquiries, or explaining a service that needs more context? Is it difficult to update the site? Define the practical need before deciding which platform or visual direction to use.
+{{< callout title="Ask first" >}}
+- Has the offer changed?
+- Are you selling products, taking inquiries, or explaining a service that needs more context?
+- Is it difficult to update the site?
+{{< /callout >}}
+
+Define the practical need before deciding which platform or visual direction to use.
 
 In the [Colorado Sauce Company project](/work/colorado-sauce-company/), we moved from Wix to Shopify and built around cases, offers, discounts, and customer accounts. Product pages, email flows, and recipe content supported that scope. Another business may need a simpler service website rather than an ecommerce platform.
 
@@ -36,7 +42,9 @@ For every URL you plan to change, identify the most relevant destination. Keep u
 
 Google’s [site-move guidance](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) recommends mapping old URLs to their new destinations and setting up redirects. Search visibility can fluctuate during a move. A redirect plan reduces avoidable confusion; it is not a guarantee that rankings will remain unchanged.
 
-Don’t send every retired page to the homepage merely because it is convenient. Work out whether the content has a genuine replacement and review the behavior with the person implementing the site.
+{{< pullquote >}}Don’t send every retired page to the homepage merely because it is convenient.{{< /pullquote >}}
+
+Work out whether the content has a genuine replacement and review the behavior with the person implementing the site.
 
 ## Turn the URL inventory into a decision sheet
 
@@ -65,13 +73,20 @@ Write service pages around distinct needs, not a repeated city-name formula. Som
 
 ## Test the whole path before launch
 
-Review the website on a phone and desktop. Follow links from service pages to the inquiry form. Check required fields, failure messages, and successful delivery through an authorized test. Confirm image loading, page titles, and the URLs visitors will reach from old materials.
+{{< callout title="Launch test" >}}
+- Review the website on a phone and desktop.
+- Follow links from service pages to the inquiry form.
+- Check required fields, failure messages, and successful delivery through an authorized test.
+- Confirm image loading, page titles, and the URLs visitors will reach from old materials.
+{{< /callout >}}
 
 Make a short launch checklist with an owner for each task. Include domain settings, redirects, forms, search metadata, and a way to recover if something goes wrong. Decide who is responsible for updates after handoff.
 
 ## Review what happens after the change
 
-Watch for broken links, unexpected inquiry changes, and customer questions that the new content still doesn’t answer. A redesign is a release you can learn from, not the end of the work.
+Watch for broken links, unexpected inquiry changes, and customer questions that the new content still doesn’t answer.
+
+{{< pullquote >}}A redesign is a release you can learn from, not the end of the work.{{< /pullquote >}}
 
 Antilo’s [website design services](/services/website-design/) bring planning, copy, design, and implementation together. [Tell us what your current site is struggling to do](/contact/) and we can work out a useful next step.
 

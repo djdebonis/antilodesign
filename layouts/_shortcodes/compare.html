@@ -1,0 +1,12 @@
+{{- /* {{< compare "Too vague|Premium flooring solutions" "Clear|We repair damaged hardwood" >}}
+
+  Two short statements side by side. They stack on phones. */ -}}
+<div class="compare">
+  {{- range .Params }}
+    {{- $parts := split . "|" }}
+    <div class="compare__item">
+      <p class="compare__label">{{ index $parts 0 }}</p>
+      <p class="compare__text">{{ index $parts 1 | $.Page.RenderString }}</p>
+    </div>
+  {{- end }}
+</div>

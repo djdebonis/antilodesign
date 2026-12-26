@@ -20,13 +20,19 @@ Print marketing works as part of a larger experience. For a small business, the 
 
 ## Give the piece one main job
 
-Start with the situation in which someone will see it. A sign needs to communicate quickly from a distance. A handout can offer more explanation. A label must work within the space and shape of the packaging.
+Start with the situation in which someone will see it.
+
+- **A sign** needs to communicate quickly from a distance.
+- **A handout** can offer more explanation.
+- **A label** must work within the space and shape of the packaging.
 
 Choose the primary action before writing every detail. If the goal is an event registration, make the event, date, location, and registration path easy to find. If it is a service inquiry, explain the service and where it is available. Avoid asking a small piece to carry the entire business story.
 
 ## Build the destination alongside the design
 
-A QR code that leads to a general homepage can make the reader start searching again. Choose a destination that continues the promise on the printed piece. A specific event page, product page, or service page gives the next step a clearer context.
+Choose a destination that continues the promise on the printed piece.
+
+{{< compare "A QR code to a general homepage|Can make the reader start searching again." "A QR code to a specific page|An event, product, or service page gives the next step a clearer context." >}}
 
 The language should match. If the flyer introduces a workshop, the linked page should immediately identify that workshop. If the piece describes a local offer, make the actual area and any relevant conditions understandable on the page.
 
@@ -66,7 +72,13 @@ That connection matters even for a much smaller project. Use the same business n
 
 ## Check the production details before committing
 
-Confirm the printer’s specifications, proof the contact information, and verify the quantity and delivery needs. Review the piece at actual size rather than only zoomed in on a screen. Decide who approves the final proof.
+{{< callout title="Before the print run" >}}
+- Confirm the printer’s specifications.
+- Proof the contact information.
+- Verify the quantity and delivery needs.
+- Review the piece at actual size rather than only zoomed in on a screen.
+- Decide who approves the final proof.
+{{< /callout >}}
 
 Printing, paper, finishes, and distribution are separate decisions from design and should be scoped explicitly. A beautiful file is not yet a finished print run.
 

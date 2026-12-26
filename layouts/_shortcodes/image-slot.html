@@ -1,0 +1,10 @@
+{{- /* {{< image-slot "A photo of the finished label" >}}
+
+  A reminder box for an image you still need. It shows in the local preview
+  only, never on the live site. When you have the image, save it in
+  assets/images/ and replace this line with:
+
+  {{< figure src="images/my-photo.jpg" alt="What it shows" caption="Optional" >}} */ -}}
+{{- if hugo.IsServer -}}
+<p class="image-slot"><strong>Image goes here:</strong> {{ .Get 0 }}</p>
+{{- end -}}

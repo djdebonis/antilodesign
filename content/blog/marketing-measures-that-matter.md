@@ -57,6 +57,10 @@ Imagine a service business comparing two periods. These numbers are invented to 
 | Qualified inquiry rate: matching inquiries ÷ sessions | 3% | 2% |
 | Share of inquiries that qualify | 60% | 33.3% |
 
+{{< bars "Submitted inquiries went up" "Period A|20" "Period B|36" >}}
+
+{{< bars "Inquiries matching service and area did not" "Period A|12" "Period B|12" >}}
+
 The headline submission rate improved, but the business received the same number of suitable inquiries and more inquiries it could not serve. That does not prove the campaign failed: costs, eventual bookings, and the business’s objectives still matter. It does tell the owner to examine fit before celebrating volume.
 
 Next, inspect the mismatches. Were people outside the service area? Asking for a different service? Responding to an unclear offer? Those answers point to different changes. A broad average cannot tell you which one to make.
@@ -65,7 +69,16 @@ Record the time needed for inquiries to become bookings. Comparing a mature grou
 
 ### Define the measure so someone else can reproduce it
 
-For each measure, write down the event counted, denominator, period, data source, exclusions, and owner. For “qualified inquiry,” specify the service and area criteria rather than letting the definition change with the result. Decide how repeat submissions and obvious spam are handled.
+For each measure, write down:
+
+- the event counted
+- the denominator
+- the period
+- the data source
+- the exclusions
+- the owner
+
+For “qualified inquiry,” specify the service and area criteria rather than letting the definition change with the result. Decide how repeat submissions and obvious spam are handled.
 
 Keep the record proportionate. Aggregate counts and reasons for mismatch are often enough for a marketing review; the report does not need to reproduce private messages or customer contact details. The [budget guide](/blog/budgeting-for-design-and-marketing/) shows how to connect these observations to the next scope decision.
 
@@ -77,6 +90,14 @@ Keep the limits visible: a person may see the handout and later search for your 
 
 ## Turn the review into a decision
 
-Set aside time to ask three questions: what happened, what might explain it, and what should we do next? If inquiries are relevant but responses are slow, the next improvement may be a follow-up process. If visitors reach the right page but seem confused, review the offer and next step.
+Set aside time to ask three questions.
+
+{{< callout title="The review" >}}
+- What happened?
+- What might explain it?
+- What should we do next?
+{{< /callout >}}
+
+If inquiries are relevant but responses are slow, the next improvement may be a follow-up process. If visitors reach the right page but seem confused, review the offer and next step.
 
 Choose measures that help you improve the work. Through our [email, product page, and search work](/services/), we can help you decide what to measure and how to use what you learn. For a smaller first step, [tell us what you’re trying to learn](/contact/).

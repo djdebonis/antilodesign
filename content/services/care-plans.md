@@ -26,7 +26,15 @@ deliverables:
 
 We begin with your current marketing and the people involved. We identify which tasks need regular attention, what your team will continue to handle, and where we can take responsibility. If the direction itself is unclear, we may recommend a [marketing review](/services/marketing-consulting/) first.
 
-The scope might include website updates, patient or customer emails, health and science articles, useful search content, or campaign materials. We choose the mix around the business; we do not assume every channel needs more activity.
+{{< callout title="The scope might include" >}}
+- Website updates
+- Patient or customer emails
+- Health and science articles
+- Useful search content
+- Campaign materials
+{{< /callout >}}
+
+We choose the mix around the business; we do not assume every channel needs more activity.
 
 ## Build follow-up into the plan
 

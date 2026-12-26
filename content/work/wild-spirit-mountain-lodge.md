@@ -18,10 +18,6 @@ stats:
 services:
   - "/services/website-design"
   - "/services/care-plans"
-testimonial:
-  quote: "I hired David to help me set up my website and email marketing for my business, which helps us bring in people for events. He advised me on different website platforms and helped select one that is a great fit for me. Initially, David set up pages and helped me write content. Since then, he's continued to support our business goals. Frequently I receive positive feedback about our business website and email marketing pieces. I couldn't have done it without David's help!"
-  name: "Beth H"
-  role: "Wild Spirit Mountain Lodge"
 ---
 
 ## Choosing the right foundation
@@ -35,6 +31,8 @@ With the platform in place, we set up the website pages and helped write the con
 ## Email that keeps people coming back
 
 Events depend on people hearing about them at the right time. We set up email marketing so the lodge could share upcoming gatherings and stay in touch with people who had already visited. The owner now hears positive feedback on both the website and the emails.
+
+{{< testimonial name="Beth H" role="Wild Spirit Mountain Lodge" >}}I hired David to help me set up my website and email marketing for my business, which helps us bring in people for events. He advised me on different website platforms and helped select one that is a great fit for me. Initially, David set up pages and helped me write content. Since then, he's continued to support our business goals. Frequently I receive positive feedback about our business website and email marketing pieces. I couldn't have done it without David's help!{{< /testimonial >}}
 
 ## Support as the business grew
 

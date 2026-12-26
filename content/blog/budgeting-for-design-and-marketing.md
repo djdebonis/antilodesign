@@ -68,7 +68,13 @@ This includes research, planning, writing, design, development, revisions, and l
 
 ### Operation
 
-Hosting, domain renewal, email software, booking tools, payment-related services, and maintenance may continue after launch. List each expected service, its billing frequency, its owner, and the basis of the estimate. Confirm current pricing with the selected provider rather than copying an old proposal.
+Hosting, domain renewal, email software, booking tools, payment-related services, and maintenance may continue after launch. For each expected service, list:
+
+- its billing frequency
+- its owner
+- the basis of the estimate
+
+Confirm current pricing with the selected provider rather than copying an old proposal.
 
 ### Distribution
 
@@ -80,7 +86,7 @@ Someone in the business must supply information, make decisions, review drafts, 
 
 A working formula is:
 
-**Planned cost for the period = creation + operation during the period + distribution + an explicit allowance for identified uncertainty.**
+{{< pullquote >}}Planned cost for the period = creation + operation during the period + distribution + an explicit allowance for identified uncertainty.{{< /pullquote >}}
 
 Record internal time alongside that total. Treat any reserve as a planning choice based on the uncertainties of your project, not as a universal percentage everyone should use.
 
@@ -101,11 +107,15 @@ The numbers below are invented to show the method. They are **not Antilo prices,
 | Allowance for identified unknowns | $420 | What may change and who approves its use |
 | **Total** | **$5,500** | **A planning example only** |
 
+{{< bars "Where the example $5,500 goes" "Design and implementation|$2,200" "Copy|$1,100" "Planning and page structure|$700" "Distribution test|$500" "Identified unknowns|$420" "Photography or assets|$400" "Software and hosting|$180" >}}
+
 Separately, imagine the owner expects to spend 18 hours gathering information, reviewing work, and learning the editing process. That is a capacity requirement, even if it is not paid to a supplier. If those hours are unavailable, the scope, timing, or outside support needs to change.
 
 ### If the budget must come down
 
-Do not cut every line equally. Protect the work that makes the primary customer action possible. In this example, the business might postpone the distribution test until the inquiry path is verified, reduce the initial page count, or use existing approved photography if it genuinely serves the page.
+{{< pullquote >}}Do not cut every line equally. Protect the work that makes the primary customer action possible.{{< /pullquote >}}
+
+In this example, the business might postpone the distribution test until the inquiry path is verified, reduce the initial page count, or use existing approved photography if it genuinely serves the page.
 
 Each change has a consequence. Fewer pages may leave some services for a later release. Reusing assets may limit the visual direction. Postponing promotion may mean relying on existing referral channels initially. Write down the tradeoff so “saving money” does not silently become expecting the same work for less.
 
@@ -151,7 +161,9 @@ Suppose two providers quote for the same hypothetical five-page service website.
 | **Comparable planned cost** | **$4,980** | **$4,880** |
 | **Illustrative owner time, recorded separately** | **18 hours** | **10 hours** |
 
-Provider A’s initial quote is $1,200 lower, but its comparable planned cost is $100 higher once the missing work is included. That still does not make B the automatic winner. A may have a better fit for the project, and a business with finished copy may not need the writing allowance at all. In that case, A’s comparable cost would be $3,880. Capability, relevant work, working style, and the quality of the scope still matter.
+{{< compare "What the quotes say|Provider A is $1,200 lower." "What the same work costs|Provider A is $100 higher once the missing work is included." >}}
+
+That still does not make B the automatic winner. A may have a better fit for the project, and a business with finished copy may not need the writing allowance at all. In that case, A’s comparable cost would be $3,880. Capability, relevant work, working style, and the quality of the scope still matter.
 
 Do not turn an unpriced omission into a convenient zero. Mark it **unknown** until clarified. If one provider has not specified redirects, accessibility checks, or account ownership, the comparison is incomplete even when the arithmetic is correct.
 
@@ -161,7 +173,13 @@ A project often reveals something useful that was not in the initial brief. The 
 
 Keep a short change record with five entries: the request, why it matters, what it adds or replaces, its effect on price and timing, and who approves it. Distinguish a correction needed to meet an agreed acceptance check from a new requirement. “The form does not send messages” and “We now want a second form connected to our CRM” are different conversations.
 
-If the new requirement is worthwhile, choose among three clear options: exchange it for lower-priority work, add budget and time, or put it into a later release. A revision allowance should not be the only place this decision lives; agree what revisions cover before the project begins.
+If the new requirement is worthwhile, choose among three clear options:
+
+1. Exchange it for lower-priority work.
+2. Add budget and time.
+3. Put it into a later release.
+
+A revision allowance should not be the only place this decision lives; agree what revisions cover before the project begins.
 
 ## Decide between a project and ongoing support
 

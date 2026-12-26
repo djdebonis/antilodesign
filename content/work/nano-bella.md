@@ -36,7 +36,9 @@ At the onset, the ecommerce side of things was managed in a proprietary website 
 
 I had spent some time learning Shopify that year, and I proposed transitioning to Shopify. The company agreed, and I took on the build.
 
-My role was hands-on and execution-focused. The company's leadership set the strategy, the budget, and how the products were promoted. I built and managed the store, improved the product pages, and set up the email systems within that direction.
+My role was hands-on and execution-focused.
+
+{{< compare "What leadership set|The strategy, the budget, and how the products were promoted." "What I did within that direction|Built and managed the store, improved the product pages, and set up the email systems." >}}
 
 ## Building the Shopify store
 
@@ -46,7 +48,9 @@ I built the Shopify store for Nano Bella, then continued working on the shopping
 
 A product page needs to help someone move from interest to a decision. We optimized Nano Bella’s product pages around that purpose, working on the part of the shopping experience where people consider what they want to purchase.
 
-**The average conversion rate rose from about 1.2% on the old WordPress-based site to about 3.2% on the new Shopify store,** after I pitched the switch, built the store, and built out the product pages. That's more than two and a half times as many visitors becoming customers.
+{{< bars "Average conversion rate" "Old WordPress-based site|1.2%" "New Shopify store|3.2%" >}}
+
+**The average conversion rate rose from about 1.2% to about 3.2%** after I pitched the switch, built the store, and built out the product pages. That's more than two and a half times as many visitors becoming customers.
 
 The store and its product pages were one part of the experience. Email provided another way to communicate with people beyond their visit to the website.
 
@@ -54,7 +58,9 @@ The store and its product pages were one part of the experience. Email provided 
 
 We developed full email flows and supporting systems in Klaviyo alongside the Shopify store. This extended the work beyond the storefront into the email communication around the products.
 
-**The email list grew from zero to about 850 subscribers, and email marketing came to account for 52% of revenue.** Leadership set the promotions and overall strategy; I built and ran the flows and sends within that direction.
+{{< stats "0 → 850|Email subscribers, approximately" "52%|Share of revenue from email marketing" >}}
+
+Leadership set the promotions and overall strategy; I built and ran the flows and sends within that direction.
 
 The role combined the initial store build with ongoing Shopify management, product-page improvements, and email marketing. It reflects the hands-on work of developing an ecommerce website and continuing to improve how it serves the business.
 

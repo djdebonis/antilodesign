@@ -20,7 +20,11 @@ For an aspiring entrepreneur, the project might start before a business name or 
 
 ## Describe the situation in ordinary language
 
-Write a paragraph about where things stand. “People ask whether we offer repairs, but the website mostly shows installations” is more useful than “We need a modern digital presence.” It points to a real communication problem.
+Write a paragraph about where things stand.
+
+{{< compare "Less useful|“We need a modern digital presence.”" "More useful|“People ask whether we offer repairs, but the website mostly shows installations.”" >}}
+
+The second one points to a real communication problem.
 
 If you haven’t launched, describe the idea, the people you hope to serve, and what you still need to learn. Uncertainty belongs in the brief. It helps separate decisions that need exploration from work that is ready to build.
 
@@ -71,7 +75,13 @@ Notice that the brief leaves room for advice. It names an uncertainty and identi
 
 ### Separate a preference from a requirement
 
-“We like editorial photography” is a preference to explore. “The owner must be able to update service details without hiring a developer” is an operating requirement to demonstrate. “Our event opens on this date” is a constraint with consequences for the schedule. Marking these distinctions helps a collaborator know what can change.
+{{< callout title="Which one is it?" >}}
+- **A preference to explore:** “We like editorial photography.”
+- **An operating requirement to demonstrate:** “The owner must be able to update service details without hiring a developer.”
+- **A constraint with consequences for the schedule:** “Our event opens on this date.”
+{{< /callout >}}
+
+Marking these distinctions helps a collaborator know what can change.
 
 Before approving the brief, ask one person unfamiliar with the project to describe its intended outcome. If they can only repeat the list of deliverables, explain the business need more clearly. The [website planning guide](/blog/what-your-business-website-needs/) develops this distinction into a page-by-page plan.
 

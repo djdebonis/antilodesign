@@ -48,7 +48,7 @@ The challenge here was clear: Yampa Valley Sauce Company was an established bran
 - Clay had been hosting a booth at farmers markets across the city. 
 - Although their marketing assets were not well established, people *knew* Yampa Valley Sauce Company.
 
-**How could we support their rebrand and build up their marketing assets without detracting from the 12+ years of work that had gone into building the brand?**
+{{< pullquote >}}How could we support their rebrand and build up their marketing assets without detracting from the 12+ years of work that had gone into building the brand?{{< /pullquote >}}
 
 Thus, our mission was to expand into the new, broader identity while keeping its origins close. 
 
@@ -59,7 +59,15 @@ Before anything else, we worked with the brand's logo. It had to look similar en
 
 ## Bringing the new identity to every label
 
-The packaging was a central part of this transition. In addition to redesigning all of the product labels, we also further cultivated the label's visual design. We added in color, improved communication, and clarified nutrition information. What's more, we added special branded barcodes and to contribute to the pepper-focused, hot sauce branding. We also created QR codes to the website so that retail customers could learn more about the brand through the updated digital presence. e
+The packaging was a central part of this transition. In addition to redesigning all of the product labels, we also further cultivated the label's visual design.
+
+{{< callout title="What changed on the label" >}}
+- Added color
+- Improved communication
+- Clearer nutrition information
+- Special branded barcodes that add to the pepper-focused, hot sauce branding
+- QR codes to the website, so retail customers could learn more about the brand
+{{< /callout >}}
 
 The labels gave the transition a physical presence. The new name needed to feel like it belonged to the products, with the Yampa Valley heritage line understood as part of the broader family. We approached the redesign as one connected range, bringing the brand story onto the products themselves.
 
@@ -69,13 +77,23 @@ With that direction established, we carried the same thinking into the place whe
 
 The website needed to do more for the business. When we arrived, there was a site, but it was merely a place to store basic product information. Shop integrations had been disconnected, and so the Direct to Consumer (DTC) pathway was essentially shut off.
 
-We rebuilt the story on Shopify, moving off Wix and creating a store with cases, offers, discounts, and customer accounts. We carefully designed the product pages to include information such as FAQs and sauce pairing ideas. We additionally set up newsletter opt-ins and email marketing flows, and created search-focused recipe pages featuring the sauces. Each piece gave people another way to find the products, understand them, and bring them into their own kitchens.
+We rebuilt the story on Shopify, moving off Wix and creating a store with cases, offers, discounts, and customer accounts.
+
+{{< callout title="What we added to the store" >}}
+- Product pages with information such as FAQs and sauce pairing ideas
+- Newsletter opt-ins and email marketing flows
+- Search-focused recipe pages featuring the sauces
+{{< /callout >}}
+
+Each piece gave people another way to find the products, understand them, and bring them into their own kitchens.
 
 We worked with Shopify’s Liquid templates and CSS to refine the site, including page-specific header styling and the way a transparent header interacted with the About Us page. That attention connected the broader rebuild to the details of individual pages, helping the storytelling and storefront sit together within the same design.
 
 ## Grounding in the Original Brand
 
-We developed website copy that made the relationship between the former Yampa Valley Sauce Company and the new Colorado Sauce Company understandable—connecting the two names and giving the heritage line a clear role in the company’s next chapter. For example, on the [Colorado Sauce Company About Page](https://coloradosaucecompany.com/pages/about-us) we narrated some of the story. The story brought together its Colorado origins, small-batch products, and the experiences the sauces were made to be part of: food, memories, and gathering around a table.
+We developed website copy that made the relationship between the former Yampa Valley Sauce Company and the new Colorado Sauce Company understandable—connecting the two names and giving the heritage line a clear role in the company’s next chapter. For example, on the [Colorado Sauce Company About Page](https://coloradosaucecompany.com/pages/about-us) we narrated some of the story. The story brought together its Colorado origins, small-batch products, and the experiences the sauces were made to be part of:
+
+{{< pullquote >}}Food, memories, and gathering around a table.{{< /pullquote >}}
 
 In addition to emphasizing the story, we also ensured that clear branding ties didn't detract from established brand recognition. First, we ensured that important customer touchpoints (such as the Display on Google) showed information about the former name allowing a smooth transition as the new name began to take hold.
 
@@ -95,7 +113,11 @@ With those paths to purchase in place, we set up email marketing flows and newsl
 
 We also developed promotional email copy for Black Friday around the company’s “Trophy Case” gift set. The messaging connected the set with seasonal gifting and its Colorado-made identity, giving the promotion a place in the wider brand story.
 
-The name change had practical implications for email too. We helped work through how Colorado Sauce Company and Yampa Valley email addresses could coexist within the constraints of the existing setup. That transition support addressed the everyday communications behind the public-facing change.
+{{< callout title="Two names, one inbox" >}}
+The name change had practical implications for email too. We helped work through how Colorado Sauce Company and Yampa Valley email addresses could coexist within the constraints of the existing setup.
+{{< /callout >}}
+
+That transition support addressed the everyday communications behind the public-facing change.
 
 ## Turning recipe inspiration into product discovery
 
@@ -107,7 +129,11 @@ The recipes also brought the project back to the story at its heart. Food, memor
 
 ## Showing up when people search
 
-The search work paid off beyond the brand's own name. Over the last 16 months, a period that covers our roughly 14 months of work together, Google Search Console shows the site earned 1,348 impressions and 62 clicks for "colorado hot sauce," plus 264 impressions for "colorado hot sauce companies" and 226 for "colorado hot sauces." Those are people looking for a Colorado sauce who hadn't heard of the company yet. Searches for the new name, "colorado sauce company," brought 222 clicks, and the old Yampa Valley name still sent visitors to the new store.
+The search work paid off beyond the brand's own name. Over the last 16 months, a period that covers our roughly 14 months of work together, Google Search Console shows the site earned 62 clicks for "colorado hot sauce," along with these impressions.
+
+{{< bars "Google search impressions over 16 months" "colorado hot sauce|1,348" "colorado hot sauce companies|264" "colorado hot sauces|226" >}}
+
+Those are people looking for a Colorado sauce who hadn't heard of the company yet. Searches for the new name, "colorado sauce company," brought 222 clicks, and the old Yampa Valley name still sent visitors to the new store.
 
 ## One transition, carried through the whole experience
 

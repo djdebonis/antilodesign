@@ -5,7 +5,11 @@ lead: ""
 cta: false
 ---
 
-Antilo helps health and wellness brands get more customers and keep them. We build websites and Shopify stores, email flows, search content, UGC videos, and local and social marketing, and we measure what they bring in. In past work, that has meant a store conversion rate that rose from 1.2% to 3.2%, a sauce company's first online sales, and page-one Google rankings for a local flooring company. [Read the case studies](/work/).
+Antilo helps health and wellness brands get more customers and keep them. We build websites and Shopify stores, email flows, search content, UGC videos, and local and social marketing, and we measure what they bring in.
+
+{{< stats "1.2% → 3.2%|Average store conversion rate for a wellness brand" "First online sales|For a sauce company" "Page 1|Google rankings for a local flooring company" >}}
+
+[Read the case studies](/work/).
 
 There’s a lot that goes into a practice, a product, or a research program that never makes it onto the website. The years spent learning a craft. The reason someone started. The study that changed how you work. The little things patients and customers appreciate but might never think to mention. Those details matter. They help people understand who you are and why they might trust you with their health, their questions, or their funding.
 
@@ -17,7 +21,9 @@ We bring writing, research, design, and website development together around that
 
 Antilo helps wellness brands grow by connecting with the people they serve. That includes wellness products, like supplements, functional food and drink, and personal care, where much of our client work has been, from label redesigns to Shopify stores to Klaviyo email flows. It also includes the places and people behind wellness: studios, gyms, retreats, clinics, practitioners, health tech, and research teams. Some projects sit squarely in a store. Others sit in a studio, a mountain lodge, a clinic, or a lab. Plenty straddle the line, and we like it there.
 
-People choosing a wellness product want to feel something: that the brand gets them, that the people behind it care, that this might actually help. A good brand story gives them that. They also bring questions, uncertainty, and hope, and they deserve honesty about what the evidence shows. That's where our background in health and science communication comes in. We read the research, cite our sources, and say so when the answer is more nuanced than a headline. Marketing that overpromises might win a click. A story that connects and tells the truth earns a customer for years.
+People choosing a wellness product want to feel something: that the brand gets them, that the people behind it care, that this might actually help. A good brand story gives them that. They also bring questions, uncertainty, and hope, and they deserve honesty about what the evidence shows. That's where our background in health and science communication comes in. We read the research, cite our sources, and say so when the answer is more nuanced than a headline. Marketing that overpromises might win a click.
+
+{{< pullquote >}}A story that connects and tells the truth earns a customer for years.{{< /pullquote >}}
 
 ## Start with the work in front of us
 
