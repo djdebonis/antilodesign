@@ -6,7 +6,7 @@ sections:
     type: "hero"
     title: "Win more customers for your wellness brand, and keep them coming back."
     eyebrow: "Marketing for health and wellness brands · Denver"
-    lead: "We build the websites, emails, search content, and videos that bring new customers to wellness product brands, studios, clinics, and practices, then turn first-time buyers into regulars. Every claim is checked against the evidence, so the trust you earn lasts."
+    lead: "We build the websites, emails, search content, and videos that bring new customers to health and wellness brands. We work with product brands, studios, clinics, practices, and gyms—helping find first-time buyers and convert them into regulars."
     image: "images/antilo_consulting_landscape_sunset.jpg"
     imageAlt: "Sunlight filtering through pine trees onto a grassy forest floor"
     primary:
@@ -25,12 +25,12 @@ sections:
         label: "Websites and product pages that sell"
       -
         value: "Bring them back"
-        label: "Email flows that drive repeat sales"
+        label: "Email flows and content strategies that drive repeat sales"
   -
     type: "work"
     title: "Stories of brands we've worked with"
     eyebrow: "Case studies"
-    lead: "Real businesses, what they needed, and what we built for them: a rebrand and move to Shopify, an online store and email launch for a wellness brand, local search and original research for a contractor, and a website and event emails for a mountain lodge."
+    lead: "Real businesses, what they needed, and what we built for them: a rebrand and move to Shopify, an online store and email launch for a wellness brand, local search and original research for a contractor, and a website and event emails for a mountain event center."
     limit: 3
     feature: true
     link:
@@ -131,7 +131,7 @@ We begin with these details, working together.
 
 - **We will look at where your work is already succeeding, and we will double down on these efforts.** You've already built a strong foundation of expertise and trust. How can we make more of it visible?
 - **We will navigate the fog of conflicting marketing advice, and evaluate which efforts will actually get you results.** Not every brand needs to be on every social platform. Not every product page needs another badge. Not every study needs a press release. These are the honest conversations that excite us.
-- **We will build a plan that actually aligns with what you can give.** We know how difficult it is to run a brand, a practice, or a lab already. There simply isn't time to post on social media, send emails to a list, run paid ads, optimize SEO, and rewrite product pages all while making the product and caring for the people you serve. Our goal is to find the one or two key actions that will move the needle: more people who find you, choose you, and reorder.
+- **We will build a plan that actually aligns with what you can give.** We know how difficult it is to run a business already. There simply isn't time to post on social media, send emails to a list, run paid ads, optimize SEO, and rewrite product pages all while making the product and caring for the people you serve. Our goal is to find the one or two key actions that will move the needle: more people who find you, choose you, and reorder.
 
 Together we will agree on what deserves attention first, with your time and budget in view. Then we will move forward, developing assets and systems that align with the vision you have for your work.
 
