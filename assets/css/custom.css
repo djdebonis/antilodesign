@@ -239,6 +239,13 @@
   flex: 0 0 18px;
 }
 
+/* Small label on inverse panels: the accent green is unreadable there,
+   most visibly in dark mode, where the panel turns light. */
+.section--inverse .eyebrow,
+.cta--inverse .eyebrow {
+  color: var(--pc-text-inverse);
+}
+
 /* Closing call to action: the theme gives the primary button the same color as
    the dark panel behind it, so flip it to the inverse text color. */
 .section--inverse .button--primary,

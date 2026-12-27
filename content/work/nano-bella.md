@@ -1,5 +1,7 @@
 ---
 title: "Nano Bella"
+image: "images/nano_bella_muscle_balm_product_photo.png"
+imageAlt: "product photo of the Nano Bella Muscle Balm in front of aesthetic display of a mortar and pestal and some of some of the key ingredients in the product such as Arnica Montana and Peppermind Oil"
 linkTitle: "Nano Bella: building the store and the conversations around it"
 description: "David DeBonis’s contribution to the ecommerce launch of Nano Bella, a hemp-derived wellness brand: building the Shopify store, optimizing product pages, and setting up Klaviyo email flows as Shopify Manager and Email Marketer."
 summary: "Conversion from 1.2% to 3.2% and 52% of revenue from email: hands-on ecommerce work for a hemp-derived wellness brand: the Shopify store build, product-page optimization, and Klaviyo email flows, delivered as Shopify Manager and Email Marketer."

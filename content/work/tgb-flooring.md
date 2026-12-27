@@ -3,6 +3,8 @@ interiorOrder: 2
 interiorLead: "There’s a lot of knowledge behind a well-finished floor. We worked on bringing more of TGB Flooring’s experience into its website, from the people doing the work to the questions homeowners ask before starting a project. That included owner messaging, local service content, and a closer look at flooring in local home listings."
 interiorPortfolio: true
 title: "TGB Flooring"
+image: "images/tgb_flooring_highlands_ranch.png"
+imageAlt: "picture of Highlands Ranch, Colorado and Littleton, Colorado viewed from near Jackass Hill park. Rolling suberbs in the back, with a winter mountainrange across the horizon."
 linkTitle: "Decades of craft. A more specific story to tell."
 client: "TGB Flooring"
 industry: "Home services · Hardwood flooring"

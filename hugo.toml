@@ -190,14 +190,14 @@ capitalizeListTitles = false
 [params]
   description = 'Marketing for health and wellness brands: websites, email, SEO and AI search, UGC videos, local marketing, and social media that bring in new customers and keep them coming back, with every claim backed by evidence. From Denver.'
 
-  # Company details. Nothing company-specific is hardcoded in the templates.
-  companyName = 'Antilo'
+  # Company details. 
+  companyName = 'Antilo Consulting and Design'
   alternateNames = ['Antilo Consulting', 'Antilo Design', 'Antilo Consulting and Design']
-  legalName = '' # Add the confirmed legal business name before launch.
+  legalName = 'DeBonis Consulting Ltd. DBA Antilo Consulting' 
   tagline = 'Marketing for health and wellness brands · Denver'
   # Add founded when the actual year is confirmed.
-  email = '' # Add a confirmed public contact email.
-  phone = ''
+  email = antiloconsulting@gmail.com'
+  phone = '720-316-3063'
   phoneHref = ''
   vatId = ''
   openingHours = ''
@@ -218,7 +218,7 @@ capitalizeListTitles = false
   ogImage = 'images/antilo_consulting_landscape_sunset.jpg' # Existing homepage image; metadata only.
 
   # Colour scheme: 'system', 'light' or 'dark'.
-  defaultScheme = 'system'
+  defaultScheme = 'dark'
   showSchemeToggle = true
 
   showBreadcrumbs = true
