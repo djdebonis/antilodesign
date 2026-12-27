@@ -196,7 +196,7 @@ capitalizeListTitles = false
   legalName = 'DeBonis Consulting Ltd. DBA Antilo Consulting' 
   tagline = 'Marketing for health and wellness brands · Denver'
   # Add founded when the actual year is confirmed.
-  email = antiloconsulting@gmail.com'
+  email = 'antiloconsulting@gmail.com'
   phone = '720-316-3063'
   phoneHref = ''
   vatId = ''
@@ -236,7 +236,7 @@ capitalizeListTitles = false
 
   [params.announcement]
     enabled = true
-    text = 'Marketing reviews from $750. UGC videos from $100.'
+    text = 'Marketing reviews from $250. UGC videos from $100.'
     linkLabel = 'See services and prices'
     linkURL = '/services/'
 

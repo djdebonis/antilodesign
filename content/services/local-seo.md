@@ -9,10 +9,10 @@ eyebrow: "Service"
 lead: "Someone searching for a physical therapist, dentist, or therapist nearby needs to know what you do, where you work, and why they might choose you. We help make that information easier to find and more specific to your business, from local service pages to your Google Business Profile."
 summary: "Help nearby customers find you, understand your services, and plan a visit or inquiry."
 highlights:
-  - "Google Business Profile tune-up: $750"
+  - "Google Business Profile tune-up: $250 (introductory price)"
   - "Local service and location pages"
   - "Reviews, listings, and ongoing local SEO from $750/month"
-engagement: "Start with a $750 Google Business Profile tune-up: we review and improve your profile, categories, services, photos, and posts, and check your listings. Then local pages, a review plan, or monthly local SEO from $750/month."
+engagement: "Start with a $250 Google Business Profile tune-up: we review and improve your profile, categories, services, photos, and posts, and check your listings. Then local pages, a review plan, or monthly local SEO from $750/month."
 timeline: "We plan around access to your website and profiles, the corrections needed, and the content we will develop."
 benefits:
   -

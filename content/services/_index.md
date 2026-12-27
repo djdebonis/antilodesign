@@ -8,7 +8,7 @@ lead: "We help wellness product brands, studios, clinics, and practices get more
 sections:
   - type: "pricing"
     title: "Ways to work together"
-    lead: "Start with a $750 review, build a fixed-price project, or keep your marketing moving each month. Prices below are starting points; we confirm the exact scope and fee before we begin."
+    lead: "Start with a $250 review, build a fixed-price project, or keep your marketing moving each month. Prices below are starting points; we confirm the exact scope and fee before we begin."
     note: "Review fees are credited toward a project booked within 30 days. We confirm deliverables, dates, and the fee in a written proposal before we start. Klaviyo, Shopify apps, advertising, and other outside costs are billed separately."
 ---
 

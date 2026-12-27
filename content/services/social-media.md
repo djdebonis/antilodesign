@@ -8,10 +8,10 @@ eyebrow: "Service"
 lead: "You don't need to be on every platform. You need to be on the one or two where your customers already spend time, posting things they actually want to see. We help you decide where to show up, what to say, and how often you can realistically keep it going, then we make the content: posts, short videos, stories, and captions that sound like you and stay true to the evidence."
 summary: "Posts and short videos that sound like you, build community, and bring people in."
 highlights:
-  - "Social media review and 90-day plan: $750"
+  - "Social media review and 90-day plan: $250 (introductory price)"
   - "Monthly content and management from $1,200/month"
   - "Short-form video, captions, and community replies"
-engagement: "Start with a $750 review and 90-day plan, which you can run yourself. Or we make and schedule the content each month, starting at $1,200/month for one or two platforms."
+engagement: "Start with a $250 review and 90-day plan, which you can run yourself. Or we make and schedule the content each month, starting at $1,200/month for one or two platforms."
 timeline: "A review and plan takes about two weeks. Monthly content is planned a month ahead."
 benefits:
   -
@@ -34,7 +34,7 @@ process:
   -
     title: "Plan"
     text: "Choose platforms, content pillars, and a realistic posting rhythm, with a 90-day calendar."
-    duration: "About two weeks · $750"
+    duration: "About two weeks · $250"
   -
     title: "Create"
     text: "Make the posts, short videos, and captions, and schedule them."

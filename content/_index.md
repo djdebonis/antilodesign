@@ -113,7 +113,7 @@ sections:
     type: "pricing"
     title: "Start small, build, or keep it moving."
     eyebrow: "Ways to work together"
-    lead: "Begin with a $750 review of one part of your marketing, take on a fixed-price project, or get steady monthly help. You'll know the price before we start."
+    lead: "Begin with a $250 review of one part of your marketing, take on a fixed-price project, or get steady monthly help. You'll know the price before we start."
     tone: "muted"
     note: "Review fees are credited toward a project booked within 30 days. Scope, schedule, and fee are confirmed in a written proposal. Klaviyo, Shopify apps, advertising, and other outside costs are billed separately."
   -

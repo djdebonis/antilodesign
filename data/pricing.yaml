@@ -1,7 +1,7 @@
 - name: "Start with a review"
-  price: "$750"
-  unit: "fixed price"
-  text: "A focused look at one part of your marketing, with a ranked list of what to fix first and what it's likely worth. If you go ahead with a project, the fee counts toward it."
+  price: "$250"
+  unit: "introductory price"
+  text: "A focused look at one part of your marketing, with a ranked list of what to fix first and what it's likely worth. If you go ahead with a project, the fee counts toward it. This is an intro price while we build our client list."
   features:
     - "Email marketing audit"
     - "Website or product page teardown"
