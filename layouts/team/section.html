@@ -1,29 +1,40 @@
 {{ define "main" }}
   {{ partial "interior-header.html" . }}
-  {{ $member := index hugo.Data.team 0 }}
-  {{ $content := partial "utils/split-body.html" . }}
   <section class="section">
-    <div class="container founder-profile">
-      <figure class="founder-profile__portrait">
-        {{ partial "utils/image.html" (dict
-          "page" .
-          "path" $member.image
-          "alt" $member.imageAlt
-          "widths" (slice 480 768 1200)
-          "sizes" "(min-width: 62rem) 400px, (min-width: 48rem) 38vw, 100vw"
-          "priority" true) }}
-        <figcaption>
-          <h2>{{ $member.name }}</h2>
-          <p>{{ $member.role }}</p>
-        </figcaption>
-      </figure>
-      <div class="prose founder-profile__bio">{{ $content.intro }}</div>
-    </div>
-    {{ with $content.body }}
-      <div class="container">
-        <div class="prose founder-profile__body">{{ . }}</div>
+    <div class="container">
+      {{ with .Content }}<div class="prose team-intro">{{ . }}</div>{{ end }}
+      {{- /* One row per person, in the order they appear in data/team.yaml. */ -}}
+      <div class="team-list">
+        {{ range $i, $member := hugo.Data.team }}
+          <article class="team-member">
+            <div class="team-member__photo">
+              {{ with $member.image }}
+                {{ partial "utils/image.html" (dict
+                  "path" .
+                  "alt" ($member.imageAlt | default (printf "%s, %s" $member.name $member.role))
+                  "widths" (slice 480 768)
+                  "sizes" "(min-width: 48rem) 20rem, 100vw"
+                  "priority" (eq $i 0)) }}
+              {{ else }}
+                <span class="team-member__initials" aria-hidden="true">{{ range first 2 (split $member.name " ") }}{{ substr . 0 1 }}{{ end }}</span>
+              {{ end }}
+            </div>
+            <div class="team-member__text">
+              <h2>{{ $member.name }}</h2>
+              <p class="team-member__role">{{ $member.role }}</p>
+              {{ with $member.bio }}<p>{{ . | markdownify }}</p>{{ end }}
+              {{ with $member.page }}
+                {{ with site.GetPage . }}
+                  <p><a href="{{ .RelPermalink }}">{{ $member.linkLabel | default (printf "Read %s’s story" (index (split $member.name " ") 0)) }}</a></p>
+                {{ else }}
+                  {{ errorf "data/team.yaml: %s has page %q, but that page does not exist" $member.name . }}
+                {{ end }}
+              {{ end }}
+            </div>
+          </article>
+        {{ end }}
       </div>
-    {{ end }}
+    </div>
   </section>
   {{ partial "cta.html" . }}
 {{ end }}

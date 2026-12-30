@@ -1,5 +1,25 @@
+# Everyone on the Team page (/team/), shown in this order.
+#
+# To add a person:
+#   1. Put their photo in assets/images/ (portrait, at least 800px wide).
+#   2. Copy the example below to the end of this file, remove the "# " at the
+#      start of each line, and fill it in.
+#
+# - name: "First Last"
+#   role: "Their role"
+#   image: "images/first-last.jpg"                  # optional; initials show without it
+#   imageAlt: "First Last, Their role at Antilo"    # optional; describes the photo
+#   bio: "Two or three sentences about them."
+#   page: "/team/first-last"                        # optional; see below
+#
+# To give someone a longer story like David's, create content/team/first-last.md
+# and keep the `page` line. Leave `page` out if they only need the short bio.
+
 - name: "David DeBonis"
   role: "Founder and Lead Consultant"
   image: "images/david-debonis-founder-lead-consultant.jpg"
   imageAlt: "David DeBonis, Founder and Lead Consultant at Antilo"
   bio: "David brings research, writing, design, and website development together to help wellness brands tell stories customers connect with, and back them with evidence. His work spans consumer product branding and packaging, Shopify and email marketing, research communication, and original research."
+  page: "/team/david-debonis"
+  linkLabel: "Read David’s founder story"
+  founder: true    # used for search engine data; keep on David only

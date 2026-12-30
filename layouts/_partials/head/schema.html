@@ -3,9 +3,9 @@
 
 {{- $orgID := printf "%s#organization" site.Home.Permalink -}}
 {{- $nodes := slice -}}
-{{- $team := site.GetPage "/team" -}}
-{{- $founder := index hugo.Data.team 0 -}}
-{{- $personID := printf "%s#david-debonis" $team.Permalink -}}
+{{- $founder := index (where hugo.Data.team "founder" true) 0 -}}
+{{- $founderPage := site.GetPage $founder.page -}}
+{{- $personID := printf "%s#david-debonis" $founderPage.Permalink -}}
 {{- $websiteID := printf "%s#website" site.Home.Permalink -}}
 
 {{- /* ---- Organization ------------------------------------------------- */ -}}
@@ -61,13 +61,13 @@
 {{- $profileImage := $portrait.Resize "1200x webp q80" -}}
 {{- $person := dict "@type" "Person" "@id" $personID
   "name" $founder.name "jobTitle" $founder.role "description" $founder.bio
-  "url" $team.Permalink "image" $profileImage.Permalink
+  "url" $founderPage.Permalink "image" $profileImage.Permalink
   "worksFor" (dict "@id" $orgID) -}}
 {{- $nodes = $nodes | append $person -}}
 {{- $nodes = $nodes | append (dict "@type" "WebSite" "@id" $websiteID
   "name" site.Params.companyName "alternateName" site.Params.alternateNames
   "url" site.Home.Permalink "publisher" (dict "@id" $orgID)) -}}
-{{- if eq .RelPermalink $team.RelPermalink -}}
+{{- if eq .RelPermalink $founderPage.RelPermalink -}}
   {{- $nodes = $nodes | append (dict "@type" "ProfilePage"
     "@id" (printf "%s#webpage" .Permalink) "url" .Permalink
     "name" .Title "mainEntity" (dict "@id" $personID)

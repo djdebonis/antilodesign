@@ -51,18 +51,43 @@ No deployment workflow has been added. If one is added later, its checkout
 step must include `with: { submodules: recursive }` so the theme is available.
 No deployment or DNS changes were made.
 
-## Team page layout
+## Adding people to the Team page
+
+The Team page (`/team/`) lists everyone in `data/team.yaml`, in file order.
+
+1. Put the person's photo in `assets/images/`, for example `jane-doe.jpg`
+   (portrait, at least 800px wide). Without a photo, their initials show.
+2. Add an entry to the end of `data/team.yaml`:
+
+   ```yaml
+   - name: "Jane Doe"
+     role: "Designer"
+     image: "images/jane-doe.jpg"
+     imageAlt: "Jane Doe, Designer at Antilo"
+     bio: "Two or three sentences about Jane."
+   ```
+
+3. Optional: for a longer story like David's, create `content/team/jane-doe.md`
+   with a `title` and `description` at the top, and add `page: "/team/jane-doe"`
+   to their entry. The Team page then links to it.
+
+To remove someone, delete their entry (and their story page, if they have one).
+
+## Founder story layout
+
+David's story lives in `content/team/david-debonis.md` (`/team/david-debonis/`).
+
 
 Personal photos retain their original filenames in `assets/images/`. Their alt
 text and placement notes live in `data/personal_photos.json`. Insert one with
 `{{< personal-photo "david_debonis_studious.JPG" >}}` on its own line between
 paragraphs. This uses the existing responsive image pipeline, preserves the full
-composition, and limits tall photos to a comfortable reading height. The Team
-page's opening portrait remains configured separately in `data/team.yaml`.
+composition, and limits tall photos to a comfortable reading height. The
+opening portrait is configured separately in `data/team.yaml`.
 
-The team page supports a portrait beside an introduction, followed by a centered
+Story pages support a portrait beside an introduction, followed by a centered
 reading column below both. Place `{{< body-break >}}` on its own line between
-Markdown blocks in `content/team/_index.md` to choose where the introduction ends.
+Markdown blocks in `content/team/david-debonis.md` to choose where the introduction ends.
 Everything after it becomes the lower body; the marker displays no text. Do not
 place it inside a list, quote, or other Markdown block. Use one marker per page.
 Without a marker, the entire biography remains beside the portrait as before.

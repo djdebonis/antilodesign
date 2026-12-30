@@ -117,9 +117,9 @@ images and a live research-resource URL can be added when supplied.
 
 ## Team page
 
-The `/team/` page introduces David DeBonis, Founder and Lead Consultant, as
-Antilo’s sole team member. The bio is based on the supplied project histories.
-`data/team.yaml` now contains only David. The supplied portrait is stored as
+The `/team/` page lists everyone in `data/team.yaml`; see README.md to add people.
+David DeBonis’s founder story is at `/team/david-debonis/`. The bio is based on the supplied project histories.
+The supplied portrait is stored as
 `assets/images/david-debonis-founder-lead-consultant.jpg`; Hugo generates
 480, 768, and 1200 pixel responsive versions plus WebP variants. The page
 includes descriptive alt text and ProfilePage/Person structured data.

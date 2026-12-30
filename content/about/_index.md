@@ -39,6 +39,6 @@ Antilo is led by David DeBonis. You work directly with the person asking the que
 
 Looking for health and wellness coaching? That lives at David’s personal brand, [Seeking Synthesis](https://seekingsynthesis.com/).
 
-[Meet David](/team/)
+[Read David’s founder story](/team/david-debonis/)
 
 [Tell us what you’re working on](/contact/)

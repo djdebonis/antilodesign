@@ -6,7 +6,7 @@ cta: false
 
 ## Antilo
 
-Antilo Consulting and Antilo Design are names used for the work of Antilo, led by David DeBonis, Founder and Lead Consultant, in the Denver area. [Meet David](/team/) or [contact Antilo](/contact/).
+Antilo Consulting and Antilo Design are names used for the work of Antilo, led by David DeBonis, Founder and Lead Consultant, in the Denver area. [Meet David](/team/david-debonis/) or [contact Antilo](/contact/).
 
 ## Work shown on this site
 
