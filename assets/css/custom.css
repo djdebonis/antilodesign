@@ -261,3 +261,153 @@
   border-color: var(--pc-text-inverse-muted);
   color: var(--pc-bg-inverse);
 }
+
+/* Services path: three core services in order, then the add-on and the rest.
+   Used on the homepage and the services page. */
+.service-path {
+  display: grid;
+  gap: var(--pc-space-md);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.service-path__step {
+  display: flex;
+  flex-direction: column;
+  gap: var(--pc-space-xs);
+  margin: 0;
+  padding: var(--pc-space-md);
+  border: var(--pc-border);
+  border-radius: var(--pc-radius);
+  background-color: var(--pc-surface);
+  list-style: none;
+}
+
+.service-path__label {
+  display: flex;
+  align-items: center;
+  gap: var(--pc-space-2xs);
+  margin: 0;
+  color: var(--pc-text-muted);
+  font-size: var(--pc-text-sm);
+}
+
+.service-path__number {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  background-color: var(--pc-accent);
+  color: var(--pc-on-accent);
+  font-weight: var(--pc-weight-semibold);
+}
+
+.service-path__title {
+  margin: 0;
+  font-size: var(--pc-text-xl);
+}
+
+.service-path__title a,
+.service-addon__title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.service-path__title a:hover,
+.service-addon__title a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.service-path__text {
+  margin: 0;
+  color: var(--pc-text-soft);
+  font-size: var(--pc-text-card);
+  line-height: var(--pc-leading-relaxed);
+}
+
+/* Pinned to the bottom so the three results line up across cards. */
+.service-path__proof {
+  margin: auto 0 0;
+  padding-block-start: var(--pc-space-xs);
+  border-block-start: var(--pc-border);
+  font-size: var(--pc-text-sm);
+  line-height: var(--pc-leading-normal);
+}
+
+.service-path__proof a {
+  display: block;
+  margin-block-start: var(--pc-space-3xs);
+}
+
+.service-addon {
+  display: grid;
+  gap: var(--pc-space-sm);
+  margin-block-start: var(--pc-space-md);
+  padding: var(--pc-space-md);
+  border: 1px dashed var(--pc-border-strong);
+  border-radius: var(--pc-radius);
+}
+
+.service-addon__title {
+  margin: 0 0 var(--pc-space-2xs);
+  font-size: var(--pc-text-lg);
+}
+
+.service-addon__price {
+  margin: 0;
+}
+
+.service-addon__price span {
+  display: block;
+  color: var(--pc-text-muted);
+  font-size: var(--pc-text-sm);
+}
+
+.service-links {
+  margin-block-start: var(--pc-space-xl);
+}
+
+.service-links__heading {
+  margin: 0 0 var(--pc-space-xs);
+  font-size: var(--pc-text-lg);
+}
+
+.service-links__list {
+  display: grid;
+  gap: var(--pc-space-sm) var(--pc-space-lg);
+  margin: var(--pc-space-sm) 0 0;
+  padding: 0;
+}
+
+.service-links__list li {
+  margin: 0;
+  list-style: none;
+}
+
+.service-links__list span {
+  display: block;
+  color: var(--pc-text-muted);
+  font-size: var(--pc-text-sm);
+  line-height: var(--pc-leading-normal);
+}
+
+@media (min-width: 48rem) {
+  .service-links__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .service-addon {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    align-items: center;
+  }
+}
+
+@media (min-width: 62rem) {
+  .service-path {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

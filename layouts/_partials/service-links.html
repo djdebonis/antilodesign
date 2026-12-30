@@ -1,0 +1,10 @@
+{{- /* Compact list of service pages. Expects { title, lead, pages }. */ -}}
+<div class="service-links">
+  <h3 class="service-links__heading">{{ .title }}</h3>
+  {{ with .lead }}<p class="service-path__text">{{ . }}</p>{{ end }}
+  <ul class="service-links__list">
+    {{ range .pages }}
+      <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a><span>{{ or .Params.summary .Description }}</span></li>
+    {{ end }}
+  </ul>
+</div>

@@ -1,0 +1,39 @@
+# The services path shown on the homepage and the services page.
+# Titles, prices, and links come from each service page, so a price only
+# needs changing there (its `highlights`). Any service page not named here is
+# still listed on the services page under "Planning and ongoing support".
+
+core:
+  - page: "/services/seo"
+    step: "Get found"
+    text: "Someone searches Google, or asks ChatGPT which brand to try. We find the questions your customers ask, build the pages that answer them, and clean up the product details that search engines and AI assistants read."
+    proof: "Page one of Google for two local searches, plus a spot in Google's AI Overview"
+    client: "TGB Flooring"
+    work: "/work/tgb-flooring"
+  - page: "/services/website-design"
+    name: "Shopify & Website Development"
+    step: "Turn visitors into buyers"
+    text: "They land on your site with a question. Is this right for me? What's in it? We build Shopify stores, websites, and product pages that answer it honestly and make buying or booking easy."
+    proof: "Average conversion rate up from 1.2% to 3.2% after a move to Shopify and new product pages"
+    client: "Nano Bella"
+    work: "/work/nano-bella"
+  - page: "/services/email-sms-retention"
+    step: "Keep them buying"
+    text: "The first order arrives, and then what? We write and build the emails that welcome new customers, recover abandoned carts, and remind people to reorder before they run out."
+    proof: "An email list built from 0 to 850 subscribers, with 52% of revenue coming from email"
+    client: "Nano Bella"
+    work: "/work/nano-bella"
+
+addon:
+  page: "/services/user-generated-content"
+  label: "Add-on"
+  title: "Add UGC videos to any step"
+  text: "Short, honest videos of a real person using your product. Put them on your product pages, in your emails, and in your ads. We only make them for products we believe in, and we use the product before we film."
+  price: "$100 for one video, $250 for three"
+  priceNote: "Introductory price"
+
+also:
+  - "/services/local-seo"
+  - "/services/local-business-marketing"
+  - "/services/social-media"
+  - "/services/print-marketing"

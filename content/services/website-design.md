@@ -1,7 +1,7 @@
 ---
 relatedWork: ["/work/colorado-sauce-company/", "/work/nano-bella/"]
 title: "Website Development"
-weight: 1
+weight: 2
 icon: "code"
 description: "Website development for wellness brands, studios, clinics, and health startups: websites and Shopify stores that explain what you do, earn trust, and turn visits into bookings and sales."
 eyebrow: "Service"

@@ -80,20 +80,20 @@ capitalizeListTitles = false
 
 # Footer links are grouped by the `group` menu parameter.
 [[menu.footer]]
-  name = 'Website Development'
-  pageRef = '/services/website-design'
+  name = 'SEO & AI Search'
+  pageRef = '/services/seo'
   weight = 1
+  [menu.footer.params]
+    group = 'Services'
+[[menu.footer]]
+  name = 'Shopify & Websites'
+  pageRef = '/services/website-design'
+  weight = 2
   [menu.footer.params]
     group = 'Services'
 [[menu.footer]]
   name = 'Email Marketing'
   pageRef = '/services/email-sms-retention'
-  weight = 2
-  [menu.footer.params]
-    group = 'Services'
-[[menu.footer]]
-  name = 'SEO & AI Search'
-  pageRef = '/services/seo'
   weight = 3
   [menu.footer.params]
     group = 'Services'

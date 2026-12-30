@@ -19,13 +19,13 @@ sections:
     facts:
       -
         value: "Get found"
-        label: "SEO, AI search, local search, and social"
+        label: "SEO and AI search that bring new customers to you"
       -
-        value: "Convert"
-        label: "Websites and product pages that sell"
+        value: "Turn visitors into buyers"
+        label: "Shopify stores, websites, and product pages that sell"
       -
-        value: "Bring them back"
-        label: "Email flows and content strategies that drive repeat sales"
+        value: "Keep them buying"
+        label: "Email marketing that drives repeat sales"
   -
     type: "work"
     title: "Stories of brands we've worked with"
@@ -42,6 +42,21 @@ sections:
     eyebrow: "Real numbers"
     lead: "Highlights from the case studies, reported by the businesses we worked with."
   -
+    type: "service-path"
+    title: "Get found. Turn visitors into buyers. Keep them buying."
+    eyebrow: "What we do best"
+    lead: "Maybe your product is great but nobody finds it. Maybe your product pages list ingredients but never tell people why they'll love it. Maybe your customers buy once and disappear. These three services work as one path, and you can start wherever things feel stuck. Each one begins with a $250 review."
+    tone: "muted"
+    link:
+      label: "See all services and prices"
+      url: "/services/"
+  -
+    type: "stats"
+    data: "industry_stats"
+    title: "Why these services pay off"
+    eyebrow: "By the numbers"
+    lead: "Industry benchmarks for wellness and ecommerce brands, from Klaviyo, Shopify, and Eevy.ai."
+  -
     type: "logos"
     title: "For brands and practices built on knowledge and care"
     eyebrow: "Who we serve"
@@ -55,22 +70,6 @@ sections:
     eyebrow: "How we work"
     lead: "We meet you where you're at. We look at the time, resources, and goals. We open a dialogue about what is both ambitious and realistic, who your customers are, and what will make them care. Then we help you choose a direction, build what it calls for, and keep it useful as your brand grows."
     data: "offer"
-  -
-    type: "services"
-    limit: 8
-    title: "Eight ways we help you grow."
-    eyebrow: "Our services"
-    lead: "Maybe your product is great but your brand doesn't feel like anyone yet. Maybe your product pages list ingredients but never tell people why they'll love it. Maybe your email list is quiet and your customers buy once and disappear. Maybe you're starting from a blank page. In any case, we connect story, design, and evidence around the problem that matters most."
-    tone: "muted"
-    link:
-      label: "Explore all services"
-      url: "/services/"
-  -
-    type: "stats"
-    data: "industry_stats"
-    title: "Why these services pay off"
-    eyebrow: "By the numbers"
-    lead: "Industry benchmarks for wellness and ecommerce brands, from Klaviyo, Shopify, and Eevy.ai."
   -
     type: "about"
     title: "Marketing that sells without overpromising."

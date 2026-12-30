@@ -3,8 +3,14 @@ aliases:
   - "/services/business-coaching/"
 title: "Marketing services for health and wellness brands"
 linkTitle: "Services"
-description: "Website development, email marketing, SEO and AI search, UGC videos, local SEO, local marketing, social media, and print for health and wellness brands, with starting prices."
-lead: "We help wellness product brands, studios, clinics, and practices get more customers and keep them, without hiring a full-time marketing team. Pick the service you need, see what it costs to start, and we'll confirm the exact scope and price in writing before any work begins."
+description: "SEO and AI search, Shopify and website development, and email marketing for health and wellness brands, plus UGC videos, local marketing, social media, and print. See starting prices."
+lead: "We help wellness product brands, studios, clinics, and practices get more customers and keep them, without hiring a full-time marketing team. Most of that work comes down to three things: getting found, turning visitors into buyers, and keeping them buying. Start with the one that needs attention first, see what it costs, and we'll confirm the exact scope and price in writing before any work begins."
+servicePath:
+  eyebrow: "Core services"
+  title: "Three services, one path to more customers"
+  lead: "People find you, decide to buy, and come back for more. Each step feeds the next, and each one starts with a $250 review, so you can begin with a single step and add the others when you're ready."
+  alsoLead: "Local marketing, social media, and print, on their own or alongside the core work."
+  showMore: true
 sections:
   - type: "pricing"
     title: "Ways to work together"
@@ -14,6 +20,6 @@ sections:
 
 If the next step is unclear, we will begin with a [strategy review](/services/marketing-consulting/). Here, we examine a specific question, such as why your website no longer explains your services well, how to share a research program with a wider audience, or which marketing work deserves a limited budget. We return with findings and priorities you can use, whether we implement them together or you take them forward yourself.
 
-If the work is already clear, we can begin with the project itself: [website development](/services/website-design/), [email marketing](/services/email-sms-retention/), [SEO and AI search](/services/seo/), [UGC videos](/services/user-generated-content/), [local SEO and Google Business Profile](/services/local-seo/), [local business marketing](/services/local-business-marketing/), [social media](/services/social-media/), and [packaging and print](/services/print-marketing/). Launching a new business or product? We can plan and build the pieces together. We agree on what we will make, what we need from you, and how we will review it together.
+If the work is already clear, we can begin with the project itself: [SEO and AI search](/services/seo/), a [Shopify store or website](/services/website-design/), or [email marketing](/services/email-sms-retention/). Launching a new business or product? We can plan and build the pieces together. We agree on what we will make, what we need from you, and how we will review it together.
 
 If your communication needs regular attention, a [care plan](/services/care-plans/) gives you an agreed monthly scope and a steady partner.

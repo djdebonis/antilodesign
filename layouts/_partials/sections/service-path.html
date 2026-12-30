@@ -1,0 +1,86 @@
+{{- /* Core services as a numbered path, then the add-on and other services.
+       Content: data/service_path.yaml.
+
+  cfg: eyebrow, title, lead, tone, alsoTitle, alsoLead, moreTitle,
+       showMore (bool: list every remaining service page), link { label, url } */ -}}
+{{- $cfg := .cfg -}}
+{{- $path := hugo.Data.service_path -}}
+{{- $listed := slice -}}
+<section class="{{ partial "utils/section-class.html" $cfg }}">
+  <div class="container">
+    {{ partial "utils/section-head.html" (dict
+      "eyebrow" $cfg.eyebrow
+      "title" $cfg.title
+      "lead" $cfg.lead) }}
+
+    <ol class="service-path">
+      {{ range $i, $item := $path.core }}
+        {{ with site.GetPage $item.page }}
+          {{ $listed = $listed | append .RelPermalink }}
+          <li class="service-path__step">
+            <p class="service-path__label"><span class="service-path__number" aria-hidden="true">{{ add $i 1 }}</span>{{ $item.name | default .LinkTitle }}</p>
+            <h3 class="service-path__title"><a href="{{ .RelPermalink }}">{{ $item.step }}</a></h3>
+            <p class="service-path__text">{{ $item.text }}</p>
+            {{ with .Params.highlights }}
+              <ul class="service-card__list">
+                {{ range first 3 . }}<li>{{ . }}</li>{{ end }}
+              </ul>
+            {{ end }}
+            {{ with $item.proof }}
+              <p class="service-path__proof">
+                {{ . }}
+                {{ with site.GetPage $item.work }}<a href="{{ .RelPermalink }}">{{ $item.client }} case study</a>{{ end }}
+              </p>
+            {{ end }}
+          </li>
+        {{ else }}
+          {{ errorf "service_path.yaml: no page at %q" $item.page }}
+        {{ end }}
+      {{ end }}
+    </ol>
+
+    {{ with $path.addon }}
+      {{ $addon := . }}
+      {{ with site.GetPage .page }}
+        {{ $listed = $listed | append .RelPermalink }}
+        <div class="service-addon">
+          <div>
+            <span class="eyebrow">{{ $addon.label }}</span>
+            <h3 class="service-addon__title"><a href="{{ .RelPermalink }}">{{ $addon.title }}</a></h3>
+            <p class="service-path__text">{{ $addon.text }}</p>
+          </div>
+          <p class="service-addon__price"><strong>{{ $addon.price }}</strong> <span>{{ $addon.priceNote }}</span></p>
+        </div>
+      {{ else }}
+        {{ errorf "service_path.yaml: no page at %q" $addon.page }}
+      {{ end }}
+    {{ end }}
+
+    {{ $also := slice }}
+    {{ range $path.also }}
+      {{ with site.GetPage . }}
+        {{ $also = $also | append . }}
+        {{ $listed = $listed | append .RelPermalink }}
+      {{ else }}
+        {{ errorf "service_path.yaml: no page at %q" . }}
+      {{ end }}
+    {{ end }}
+    {{ partial "service-links.html" (dict "title" ($cfg.alsoTitle | default "Also available") "lead" $cfg.alsoLead "pages" $also) }}
+
+    {{ if $cfg.showMore }}
+      {{ $more := slice }}
+      {{ range (site.GetPage "/services").RegularPages }}
+        {{ if not (in $listed .RelPermalink) }}{{ $more = $more | append . }}{{ end }}
+      {{ end }}
+      {{ with $more }}
+        {{ partial "service-links.html" (dict "title" ($cfg.moreTitle | default "Planning and ongoing support") "pages" .) }}
+      {{ end }}
+    {{ end }}
+
+    {{ with $cfg.link }}
+      <p class="section-footer">
+        <a class="link-arrow" href="{{ .url }}">{{ .label }}</a>
+      </p>
+    {{ end }}
+  </div>
+</section>
