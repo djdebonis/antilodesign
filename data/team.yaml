@@ -9,7 +9,7 @@
 #   role: "Their role"
 #   image: "images/first-last.jpg"                  # optional; initials show without it
 #   imageAlt: "First Last, Their role at Antilo"    # optional; describes the photo
-#   bio: "Two or three sentences about them."
+#   bio: "Two or three sentences about them."       # for paragraphs, copy Daniel's format
 #   page: "/team/first-last"                        # optional; see below
 #
 # To give someone a longer story like David's, create content/team/first-last.md
@@ -23,3 +23,16 @@
   page: "/team/david-debonis"
   linkLabel: "Read David’s founder story"
   founder: true    # used for search engine data; keep on David only
+
+- name: "Daniel DeBonis"
+  role: "Lead of Technology"
+  image: "images/daniel_deBonis-1.jpg"
+  imageAlt: "Daniel DeBonis, Lead of Technology at Antilo Design"
+  bio: |
+    Daniel DeBonis serves as the Lead of Technology at Antilo Design, bringing a multidisciplinary background in cloud computing, enterprise infrastructure, cybersecurity, software engineering, and IT operations.
+
+    Daniel earned his bachelor’s degree from Western Governors University and holds professional certifications in AWS Solutions Architecture, AWS Cloud Computing, and CompTIA Security+. His professional experience spans enterprise systems administration, cloud infrastructure management, infrastructure as code, network architecture, automation, and DevOps engineering.
+
+    With hands-on expertise in Amazon Web Services (AWS), Microsoft Azure, Kubernetes, Linux, Windows Server, and modern software development practices, Daniel approaches technology with an emphasis on security, reliability, scalability, and operational efficiency.
+
+    At Antilo Design, Daniel provides technical leadership and strategic guidance, helping align technology solutions with organizational objectives while emphasizing sustainable infrastructure, responsible technology adoption, and long-term business value.

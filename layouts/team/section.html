@@ -22,7 +22,7 @@
             <div class="team-member__text">
               <h2>{{ $member.name }}</h2>
               <p class="team-member__role">{{ $member.role }}</p>
-              {{ with $member.bio }}<p>{{ . | markdownify }}</p>{{ end }}
+              {{ with $member.bio }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
               {{ with $member.page }}
                 {{ with site.GetPage . }}
                   <p><a href="{{ .RelPermalink }}">{{ $member.linkLabel | default (printf "Read %s’s story" (index (split $member.name " ") 0)) }}</a></p>
