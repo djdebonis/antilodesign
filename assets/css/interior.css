@@ -29,6 +29,11 @@
 .article .prose :is(h2, h3) { scroll-margin-top: 6rem; }
 .journal-entry > .eyebrow { margin-bottom: .75rem; }
 
+/* Journal cards: the featured image runs to the card edges, cards in a row match height. */
+.journal-entry { display: flex; flex-direction: column; }
+.journal-entry > .post-card { flex: 1; }
+article.post-card { margin-bottom: 0; padding: 0; }
+
 /* Case studies: give the story more room without changing shared split layouts. */
 .case-layout {
   display: grid;

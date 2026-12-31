@@ -15,7 +15,9 @@ prices:
   # Fixed-price projects
   website: 1500
   shopify: 2500
-  product_page: 500
+  product_page_one: 500     # one page
+  product_page_two: 750     # two pages
+  product_page_five: 1000   # five pages
   email_flows: 1200
   email_full: 1500
   seo_foundations: 1500

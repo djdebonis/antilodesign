@@ -11,8 +11,8 @@ highlights:
   - "Product page or homepage teardown: {price:review} (introductory price)"
   - "Websites from {price:website}"
   - "Shopify stores from {price:shopify}"
-  - "Product page rewrites from {price:product_page}"
-engagement: "{offer}: websites from {price:website}, Shopify stores from {price:shopify}, and product page rewrites from {price:product_page}. Start with a {price:review} teardown of your most important page, or go straight to a new website, a Shopify store, a redesign, or rewrites of the product pages that earn most of your revenue. Launching a new business or product? We can build the site around the launch."
+  - "Product page rewrites: {price:product_page_one} for one page, {price:product_page_two} for two, {price:product_page_five} for five"
+engagement: "{offer}: websites from {price:website}, Shopify stores from {price:shopify}, and product page rewrites at {price:product_page_one} for one page, {price:product_page_two} for two, or {price:product_page_five} for five. Start with a {price:review} teardown of your most important page, or go straight to a new website, a Shopify store, a redesign, or rewrites of the product pages that earn most of your revenue. Launching a new business or product? We can build the site around the launch."
 timeline: "A teardown takes three business days. A product page rewrite takes about two weeks; most websites and stores take four to eight weeks, depending on pages and content."
 benefits:
   -
