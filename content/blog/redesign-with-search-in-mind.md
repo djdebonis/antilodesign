@@ -3,7 +3,9 @@ title: "Redesigning a website without losing useful content or URLs"
 aliases:
   - "/blog/migrating-off-wordpress-without-drama/"
 date: "2026-09-17"
-author: "Antilo"
+author: "David J DeBonis"
+image: "images/landscape_wilderness-4.jpg"
+imageAlt: "Two tall pine trees framing a view of the Colorado foothills across a green meadow."
 description: "Plan a website redesign around useful content, URL mapping, platform decisions, and a tested launch path that respects existing customers."
 summary: "Plan a website redesign around useful content, URL mapping, platform decisions, and a tested launch path that respects existing customers."
 categories:

@@ -2,15 +2,15 @@
 title: "{{ replace .File.ContentBaseName "-" " " | strings.FirstUpper }}"
 date: {{ .Date }}
 draft: true   # Change to false when the post is ready to publish.
-author: "Antilo"
+author: "David J DeBonis"   # Role and bio come from data/authors.yaml.
 description: "One or two sentences that tell a reader what they will get."
 summary: "The same idea, for the card on the Journal page."
 categories:
   - "Marketing"   # Used so far: Marketing, Design, Search, Websites
 tags:
   - "first tag"
-image: ""      # Cover photo, 3:2, at least 1200px wide. Example: images/my-cover.jpg
-imageAlt: ""   # What the cover photo shows.
+image: ""      # Featured image: 3:2, 1800x1200 is ideal, at least 1200px wide. Example: images/my-cover.jpg
+imageAlt: ""   # What the featured image shows.
 toc: false     # true adds an "In this guide" menu. Good for long posts.
 # Every block below is optional: delete, repeat or reorder them.
 # When you have a photo, save it in assets/images/ and swap the image-slot line for:

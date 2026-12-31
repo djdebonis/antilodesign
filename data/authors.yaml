@@ -1,3 +1,6 @@
-Antilo:
-  role: "Brand storytelling for wellness brands · Denver, Colorado"
-  bio: "Ideas on websites, print, digital marketing, and search from Antilo."
+# Journal authors. The name must match `author` in the post. The byline reads
+# "By <name>, <role>", and links to `page` if there is one.
+David J DeBonis:
+  role: "Founder, Antilo Design"
+  page: "/team/david-debonis"
+  image: "images/david-debonis-founder-lead-consultant.jpg"

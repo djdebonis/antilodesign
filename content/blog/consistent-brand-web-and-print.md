@@ -3,7 +3,9 @@ title: "Build a recognizable brand across web, print, and packaging"
 aliases:
   - "/blog/design-systems-that-survive-handover/"
 date: "2026-08-20"
-author: "Antilo"
+author: "David J DeBonis"
+image: "images/colorado_sauce_company_colored_logos.png"
+imageAlt: "The Colorado Sauce Company logo: two crossed peppers with the company name and the words Get Sauced."
 description: "Connect your website, packaging, and print materials with a shared story, practical brand guidance, and reusable assets."
 summary: "Connect your website, packaging, and print materials with a shared story, practical brand guidance, and reusable assets."
 categories:

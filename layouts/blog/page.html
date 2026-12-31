@@ -16,7 +16,11 @@
           {{ if site.Params.showReadingTime | default true }}
             <span>{{ i18n "readingTime" .ReadingTime }}</span>
           {{ end }}
-          {{ with .Params.author }}<span>{{ i18n "byAuthor" }} {{ if eq . "Antilo" }}<a href="{{ "about/" | relURL }}">Antilo</a>{{ else }}{{ . }}{{ end }}</span>{{ end }}
+          {{ with .Params.author }}
+            {{- $author := index (hugo.Data.authors | default dict) . -}}
+            {{- $name := . -}}
+            <span>{{ i18n "byAuthor" }} {{ with and $author.page (site.GetPage $author.page) }}<a href="{{ .RelPermalink }}">{{ $name }}</a>{{ else }}{{ $name }}{{ end }}{{ with $author.role }}, {{ . }}{{ end }}</span>
+          {{- end }}
         </p>
       </header>
 
@@ -53,7 +57,7 @@
                   {{ with .image }}
                     {{ $img := partial "utils/resolve-image.html" (dict "path" .) }}
                     {{ with $img }}
-                      {{ $avatar := .Fill "160x160 Center" }}
+                      {{ $avatar := .Fill "160x160 Top" }}
                       <img class="author__avatar" src="{{ $avatar.RelPermalink }}" width="80" height="80"
                         alt="" loading="lazy" />
                     {{ end }}

@@ -88,8 +88,9 @@
   -}}
   {{- with .Description }}{{ $article = merge $article (dict "description" (. | plainify)) }}{{ end -}}
   {{- with .Params.author -}}
-    {{- if eq . "Antilo" -}}
-      {{- $article = merge $article (dict "author" (dict "@id" $orgID)) -}}
+    {{- $profile := index (hugo.Data.authors | default dict) . -}}
+    {{- if and $profile.page (eq (site.GetPage $profile.page) $founderPage) -}}
+      {{- $article = merge $article (dict "author" (dict "@type" "Person" "@id" $personID "name" . "url" $founderPage.Permalink)) -}}
     {{- else -}}
       {{- $article = merge $article (dict "author" (dict "@type" "Person" "name" .)) -}}
     {{- end -}}

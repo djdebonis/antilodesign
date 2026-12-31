@@ -74,6 +74,15 @@ To add a new price, add a line under `prices` and use its name the same way. If 
 
 The words "introductory price" next to the reviews and UGC videos are ordinary copy, so search for them when you raise those prices. Example budgets in blog posts and client results in case studies are not Antilo prices and stay where they are.
 
+## Journal posts: featured image and byline
+
+Each post in `content/blog/` has its own featured image. It shows on the Journal page, at the top of the post, and in link previews when someone shares it.
+
+1. Save the image in `assets/images/`. Use 3:2 (1800x1200 is ideal, at least 1200px wide).
+2. In the post's front matter, set `image: "images/my-cover.jpg"` and describe it in `imageAlt`.
+
+The byline comes from `author` in the post plus the role in `data/authors.yaml`. Change the role there and every post updates.
+
 ## Adding people to the Team page
 
 The Team page (`/team/`) lists everyone in `data/team.yaml`, in file order.

@@ -3,7 +3,9 @@ title: "How to build a marketing budget around the work you need"
 aliases:
   - "/blog/why-we-publish-price-ranges/"
 date: "2026-07-07"
-author: "Antilo"
+author: "David J DeBonis"
+image: "images/landscape_wilderness-6.jpg"
+imageAlt: "A large pine tree whose trunk divides into many branches reaching in different directions."
 description: "Scope a marketing project, uncover recurring costs, compare proposals, and work through an illustrative budget with a downloadable planning worksheet."
 summary: "Scope a marketing project, uncover recurring costs, compare proposals, and work through an illustrative budget with a downloadable planning worksheet."
 categories:

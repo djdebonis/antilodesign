@@ -3,7 +3,9 @@ title: "Local SEO beyond city names: useful pages and original research"
 aliases:
   - "/blog/the-case-for-boring-infrastructure/"
 date: "2026-10-06"
-author: "Antilo"
+author: "David J DeBonis"
+image: "images/tgb_flooring_highlands_ranch.png"
+imageAlt: "The neighborhoods of Highlands Ranch, Colorado, with snow-capped mountains on the horizon."
 description: "Build useful local search content with accurate business information, distinct service pages, original research, and a practical planning worksheet."
 summary: "Build useful local search content with accurate business information, distinct service pages, original research, and a practical planning worksheet."
 categories:

@@ -36,7 +36,7 @@
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $description | plainify | chomp }}" />
 <link rel="canonical" href="{{ $canonical }}" />
-{{ with site.Params.companyName }}<meta name="author" content="{{ . }}" />{{ end }}
+{{ with or (and (eq .Type "blog") .Params.author) site.Params.companyName }}<meta name="author" content="{{ . }}" />{{ end }}
 {{ if or .Params.noindex (eq (.Param "private") true) }}<meta name="robots" content="noindex, nofollow" />{{ end }}
 
 <meta property="og:site_name" content="{{ site.Title }}" />

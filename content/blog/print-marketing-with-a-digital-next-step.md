@@ -3,7 +3,9 @@ title: "Where a printed piece should take the reader next"
 aliases:
   - "/blog/accessibility-is-cheaper-early/"
 date: "2026-11-10"
-author: "Antilo"
+author: "David J DeBonis"
+image: "images/landscape_wilderness_early_autumn.jpg"
+imageAlt: "Two people walking a dirt path through golden grass toward a large tree and red rock formations."
 description: "Connect flyers, labels, and event materials to a useful next step with readable links, thoughtful QR destinations, and a consistent experience."
 summary: "Connect flyers, labels, and event materials to a useful next step with readable links, thoughtful QR destinations, and a consistent experience."
 categories:

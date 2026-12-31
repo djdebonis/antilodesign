@@ -3,7 +3,9 @@ title: "Marketing metrics that lead to a decision"
 aliases:
   - "/blog/measuring-what-clients-actually-care-about/"
 date: "2026-12-08"
-author: "Antilo"
+author: "David J DeBonis"
+image: "images/landscape_wilderness-8.jpg"
+imageAlt: "The setting sun in sharp light behind backlit branches, with the hillside behind them out of focus."
 description: "Choose useful marketing measures: qualified inquiries, conversion rates, customer follow-up, and the limits that make a result meaningful."
 summary: "Choose useful marketing measures: qualified inquiries, conversion rates, customer follow-up, and the limits that make a result meaningful."
 categories:

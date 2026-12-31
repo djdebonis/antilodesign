@@ -3,7 +3,9 @@ title: "Write a marketing brief before you commission the work"
 aliases:
   - "/blog/what-discovery-is-actually-for/"
 date: "2026-06-09"
-author: "Antilo"
+author: "David J DeBonis"
+image: "images/landscape_wilderness-1.jpg"
+imageAlt: "A hiker with a backpack setting out on a narrow trail through a green mountain meadow."
 description: "Turn a rough idea into a useful marketing brief with a clear audience, business goal, scope, responsibilities, and launch priorities."
 summary: "Turn a rough idea into a useful marketing brief with a clear audience, business goal, scope, responsibilities, and launch priorities."
 categories:
