@@ -19,7 +19,16 @@
   role: "Founder and Lead Consultant"
   image: "images/david-debonis-founder-lead-consultant.jpg"
   imageAlt: "David DeBonis, Founder and Lead Consultant at Antilo"
-  bio: "David brings research, writing, design, and website development together to help wellness brands tell stories customers connect with, and back them with evidence. His work spans consumer product branding and packaging, Shopify and email marketing, research communication, and original research."
+  bio: |
+    David DeBonis is the Founder and Lead Consultant at Antilo Design, bringing a multidisciplinary background in marketing, writing, linguistics, teaching, and health and science communication.
+
+    David earned his bachelor’s degree from the University of Colorado Denver, where he studied English Writing and Linguistics, and his Master of Science in Marketing from the CU Denver Business School. He also gained his teaching license while teaching English to student entrepreneurs at the Venture Academy of Leadership and Entrepreneurship.
+
+    His professional experience spans Shopify stores, product pages, email marketing, search, label and packaging design, and research communication. Alongside Antilo, he works in marketing for the Department of Biomedical Informatics at CU Anschutz, where he helps people understand new health research.
+
+    At Antilo Design, David works directly with clients from the first conversation to the finished work, helping health and wellness brands tell stories customers connect with, and back them with evidence.
+
+    *Antilo is David’s independent business and is not sponsored by, endorsed by, or affiliated with the University of Colorado.*
   page: "/team/david-debonis"
   linkLabel: "Read David’s founder story"
   founder: true    # used for search engine data; keep on David only

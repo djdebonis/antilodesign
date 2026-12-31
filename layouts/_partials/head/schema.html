@@ -60,7 +60,7 @@
 {{- $portrait := resources.Get $founder.image -}}
 {{- $profileImage := $portrait.Resize "1200x webp q80" -}}
 {{- $person := dict "@type" "Person" "@id" $personID
-  "name" $founder.name "jobTitle" $founder.role "description" $founder.bio
+  "name" $founder.name "jobTitle" $founder.role "description" (index (split $founder.bio "\n\n") 0 | plainify | strings.TrimSpace)
   "url" $founderPage.Permalink "image" $profileImage.Permalink
   "worksFor" (dict "@id" $orgID) -}}
 {{- $nodes = $nodes | append $person -}}
