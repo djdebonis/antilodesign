@@ -9,10 +9,10 @@ lead: "Your website is a place where people try to understand your work. What do
 summary: "Websites and Shopify stores that explain what you do and turn visits into bookings and sales."
 highlights:
   - "Product page or homepage teardown: $250 (introductory price)"
-  - "Websites from $3,000"
-  - "Shopify stores from $4,500"
-  - "Product page rewrites from $3,000"
-engagement: "Start with a $250 teardown of your most important page, or go straight to a new website, a Shopify store, a redesign, or rewrites of the product pages that earn most of your revenue. Launching a new business or product? We can build the site around the launch."
+  - "Websites from $1,500"
+  - "Shopify stores from $2,500"
+  - "Product page rewrites from $1,500"
+engagement: "2027 New Year Offers: websites from $1,500, Shopify stores from $2,500, and product page rewrites from $1,500. Start with a $250 teardown of your most important page, or go straight to a new website, a Shopify store, a redesign, or rewrites of the product pages that earn most of your revenue. Launching a new business or product? We can build the site around the launch."
 timeline: "A teardown takes three business days. A product page rewrite takes about two weeks; most websites and stores take four to eight weeks, depending on pages and content."
 benefits:
   -

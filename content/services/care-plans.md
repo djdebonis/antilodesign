@@ -9,10 +9,10 @@ eyebrow: "Service"
 lead: "The website is live, but your work keeps moving. Services change. New research comes out. Patients and customers ask new questions. Email and content need attention. A care plan keeps that work moving each month with a clear scope, a set fee, and shared priorities."
 summary: "We do the agreed marketing work, review the response, and keep the next priorities visible."
 highlights:
-  - "Monthly support from $750/month"
+  - "Monthly support from $500/month"
   - "Content, website, email, search, or social work"
   - "A monthly report and a shared list of what's next"
-engagement: "A monthly retainer with defined deliverables, a review schedule, and a fee. We confirm capacity and arrangements for additional requests before starting."
+engagement: "2027 New Year Offer: monthly support from $500/month. A monthly retainer with defined deliverables, a review schedule, and a fee. We confirm capacity and arrangements for additional requests before starting."
 timeline: "We agree on the delivery and review cadence in the proposal, along with the initial term and how either side can end or change the arrangement."
 relatedWork: ["/work/colorado-sauce-company/", "/work/nano-bella/"]
 deliverables:

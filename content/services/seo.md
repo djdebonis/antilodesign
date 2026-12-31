@@ -11,9 +11,9 @@ lead: "Before someone books an appointment or tries a product, they search. More
 summary: "Get found when people search, or ask AI what to buy."
 highlights:
   - "AI search visibility check: $250 (introductory price)"
-  - "Search foundations project from $3,500"
-  - "Monthly content and visibility from $2,000/month"
-engagement: "Start with a $250 AI search visibility check. Then a one-time search foundations project, a monthly content plan, or both. Monthly plans have a six-month minimum, because search takes months to respond."
+  - "Search foundations project from $1,500"
+  - "Monthly content and visibility from $900/month"
+engagement: "2027 New Year Offers: search foundations from $1,500 and monthly content from $900/month. Start with a $250 AI search visibility check. Then a one-time search foundations project, a monthly content plan, or both. Monthly plans have a six-month minimum, because search takes months to respond."
 timeline: "We separate the time needed to make changes from the three to six months needed to evaluate search performance."
 benefits:
   -
@@ -36,11 +36,11 @@ process:
   -
     title: "Build the foundations"
     text: "Technical fixes, structured data, product data cleanup, collection page copy, and three evidence-backed guides."
-    duration: "About four weeks · from $3,500"
+    duration: "About four weeks · from $1,500"
   -
     title: "Publish every month"
     text: "New guides and page upgrades, with outreach for mentions on the sites AI assistants cite on larger plans."
-    duration: "Monthly · from $2,000"
+    duration: "Monthly · from $900"
   -
     title: "Watch and learn"
     text: "A monthly report on search and AI visibility, visits, and revenue, and what to do next."

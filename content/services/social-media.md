@@ -9,9 +9,9 @@ lead: "You don't need to be on every platform. You need to be on the one or two 
 summary: "Posts and short videos that sound like you, build community, and bring people in."
 highlights:
   - "Social media review and 90-day plan: $250 (introductory price)"
-  - "Monthly content and management from $1,200/month"
+  - "Monthly content and management from $700/month"
   - "Short-form video, captions, and community replies"
-engagement: "Start with a $250 review and 90-day plan, which you can run yourself. Or we make and schedule the content each month, starting at $1,200/month for one or two platforms."
+engagement: "2027 New Year Offer: monthly content from $700/month. Start with a $250 review and 90-day plan, which you can run yourself. Or we make and schedule the content each month for one or two platforms."
 timeline: "A review and plan takes about two weeks. Monthly content is planned a month ahead."
 benefits:
   -
@@ -38,7 +38,7 @@ process:
   -
     title: "Create"
     text: "Make the posts, short videos, and captions, and schedule them."
-    duration: "Monthly · from $1,200"
+    duration: "Monthly · from $700"
   -
     title: "Learn"
     text: "Review what people saved, shared, and clicked, and adjust the next month."

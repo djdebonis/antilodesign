@@ -12,9 +12,9 @@ lead: "Most wellness brands work hard for a first order, then go quiet. The cust
 summary: "Email flows and campaigns that turn first orders into repeat customers, in Klaviyo or the platform you use."
 highlights:
   - "Retention audit: $250 (introductory price), credited toward a build"
-  - "Flow builds from $2,500"
-  - "Monthly email and SMS management from $1,800/month"
-engagement: "Start with a $250 retention audit. Then a one-time flow build, monthly campaign management, or both. Monthly plans have a three-month minimum, then continue month to month."
+  - "Flow builds from $1,200"
+  - "Monthly email and SMS management from $800/month"
+engagement: "2027 New Year Offers: flow builds from $1,200 and monthly management from $800/month. Start with a $250 retention audit. Then a one-time flow build, monthly campaign management, or both. Monthly plans have a three-month minimum, then continue month to month."
 timeline: "An audit takes about a week. A core flow build takes about three weeks; a full retention build about five."
 benefits:
   -
@@ -37,15 +37,15 @@ process:
   -
     title: "Build the core flows"
     text: "Welcome series, abandoned checkout, browse abandonment, and post-purchase: 8 to 10 emails, a signup form, and a branded template."
-    duration: "About three weeks · from $2,500"
+    duration: "About three weeks · from $1,200"
   -
     title: "Add the retention flows"
     text: "Reorder reminders, winback, review requests, a VIP or subscriber flow, list cleanup, and SMS where it is allowed."
-    duration: "About five weeks · full build $4,500"
+    duration: "About five weeks · full build $2,200"
   -
     title: "Run it every month"
     text: "Campaigns, flow upkeep, segmentation, tests, and a monthly report on what the program earned."
-    duration: "Monthly · from $1,800"
+    duration: "Monthly · from $800"
 deliverables:
   - "Retention audit with ranked, revenue-weighted fixes"
   - "Klaviyo flows, written and designed in your brand's voice"

@@ -45,7 +45,7 @@ sections:
     type: "service-path"
     title: "Get found. Turn visitors into buyers. Keep them buying."
     eyebrow: "What we do best"
-    lead: "Maybe your product is great but nobody finds it. Maybe your product pages list ingredients but never tell people why they'll love it. Maybe your customers buy once and disappear. These three services work as one path, and you can start wherever things feel stuck. Each one begins with a $250 review."
+    lead: "Maybe your product is great but nobody finds it. Maybe your product pages list ingredients but never tell people why they'll love it. Maybe your customers buy once and disappear. These three services work as one path, and you can start wherever things feel stuck. Each one begins with a $250 review, and the prices below are our 2027 New Year Offers."
     tone: "muted"
     link:
       label: "See all services and prices"
@@ -111,7 +111,7 @@ sections:
   -
     type: "pricing"
     title: "Start small, build, or keep it moving."
-    eyebrow: "Ways to work together"
+    eyebrow: "2027 New Year Offers"
     lead: "Begin with a $250 review of one part of your marketing, take on a fixed-price project, or get steady monthly help. You'll know the price before we start."
     tone: "muted"
     note: "Review fees are credited toward a project booked within 30 days. Scope, schedule, and fee are confirmed in a written proposal. Klaviyo, Shopify apps, advertising, and other outside costs are billed separately."

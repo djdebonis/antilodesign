@@ -10,8 +10,8 @@ summary: "Fill classes, appointments, and events with people from your own commu
 highlights:
   - "Local marketing plan: $250 (introductory price)"
   - "Launch, grand-opening, and event campaigns"
-  - "Monthly local marketing from $1,200/month"
-engagement: "Start with a $250 local marketing plan: where your customers already come from, what to do more of, and a 90-day calendar. Then a launch or event campaign, or monthly support."
+  - "Monthly local marketing from $700/month"
+engagement: "2027 New Year Offer: monthly local marketing from $700/month. Start with a $250 local marketing plan: where your customers already come from, what to do more of, and a 90-day calendar. Then a launch or event campaign, or monthly support."
 timeline: "A plan takes about two weeks. Launch and event campaigns are planned back from the date, usually six to eight weeks ahead."
 benefits:
   -
@@ -42,7 +42,7 @@ process:
   -
     title: "Count the results"
     text: "Track new customers, bookings, and where they came from, and decide what to repeat."
-    duration: "Monthly · from $1,200"
+    duration: "Monthly · from $700"
 deliverables:
   - "Local marketing plan and 90-day calendar"
   - "Launch, event, or seasonal campaign materials"

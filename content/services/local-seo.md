@@ -11,8 +11,8 @@ summary: "Help nearby customers find you, understand your services, and plan a v
 highlights:
   - "Google Business Profile tune-up: $250 (introductory price)"
   - "Local service and location pages"
-  - "Reviews, listings, and ongoing local SEO from $750/month"
-engagement: "Start with a $250 Google Business Profile tune-up: we review and improve your profile, categories, services, photos, and posts, and check your listings. Then local pages, a review plan, or monthly local SEO from $750/month."
+  - "Reviews, listings, and ongoing local SEO from $500/month"
+engagement: "2027 New Year Offer: monthly local SEO from $500/month. Start with a $250 Google Business Profile tune-up: we review and improve your profile, categories, services, photos, and posts, and check your listings. Then local pages, a review plan, or monthly local SEO."
 timeline: "We plan around access to your website and profiles, the corrections needed, and the content we will develop."
 benefits:
   -
