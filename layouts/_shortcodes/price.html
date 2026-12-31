@@ -1,0 +1,7 @@
+{{- /* {{< price website >}} or {{< price offer >}}, from data/prices.yaml. */ -}}
+{{- $name := .Get 0 -}}
+{{- with index (partialCached "utils/price-list.html" site.Home) $name -}}
+  {{- . -}}
+{{- else -}}
+  {{- errorf "No price named %q in data/prices.yaml: %s" $name .Position -}}
+{{- end -}}

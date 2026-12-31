@@ -1,0 +1,4 @@
+{{ define "main" }}
+  {{- /* Prices come from data/prices.yaml. */ -}}
+  {{ partial "service-page.html" . | partial "utils/prices.html" }}
+{{ end }}

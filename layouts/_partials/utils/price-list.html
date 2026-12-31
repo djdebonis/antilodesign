@@ -1,0 +1,10 @@
+{{- /* Returns every price in data/prices.yaml as display text ("$1,500"),
+       plus the offer name and the lowest monthly price. */ -}}
+{{- $list := dict "offer" hugo.Data.prices.offer -}}
+{{- $monthly := slice -}}
+{{- range $name, $amount := hugo.Data.prices.prices -}}
+  {{- $list = merge $list (dict $name (printf "$%s" (lang.FormatNumberCustom 0 $amount))) -}}
+  {{- if hasPrefix $name "monthly_" }}{{ $monthly = $monthly | append $amount }}{{ end -}}
+{{- end -}}
+{{- $list = merge $list (dict "monthly_lowest" (printf "$%s" (lang.FormatNumberCustom 0 (math.Min $monthly)))) -}}
+{{- return $list -}}

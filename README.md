@@ -51,6 +51,29 @@ No deployment workflow has been added. If one is added later, its checkout
 step must include `with: { submodules: recursive }` so the theme is available.
 No deployment or DNS changes were made.
 
+## Changing prices and the offer name
+
+Every price lives in one file: `data/prices.yaml`. Change it there and it updates on the homepage, services pages, pricing cards, FAQ, and top banner.
+
+1. Open `data/prices.yaml` and change the number. Write it plain: `1500` shows up as `$1,500`.
+2. Run `hugo server` and check `/` and `/services/`.
+3. Commit and push.
+
+To rename the offer, change the `offer` line in the same file. When the offer ends, set it to `"starting prices"` and the sentences that use it still read correctly.
+
+"Monthly plans from ..." always shows the lowest `monthly_` price, so there is nothing extra to update.
+
+To show a price in new copy, use its name from the file instead of typing the number:
+
+| Where you're writing | Price | Offer name |
+| --- | --- | --- |
+| Service page, homepage, or services page front matter; `data/faq.yaml`, `data/pricing.yaml`, `data/service_path.yaml`; the banner in `hugo.toml` | `{price:website}` | `{offer}` |
+| The body text of any page or post | `{{< price website >}}` | `{{< price offer >}}` |
+
+To add a new price, add a line under `prices` and use its name the same way. If a name is misspelled, the build stops and tells you which one.
+
+The words "introductory price" next to the reviews and UGC videos are ordinary copy, so search for them when you raise those prices. Example budgets in blog posts and client results in case studies are not Antilo prices and stay where they are.
+
 ## Adding people to the Team page
 
 The Team page (`/team/`) lists everyone in `data/team.yaml`, in file order.

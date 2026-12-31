@@ -1,0 +1,14 @@
+{{- /* Fills in {price:name} and {offer} from data/prices.yaml.
+       Expects rendered HTML: {{ partial "x.html" . | partial "utils/prices.html" }} */ -}}
+{{- $html := string . -}}
+{{- $list := partialCached "utils/price-list.html" site.Home -}}
+{{- $html = replace $html "{offer}" (htmlEscape $list.offer) -}}
+{{- range findRE `\{price:[^}]*\}` $html | uniq -}}
+  {{- $name := . | strings.TrimPrefix "{price:" | strings.TrimSuffix "}" -}}
+  {{- with index $list $name -}}
+    {{- $html = replace $html (printf "{price:%s}" $name) . -}}
+  {{- else -}}
+    {{- errorf "No price named %q in data/prices.yaml" $name -}}
+  {{- end -}}
+{{- end -}}
+{{- return safeHTML $html -}}

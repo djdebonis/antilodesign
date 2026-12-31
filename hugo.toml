@@ -248,7 +248,7 @@ capitalizeListTitles = false
 
   [params.announcement]
     enabled = true
-    text = '2027 New Year Offers: websites from $1,500, monthly plans from $500.'
+    text = '{offer}: websites from {price:website}, monthly plans from {price:monthly_lowest}.'
     linkLabel = 'See services and prices'
     linkURL = '/services/'
 

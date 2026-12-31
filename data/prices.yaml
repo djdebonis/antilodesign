@@ -1,0 +1,35 @@
+# Every Antilo price, in one place. Change a number here and it changes on the
+# homepage, services pages, pricing cards, FAQ, and top banner.
+# Write plain numbers: 1500 shows up as $1,500.
+
+# The offer name shown with the prices. To end the offer, change it to
+# "starting prices" and every sentence that uses it still reads correctly.
+offer: "2027 New Year Offers"
+
+prices:
+  # Reviews and UGC
+  review: 250
+  ugc_one: 100
+  ugc_three: 250
+
+  # Fixed-price projects
+  website: 1500
+  shopify: 2500
+  product_page: 500
+  email_flows: 1200
+  email_full: 1500
+  seo_foundations: 1500
+
+  # Monthly plans. "Monthly plans from ..." uses the lowest of these on its own.
+  monthly_local_seo: 500
+  monthly_care_plan: 500
+  monthly_social: 700
+  monthly_local_marketing: 700
+  monthly_email: 800
+  monthly_seo: 900
+
+# To show a price in copy:
+#   - in front matter, data files, or the banner: {price:website} or {offer}
+#   - in the body of any page or post: {{< price website >}} or {{< price offer >}}
+#   - {price:monthly_lowest} is worked out from the monthly prices above
+# A misspelled name stops the build with a message, so a broken price never goes live.

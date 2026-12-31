@@ -19,7 +19,7 @@ sections:
     facts:
       -
         value: "Decide where to focus"
-        label: "A $250 review that ranks what's worth your money first"
+        label: "A {price:review} review that ranks what's worth your money first"
       -
         value: "Get found"
         label: "SEO and AI search that bring new customers to you"
@@ -48,7 +48,7 @@ sections:
     type: "service-path"
     title: "Decide where to focus. Get found. Turn visitors into buyers. Keep them buying."
     eyebrow: "What we do best"
-    lead: "There's no shortage of marketing advice, and you can't do all of it. So we start by helping you pick the one or two things worth your money. Maybe your product is great but nobody finds it. Maybe your product pages list ingredients but never tell people why they'll love it. Maybe your customers buy once and disappear. The first step shows you which of these is costing you the most, and the other three fix it. Already know where you're stuck? Start there. The prices below are our 2027 New Year Offers."
+    lead: "There's no shortage of marketing advice, and you can't do all of it. So we start by helping you pick the one or two things worth your money. Maybe your product is great but nobody finds it. Maybe your product pages list ingredients but never tell people why they'll love it. Maybe your customers buy once and disappear. The first step shows you which of these is costing you the most, and the other three fix it. Already know where you're stuck? Start there. The prices below are our {offer}."
     tone: "muted"
     link:
       label: "See all services and prices"
@@ -114,8 +114,8 @@ sections:
   -
     type: "pricing"
     title: "Start small, build, or keep it moving."
-    eyebrow: "2027 New Year Offers"
-    lead: "Begin with a $250 review of one part of your marketing, take on a fixed-price project, or get steady monthly help. You'll know the price before we start."
+    eyebrow: "{offer}"
+    lead: "Begin with a {price:review} review of one part of your marketing, take on a fixed-price project, or get steady monthly help. You'll know the price before we start."
     tone: "muted"
     note: "Review fees are credited toward a project booked within 30 days. Scope, schedule, and fee are confirmed in a written proposal. Klaviyo, Shopify apps, advertising, and other outside costs are billed separately."
   -
