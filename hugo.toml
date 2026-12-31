@@ -248,17 +248,28 @@ capitalizeListTitles = false
 
   [params.announcement]
     enabled = true
-    text = '{offer}: websites from {price:website}, monthly plans from {price:monthly_lowest}.'
-    linkLabel = 'See services and prices'
-    linkURL = '/services/'
+    text = '{offer}: websites from {price:website}, monthly plans from {price:monthly_lowest}. Start with a free 20-minute call.'
+    linkLabel = 'Book your call'
+    linkURL = '/contact/#book'
+
+  # The button in the top menu.
+  [params.navCta]
+    label = 'Book a free call'
+    url = '/contact/#book'
+
+  # Your booking calendar. Paste the event link here (for example from Calendly)
+  # and the Contact page shows a "Pick a time" button. While it is empty, the
+  # page asks people to use the form, and you reply with times.
+  [params.booking]
+    url = ''
 
   # Site-wide fallback for the closing call to action.
   [params.cta]
     eyebrow = 'Next step'
     title = 'Ready for more customers?'
-    text = 'Tell us what you sell, who buys it, and where things feel stuck. We’ll suggest a first step and tell you what it costs.'
-    primaryLabel = 'Start a conversation'
-    primaryURL = '/contact/'
+    text = 'Start with a free 20-minute call. Tell us what you sell, who buys it, and where things feel stuck, and we’ll name the one or two things we’d fix first.'
+    primaryLabel = 'Book a free 20-minute call'
+    primaryURL = '/contact/#book'
     secondaryLabel = 'See services and prices'
     secondaryURL = '/services/'
 

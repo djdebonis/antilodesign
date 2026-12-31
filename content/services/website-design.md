@@ -8,11 +8,11 @@ eyebrow: "Service"
 lead: "Your website is a place where people try to understand your work. What do you treat or study? Is it for them? Do you take their insurance? How do they book? We work through those questions with you, then bring the pages, copy, and design together around the answers. The result should feel like your business and make sense to the people using it."
 summary: "Websites and Shopify stores that explain what you do and turn visits into bookings and sales."
 highlights:
-  - "Product page or homepage teardown: {price:review} (introductory price)"
   - "Websites from {price:website}"
   - "Shopify stores from {price:shopify}"
   - "Product page rewrites: {price:product_page_one} for one page, {price:product_page_two} for two, {price:product_page_five} for five"
-engagement: "{offer}: websites from {price:website}, Shopify stores from {price:shopify}, and product page rewrites at {price:product_page_one} for one page, {price:product_page_two} for two, or {price:product_page_five} for five. Start with a {price:review} teardown of your most important page, or go straight to a new website, a Shopify store, a redesign, or rewrites of the product pages that earn most of your revenue. Launching a new business or product? We can build the site around the launch."
+  - "Optional product page or homepage teardown: {price:review} (introductory price)"
+engagement: "{offer}: websites from {price:website}, Shopify stores from {price:shopify}, and product page rewrites at {price:product_page_one} for one page, {price:product_page_two} for two, or {price:product_page_five} for five. Start with a free 20-minute call. Then choose a new website, a Shopify store, a redesign, or rewrites of the product pages that earn most of your revenue. Want a closer look first? A teardown of your most important page is an optional {price:review}. Launching a new business or product? We can build the site around the launch."
 timeline: "A teardown takes three business days. A product page rewrite takes about two weeks; most websites and stores take four to eight weeks, depending on pages and content."
 benefits:
   -

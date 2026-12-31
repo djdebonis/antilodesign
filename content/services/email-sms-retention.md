@@ -11,10 +11,10 @@ eyebrow: "Service"
 lead: "Most wellness brands work hard for a first order, then go quiet. The customer liked the product, but nobody reminded them when they were about to run out, asked how it was going, or gave them a reason to come back. We build the email flows and campaigns that keep the conversation going, in Klaviyo or the platform you already use, in your brand's voice, with every claim backed by evidence. The results show up in your dashboard: revenue from each flow, repeat orders, and email's share of your sales."
 summary: "Email flows and campaigns that turn first orders into repeat customers, in Klaviyo or the platform you use."
 highlights:
-  - "Retention audit: {price:review} (introductory price), credited toward a build"
   - "Flow builds from {price:email_flows}"
   - "Monthly email and SMS management from {price:monthly_email}/month"
-engagement: "{offer}: flow builds from {price:email_flows} and monthly management from {price:monthly_email}/month. Start with a {price:review} retention audit. Then a one-time flow build, monthly campaign management, or both. Monthly plans have a three-month minimum, then continue month to month."
+  - "Optional retention audit: {price:review} (introductory price), credited toward a build"
+engagement: "{offer}: flow builds from {price:email_flows} and monthly management from {price:monthly_email}/month. Start with a free 20-minute call. Then choose a one-time flow build, monthly campaign management, or both. Want a closer look before you decide? The optional {price:review} retention audit is credited toward a build. Monthly plans have a three-month minimum, then continue month to month."
 timeline: "An audit takes about a week. A core flow build takes about three weeks; a full retention build about five."
 benefits:
   -
@@ -33,7 +33,7 @@ process:
   -
     title: "Audit"
     text: "Review your current flows, segments, signup forms, deliverability, and the last 90 days of revenue. You get a ranked list of fixes and what each is likely worth."
-    duration: "About one week · {price:review}"
+    duration: "Optional · about one week · {price:review}"
   -
     title: "Build the core flows"
     text: "Welcome series, abandoned checkout, browse abandonment, and post-purchase: 8 to 10 emails, a signup form, and a branded template."

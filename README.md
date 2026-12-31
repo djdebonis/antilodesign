@@ -74,6 +74,14 @@ To add a new price, add a line under `prices` and use its name the same way. If 
 
 The words "introductory price" next to the reviews and UGC videos are ordinary copy, so search for them when you raise those prices. Example budgets in blog posts and client results in case studies are not Antilo prices and stay where they are.
 
+## The free call and your booking link
+
+"Book a free 20-minute call" is the first step across the site. Every one of those buttons leads to the booking box on the Contact page (`/contact/#book`).
+
+To connect your calendar, paste your event link into `url` under `[params.booking]` in `hugo.toml`. The Contact page then shows a "Pick a time" button. While it is empty, the page asks people to fill out the form instead.
+
+The call's length is written in the copy, so search for `20-minute` if you change it.
+
 ## Journal posts: featured image and byline
 
 Each post in `content/blog/` has its own featured image. It shows on the Journal page, at the top of the post, and in link previews when someone shares it.

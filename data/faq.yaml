@@ -1,7 +1,7 @@
 -
   group: "general"
   question: "What does Antilo do?"
-  answer: "Antilo offers brand storytelling and marketing for wellness brands, grounded in evidence. We help wellness brands, from products to studios, retreats, practices, and health organizations, find their story, connect with customers, and grow through labels, product pages, email, content, and websites. We start by helping you decide which marketing is worth your money. From there, our three core services are SEO and AI search, Shopify and website development, and email marketing. We also make UGC videos and help with local SEO and Google Business Profile, local business marketing, social media, and print. You can start with a {price:review} review, a fixed-price project, or monthly support."
+  answer: "Antilo offers brand storytelling and marketing for wellness brands, grounded in evidence. We help wellness brands, from products to studios, retreats, practices, and health organizations, find their story, connect with customers, and grow through labels, product pages, email, content, and websites. We start by helping you decide which marketing is worth your money. From there, our three core services are SEO and AI search, Shopify and website development, and email marketing. We also make UGC videos and help with local SEO and Google Business Profile, local business marketing, social media, and print. You can start with a free 20-minute call, then choose a fixed-price project or monthly support."
 -
   group: "general"
   question: "Are you based in Denver?"
@@ -9,7 +9,7 @@
 -
   group: "general"
   question: "Can we start with a small project?"
-  answer: "Yes. We can begin with a {price:review} review of one part of your marketing, a single UGC video, a single article or explainer, or a defined piece of design work. We confirm what is included and the fee before starting."
+  answer: "Yes. The first 20-minute call is free. From there we can begin with a {price:review} review of one part of your marketing, a single UGC video, a single article or explainer, or a defined piece of design work. We confirm what is included and the fee before starting."
 -
   group: "general"
   question: "Do you guarantee search rankings?"
@@ -17,7 +17,7 @@
 -
   group: "pricing"
   question: "How much will a project cost?"
-  answer: "Reviews are {price:review} (introductory price). Projects start at {price:ugc_one} for a UGC video (introductory price), {price:email_flows} for an email flow build, and {price:website} for a website. Monthly support starts at {price:monthly_lowest}/month. Project and monthly prices are our {offer}. Each service page lists its starting prices, and we confirm the exact scope and fee in a written proposal."
+  answer: "The first 20-minute call is free. Projects start at {price:ugc_one} for a UGC video (introductory price), {price:email_flows} for an email flow build, and {price:website} for a website. Monthly support starts at {price:monthly_lowest}/month. Project and monthly prices are our {offer}. If you want a full audit and written plan first, the optional review is {price:review} (introductory price), credited toward a project booked within 30 days. Each service page lists its starting prices, and we confirm the exact scope and fee in a written proposal."
 -
   group: "pricing"
   question: "Are printing and advertising costs included?"
@@ -41,7 +41,7 @@
 -
   group: "contact"
   question: "What if I am not sure which service I need?"
-  answer: "Start with the problem. Whether inquiries have slowed, the website feels dated, or the marketing looks inconsistent, that gives us a useful place to begin. Our {price:review} strategy review is made for this: we look at your marketing and help you pick the one or two things to work on first."
+  answer: "Start with the problem. Whether inquiries have slowed, the website feels dated, or the marketing looks inconsistent, that gives us a useful place to begin. Our free 20-minute call is made for this: tell us what's going on, and we'll help you pick the one or two things to work on first."
 - group: "general"
   question: "Do you only work with health and science organizations?"
   answer: "That is our focus. Most of our work is with wellness brands: product companies, studios, retreats, practices, health tech, and the research teams and organizations around them. We still support past clients and take on projects outside that scope when they are a good fit. Some of the most interesting work straddles the line between health, science, and everyday business."

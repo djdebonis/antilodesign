@@ -10,8 +10,8 @@ sections:
     image: "images/antilo_consulting_landscape_sunset.jpg"
     imageAlt: "Sunlight filtering through pine trees onto a grassy forest floor"
     primary:
-      label: "Start a conversation"
-      url: "/contact/"
+      label: "Book a free 20-minute call"
+      url: "/contact/#book"
     secondary:
       label: "See services and prices"
       url: "/services/"
@@ -48,7 +48,7 @@ sections:
     type: "service-path"
     title: "Decide where to focus. Get found. Turn visitors into buyers. Keep them buying."
     eyebrow: "What we do best"
-    lead: "There's no shortage of marketing advice, and you can't do all of it. So we start by helping you pick the one or two things worth your money. Maybe your product is great but nobody finds it. Maybe your product pages list ingredients but never tell people why they'll love it. Maybe your customers buy once and disappear. The first step shows you which of these is costing you the most, and the other three fix it. Already know where you're stuck? Start there. The prices below are our {offer}."
+    lead: "There's no shortage of marketing advice, and you can't do all of it. So we start with a free 20-minute call and help you pick the one or two things worth your money. Maybe your product is great but nobody finds it. Maybe your product pages list ingredients but never tell people why they'll love it. Maybe your customers buy once and disappear. The call helps us find which of these is costing you the most, and the other three steps fix it. Already know where you're stuck? Start there. The prices below are our {offer}."
     tone: "muted"
     link:
       label: "See all services and prices"
@@ -115,7 +115,7 @@ sections:
     type: "pricing"
     title: "Start small, build, or keep it moving."
     eyebrow: "{offer}"
-    lead: "Begin with a {price:review} review of one part of your marketing, take on a fixed-price project, or get steady monthly help. You'll know the price before we start."
+    lead: "Begin with a free 20-minute call, then take on a fixed-price project or get steady monthly help. You'll know the price before we start."
     tone: "muted"
     note: "Review fees are credited toward a project booked within 30 days. Scope, schedule, and fee are confirmed in a written proposal. Klaviyo, Shopify apps, advertising, and other outside costs are billed separately."
   -

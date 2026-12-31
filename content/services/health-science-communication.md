@@ -78,6 +78,6 @@ David brings years of research communication to this work, including writing abo
 
 *David's CU Anschutz work is part of his professional portfolio. Antilo is an independent business and is not sponsored or endorsed by the University of Colorado.*
 
-If you need a steady rhythm of articles, summaries, or patient materials, we can fold this work into a [care plan](/services/care-plans/). If the bigger question is how to position your practice or program, start with a [strategy review](/services/marketing-consulting/).
+If you need a steady rhythm of articles, summaries, or patient materials, we can fold this work into a [care plan](/services/care-plans/). If the bigger question is how to position your practice or program, start with a [free 20-minute call](/contact/#book).
 
 [Tell us what you want people to understand](/contact/).

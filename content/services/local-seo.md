@@ -9,10 +9,10 @@ eyebrow: "Service"
 lead: "Someone searching for a physical therapist, dentist, or therapist nearby needs to know what you do, where you work, and why they might choose you. We help make that information easier to find and more specific to your business, from local service pages to your Google Business Profile."
 summary: "Help nearby customers find you, understand your services, and plan a visit or inquiry."
 highlights:
-  - "Google Business Profile tune-up: {price:review} (introductory price)"
   - "Local service and location pages"
   - "Reviews, listings, and ongoing local SEO from {price:monthly_local_seo}/month"
-engagement: "{offer}: monthly local SEO from {price:monthly_local_seo}/month. Start with a {price:review} Google Business Profile tune-up: we review and improve your profile, categories, services, photos, and posts, and check your listings. Then local pages, a review plan, or monthly local SEO."
+  - "Google Business Profile tune-up: {price:review} (introductory price)"
+engagement: "{offer}: monthly local SEO from {price:monthly_local_seo}/month. Start with a free 20-minute call. A small first project is the {price:review} Google Business Profile tune-up: we review and improve your profile, categories, services, photos, and posts, and check your listings. Then local pages, a review plan, or monthly local SEO."
 timeline: "We plan around access to your website and profiles, the corrections needed, and the content we will develop."
 benefits:
   -

@@ -8,10 +8,10 @@ eyebrow: "Service"
 lead: "A local business grows one neighbor at a time. Someone sees your sign, hears about you from a friend, finds you on a map, or picks up a flyer at the coffee shop down the street. We help studios, clinics, practitioners, retreats, and shops show up in all of those places with the same clear story, and give people an easy reason to come in for the first time, then come back."
 summary: "Fill classes, appointments, and events with people from your own community."
 highlights:
-  - "Local marketing plan: {price:review} (introductory price)"
   - "Launch, grand-opening, and event campaigns"
   - "Monthly local marketing from {price:monthly_local_marketing}/month"
-engagement: "{offer}: monthly local marketing from {price:monthly_local_marketing}/month. Start with a {price:review} local marketing plan: where your customers already come from, what to do more of, and a 90-day calendar. Then a launch or event campaign, or monthly support."
+  - "Optional local marketing plan: {price:review} (introductory price)"
+engagement: "{offer}: monthly local marketing from {price:monthly_local_marketing}/month. Start with a free 20-minute call. Then choose a launch or event campaign, or monthly support. If you'd rather run it yourself, the optional {price:review} local marketing plan covers where your customers already come from, what to do more of, and a 90-day calendar."
 timeline: "A plan takes about two weeks. Launch and event campaigns are planned back from the date, usually six to eight weeks ahead."
 benefits:
   -
@@ -30,7 +30,7 @@ process:
   -
     title: "Plan"
     text: "Review how customers find you today, your Google profile, website, and offers, then build a 90-day local calendar."
-    duration: "About two weeks · {price:review}"
+    duration: "Optional · about two weeks · {price:review}"
   -
     title: "Prepare the pieces"
     text: "Booking pages, intro offers, emails, social posts, flyers, and signage, all telling the same story."

@@ -4,6 +4,17 @@
   <section class="section">
     <div class="container split split--aside">
       <div class="stack-lg">
+        {{- /* "Book a free call" buttons across the site lead here. Set params.booking.url in hugo.toml. */ -}}
+        <div class="book-call" id="book">
+          <h2>Book a free 20-minute call</h2>
+          <p>We’ll talk through what you sell, what you’ve tried, and where things feel stuck. You’ll leave with the one or two things we’d fix first. No cost, and no pressure to hire us.</p>
+          {{ with site.Params.booking.url }}
+            <p><a class="button button--primary button--lg" href="{{ . }}" target="_blank" rel="noopener">Pick a time</a></p>
+            <p class="muted">Prefer to write? Use the form below.</p>
+          {{ else }}
+            <p><strong>To book, fill out the form below</strong> and we’ll reply with a few times.</p>
+          {{ end }}
+        </div>
         {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
         {{ partial "contact-form.html" . }}
         {{ partial "contact-map.html" . }}

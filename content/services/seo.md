@@ -10,10 +10,10 @@ eyebrow: "Service"
 lead: "Before someone books an appointment or tries a product, they search. More and more, they ask an AI assistant too: what's the best magnesium for sleep, or which recovery studio near me is worth it. Search engines and AI assistants both favor pages that answer the real question clearly, cite their sources, and describe products accurately. That is the kind of work we already do. We find the questions your customers ask, build pages that answer them, and clean up the product data AI shopping tools read."
 summary: "Get found when people search, or ask AI what to buy."
 highlights:
-  - "AI search visibility check: {price:review} (introductory price)"
   - "Search foundations project from {price:seo_foundations}"
   - "Monthly content and visibility from {price:monthly_seo}/month"
-engagement: "{offer}: search foundations from {price:seo_foundations} and monthly content from {price:monthly_seo}/month. Start with a {price:review} AI search visibility check. Then a one-time search foundations project, a monthly content plan, or both. Monthly plans have a six-month minimum, because search takes months to respond."
+  - "Optional AI search visibility check: {price:review} (introductory price)"
+engagement: "{offer}: search foundations from {price:seo_foundations} and monthly content from {price:monthly_seo}/month. Start with a free 20-minute call. Then choose a one-time search foundations project, a monthly content plan, or both. Want to see where you stand first? The AI search visibility check is an optional {price:review}. Monthly plans have a six-month minimum, because search takes months to respond."
 timeline: "We separate the time needed to make changes from the three to six months needed to evaluate search performance."
 benefits:
   -
@@ -32,7 +32,7 @@ process:
   -
     title: "Visibility check"
     text: "Test 20 to 30 real buyer questions across Google and AI assistants, plus a quick Search Console review."
-    duration: "About one week · {price:review}"
+    duration: "Optional · about one week · {price:review}"
   -
     title: "Build the foundations"
     text: "Technical fixes, structured data, product data cleanup, collection page copy, and three evidence-backed guides."
