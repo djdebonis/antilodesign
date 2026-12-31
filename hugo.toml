@@ -273,10 +273,17 @@ capitalizeListTitles = false
     # Types: Organization, LocalBusiness, ProfessionalService …
     organizationType = 'ProfessionalService'
 
-  # Leave both empty to ship zero third-party requests.
+  # Leave both empty to load no analytics.
   [params.analytics]
     plausibleDomain = ''
     googleAnalyticsID = ''
+
+  # Klaviyo loads the newsletter popup. The popup itself (words, colors, timing,
+  # which pages) is edited in Klaviyo under Sign-up forms, not here.
+  # companyID is the account's public key, so it is safe in this file.
+  # Set it to '' to turn Klaviyo off across the whole site.
+  [params.klaviyo]
+    companyID = 'VZhBJ2'
 
   # Point action at Formspree, Netlify Forms or your own endpoint.
   [params.contactForm]
