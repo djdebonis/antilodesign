@@ -9,7 +9,7 @@
 # ---------------------------------------------------------------------------
 
 baseURL = 'https://antilodesign.com/'
-title = 'Antilo Consulting and Design'
+title = 'Antilo Design'
 theme = 'hugo-theme-pico-corp'
 locale = 'en-US'
 defaultContentLanguage = 'en'
@@ -197,8 +197,8 @@ capitalizeListTitles = false
   description = 'Marketing for health and wellness brands: websites, email, SEO and AI search, UGC videos, local marketing, and social media that bring in new customers and keep them coming back, with every claim backed by evidence. From Denver.'
 
   # Company details. 
-  companyName = 'Antilo Consulting and Design'
-  alternateNames = ['Antilo Consulting', 'Antilo Design', 'Antilo Consulting and Design']
+  companyName = 'Antilo Design'
+  alternateNames = ['Antilo']
   legalName = 'DeBonis Consulting Ltd. DBA Antilo Consulting' 
   tagline = 'Marketing for health and wellness brands · Denver'
   # Add founded when the actual year is confirmed.

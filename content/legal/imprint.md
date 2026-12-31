@@ -1,12 +1,12 @@
 ---
 title: "Business information"
-description: "Information about Antilo Consulting and Antilo Design, led by David DeBonis in the Denver area."
+description: "Information about Antilo Design, led by David DeBonis in the Denver area."
 cta: false
 ---
 
 ## Antilo
 
-Antilo Consulting and Antilo Design are names used for the work of Antilo, led by David DeBonis, Founder and Lead Consultant, in the Denver area. [Meet David](/team/david-debonis/) or [contact Antilo](/contact/).
+Antilo Design is the name used for the work of Antilo, led by David DeBonis, Founder and Lead Consultant, in the Denver area. [Meet David](/team/david-debonis/) or [contact Antilo](/contact/).
 
 ## Work shown on this site
 
