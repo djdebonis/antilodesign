@@ -19,16 +19,16 @@ sections:
     facts:
       -
         value: "Decide where to focus"
-        label: "A {price:review} review that ranks what's worth your money first"
+        label: "Strategic planning that aligns with what your business needs"
       -
         value: "Get found"
-        label: "SEO and AI search that bring new customers to you"
+        label: "SEO and AI search, social media, or paid media that brings new customers to you"
       -
         value: "Turn visitors into buyers"
-        label: "Shopify stores, websites, and product pages that sell"
+        label: "Websites, ecommerce stores, and product pages that sell"
       -
         value: "Keep them buying"
-        label: "Email marketing that drives repeat sales"
+        label: "Email marketing that builds trust and drives repeat sales"
   -
     type: "work"
     title: "Stories of brands we've worked with"
