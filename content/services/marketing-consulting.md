@@ -11,9 +11,9 @@ eyebrow: "Service"
 lead: "A website can look dated and still have a deeper problem: people cannot tell what you offer, who it is for, or why they should trust you. We help clinics, wellness brands, and research teams work out what needs to change before committing time and money to more marketing. We base the answer on evidence: what your audience actually asks, what your data shows, and which claims hold up."
 summary: "We investigate a specific marketing question and recommend what to change first."
 highlights:
-  - "A focused review of your offer and marketing"
-  - "Written findings and recommended priorities"
-  - "A review conversation and implementation choices"
+  - "Strategy review: $250 (introductory price), credited toward a project"
+  - "A ranked list of what to fix first, and what can wait"
+  - "A review conversation, and a plan you can use with or without us"
 engagement: "A standalone $250 marketing review. We agree on one business question and the materials we will examine. Implementation is a separate choice."
 timeline: "We work in three stages: a working conversation, our review and written findings, then a review conversation. We agree on dates after confirming access to the materials."
 relatedWork: ["/work/tgb-flooring/", "/work/colorado-sauce-company/"]
@@ -48,7 +48,7 @@ If the necessary information is missing, we agree on whether gathering it belong
 
 ## Scope and investment
 
-We quote the review as a defined piece of work before it begins. The fee reflects the question, the number of materials or channels involved, and the research required. The proposal names the deliverables, dates, and responsibilities. It does not commit you to a redesign or ongoing support.
+The review is $250 (introductory price), and the fee is credited toward a project booked within 30 days. It covers one business question and the materials we agree on; if yours needs a larger review, we tell you and quote it before we begin. The proposal names the deliverables, dates, and responsibilities. It does not commit you to a redesign or ongoing support.
 
 We can carry the recommendations into a [website project](/services/website-design/), [brand and messaging work](/services/branding/), or a [care plan](/services/care-plans/). You can also use the findings with your own team.
 

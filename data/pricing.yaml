@@ -1,8 +1,9 @@
 - name: "Start with a review"
   price: "$250"
   unit: "introductory price"
-  text: "A focused look at one part of your marketing, with a ranked list of what to fix first and what it's likely worth. If you go ahead with a project, the fee counts toward it. This is an intro price while we build our client list."
+  text: "We help you decide where to put your money first. You get a focused look at your marketing, with a ranked list of what to fix and what it's likely worth. If you go ahead with a project, the fee counts toward it. This is an intro price while we build our client list."
   features:
+    - "Strategy review: where to focus first"
     - "Email marketing audit"
     - "Website or product page teardown"
     - "SEO and AI search visibility check"

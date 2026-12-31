@@ -223,7 +223,17 @@
 
 @media (min-width: 48rem) {
   .hero__facts--full {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 62rem) {
+  .hero__facts--full {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .hero__facts--full .stat__value {
+    font-size: clamp(1.5rem, 2.2vw, 2rem);
   }
 }
 
@@ -262,7 +272,7 @@
   color: var(--pc-bg-inverse);
 }
 
-/* Services path: three core services in order, then the add-on and the rest.
+/* Services path: the steps in order, then the add-on and the rest.
    Used on the homepage and the services page. */
 .service-path {
   display: grid;
@@ -343,6 +353,8 @@
   margin-block-start: var(--pc-space-3xs);
 }
 
+.service-path__cta { margin: 0; }
+
 .service-addon {
   display: grid;
   gap: var(--pc-space-sm);
@@ -410,6 +422,18 @@
   .service-path {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+
+  /* The first step sits above the other three: text left, what you get right. */
+  .service-path__step--lead {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    grid-template-rows: auto auto 1fr auto;
+    column-gap: var(--pc-space-xl);
+  }
+
+  .service-path__step--lead > * { grid-column: 1; }
+  .service-path__step--lead > .service-card__list { grid-column: 2; grid-row: 1 / 4; }
 }
 
 /* Team page: one row per person, so it reads well with one member or many. */

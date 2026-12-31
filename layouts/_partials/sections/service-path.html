@@ -17,7 +17,7 @@
       {{ range $i, $item := $path.core }}
         {{ with site.GetPage $item.page }}
           {{ $listed = $listed | append .RelPermalink }}
-          <li class="service-path__step">
+          <li class="service-path__step{{ if $item.lead }} service-path__step--lead{{ end }}">
             <p class="service-path__label"><span class="service-path__number" aria-hidden="true">{{ add $i 1 }}</span>{{ $item.name | default .LinkTitle }}</p>
             <h3 class="service-path__title"><a href="{{ .RelPermalink }}">{{ $item.step }}</a></h3>
             <p class="service-path__text">{{ $item.text }}</p>
@@ -31,6 +31,9 @@
                 {{ . }}
                 {{ with site.GetPage $item.work }}<a href="{{ .RelPermalink }}">{{ $item.client }} case study</a>{{ end }}
               </p>
+            {{ end }}
+            {{ with $item.cta }}
+              <p class="service-path__cta"><a class="button button--primary" href="{{ .url | relURL }}">{{ .label }}</a></p>
             {{ end }}
           </li>
         {{ else }}

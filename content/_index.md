@@ -6,7 +6,7 @@ sections:
     type: "hero"
     title: "Win more customers for your wellness brand, and keep them coming back."
     eyebrow: "Marketing for health and wellness brands · Denver"
-    lead: "We build the websites, emails, search content, and videos that bring new customers to health and wellness brands. We work with product brands, studios, clinics, practices, and gyms—helping find first-time buyers and convert them into regulars."
+    lead: "We build the websites, emails, search content, and videos that bring new customers to health and wellness brands. We work with product brands, studios, clinics, practices, and gyms—helping find first-time buyers and convert them into regulars. And before you spend on any of it, we help you decide which one or two things are actually worth your money."
     image: "images/antilo_consulting_landscape_sunset.jpg"
     imageAlt: "Sunlight filtering through pine trees onto a grassy forest floor"
     primary:
@@ -17,6 +17,9 @@ sections:
       url: "/services/"
     note: "Denver roots. Real stories. Claims you can stand behind."
     facts:
+      -
+        value: "Decide where to focus"
+        label: "A $250 review that ranks what's worth your money first"
       -
         value: "Get found"
         label: "SEO and AI search that bring new customers to you"
@@ -43,9 +46,9 @@ sections:
     lead: "Highlights from the case studies, reported by the businesses we worked with."
   -
     type: "service-path"
-    title: "Get found. Turn visitors into buyers. Keep them buying."
+    title: "Decide where to focus. Get found. Turn visitors into buyers. Keep them buying."
     eyebrow: "What we do best"
-    lead: "Maybe your product is great but nobody finds it. Maybe your product pages list ingredients but never tell people why they'll love it. Maybe your customers buy once and disappear. These three services work as one path, and you can start wherever things feel stuck. Each one begins with a $250 review, and the prices below are our 2027 New Year Offers."
+    lead: "There's no shortage of marketing advice, and you can't do all of it. So we start by helping you pick the one or two things worth your money. Maybe your product is great but nobody finds it. Maybe your product pages list ingredients but never tell people why they'll love it. Maybe your customers buy once and disappear. The first step shows you which of these is costing you the most, and the other three fix it. Already know where you're stuck? Start there. The prices below are our 2027 New Year Offers."
     tone: "muted"
     link:
       label: "See all services and prices"

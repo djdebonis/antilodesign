@@ -4,11 +4,11 @@ aliases:
 title: "Marketing services for health and wellness brands"
 linkTitle: "Services"
 description: "SEO and AI search, Shopify and website development, and email marketing for health and wellness brands, plus UGC videos, local marketing, social media, and print. See starting prices."
-lead: "We help wellness product brands, studios, clinics, and practices get more customers and keep them, without hiring a full-time marketing team. Most of that work comes down to three things: getting found, turning visitors into buyers, and keeping them buying. Start with the one that needs attention first, see what it costs, and we'll confirm the exact scope and price in writing before any work begins."
+lead: "We help wellness product brands, studios, clinics, and practices get more customers and keep them, without hiring a full-time marketing team. Most of that work comes down to three things: getting found, turning visitors into buyers, and keeping them buying. Not sure which one deserves your money first? Helping you decide is where we start. See what each step costs, and we'll confirm the exact scope and price in writing before any work begins."
 servicePath:
   eyebrow: "Core services"
-  title: "Three services, one path to more customers"
-  lead: "People find you, decide to buy, and come back for more. Each step feeds the next, and each one starts with a $250 review, so you can begin with a single step and add the others when you're ready. The prices below are our 2027 New Year Offers."
+  title: "Decide where to focus, then follow the path to more customers"
+  lead: "First we help you pick the one or two things worth your money. Then people find you, decide to buy, and come back for more. Each step feeds the next, so you can begin with a single step and add the others when you're ready. The prices below are our 2027 New Year Offers."
   alsoLead: "Local marketing, social media, and print, on their own or alongside the core work."
   showMore: true
 sections:

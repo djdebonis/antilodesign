@@ -3,7 +3,16 @@
 # needs changing there (its `highlights`). Any service page not named here is
 # still listed on the services page under "Planning and ongoing support".
 
+# `lead: true` makes a step span the full row above the others. `cta` adds a button.
 core:
+  - page: "/services/marketing-consulting"
+    name: "Strategy Review"
+    step: "Decide where to focus"
+    lead: true
+    text: "Should you fix the website, send more emails, post on social media, or work on SEO? You don't have the time or budget for all of it, and you shouldn't have to guess. We look at your numbers, your customers, and what you've already tried, then help you find the one or two key actions that will move the needle. Sometimes that means telling you what not to spend money on."
+    cta:
+      label: "Start with a $250 review"
+      url: "/contact/"
   - page: "/services/seo"
     step: "Get found"
     text: "Someone searches Google, or asks ChatGPT which brand to try. We find the questions your customers ask, build the pages that answer them, and clean up the product details that search engines and AI assistants read."
