@@ -41,7 +41,7 @@ process:
   -
     title: "Add the retention flows"
     text: "Reorder reminders, winback, review requests, a VIP or subscriber flow, list cleanup, and SMS where it is allowed."
-    duration: "About five weeks · full build $2,200"
+    duration: "About five weeks · full build $1,500"
   -
     title: "Run it every month"
     text: "Campaigns, flow upkeep, segmentation, tests, and a monthly report on what the program earned."
