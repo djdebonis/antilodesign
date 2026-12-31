@@ -198,8 +198,8 @@ capitalizeListTitles = false
 
   # Company details. 
   companyName = 'Antilo Design'
-  alternateNames = ['Antilo']
-  legalName = 'DeBonis Consulting Ltd. DBA Antilo Consulting' 
+  alternateNames = ['Antilo', 'Antilo Consulting and Design']
+  legalName = 'DeBonis Consulting Ltd. DBA Antilo Design' 
   tagline = 'Marketing for health and wellness brands · Denver'
   # Add founded when the actual year is confirmed.
   email = 'antiloconsulting@gmail.com'
@@ -219,7 +219,7 @@ capitalizeListTitles = false
   headingFont = 'serif'
   logo = '/antelope_logo_nobg.png'            # path under assets/, e.g. 'images/logo.svg'. Empty = wordmark.
   logoDark = 'antelope_logo_nobg.png'
-  favicon = '/antelope_logo_nobg.svg'
+  favicon = '/antilo_design_sq_nobg_green.svg'
   appleTouchIcon = '/antelope_logo_nobg.png'
   ogImage = 'images/antilo_consulting_landscape_sunset.jpg' # Existing homepage image; metadata only.
 
